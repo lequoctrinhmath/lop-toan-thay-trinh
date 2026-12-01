@@ -4,9 +4,46 @@ const fs = require('fs');
 const path = require('path');
 
 const ADMIN_PASS = process.env.ADMIN_PASS || 'admin123'; // đổi bằng: ADMIN_PASS=xxx node server.js
-const EXAM = 'exam.json', RESULTS = 'results.json';
+const EXAM = 'exam.json', RESULTS = 'results.json', GSHEET_CONFIG = 'gsheet_config.json';
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f)); } catch { return d; } };
 const write = (f, v) => fs.writeFileSync(f, JSON.stringify(v, null, 1));
+
+function getGSheetConfig() {
+  const fileCfg = read(GSHEET_CONFIG, {});
+  const envUrl = (process.env.GSHEET_WEBHOOK_URL || '').trim();
+  const fileUrl = (fileCfg && fileCfg.webhookUrl ? String(fileCfg.webhookUrl) : '').trim();
+  const webhookUrl = envUrl || fileUrl;
+  const secret = (process.env.GSHEET_SECRET || (fileCfg && fileCfg.secret) || '').trim();
+  return {
+    webhookUrl,
+    secret,
+    source: envUrl ? 'env' : (fileUrl ? 'admin' : 'none')
+  };
+}
+
+async function postToGoogleSheet(payload) {
+  const { webhookUrl, secret } = getGSheetConfig();
+  if (!webhookUrl) {
+    return { ok: false, skipped: true, error: 'Chưa cấu hình Google Sheet Webhook URL' };
+  }
+  const bodyObj = secret ? { ...payload, secret } : payload;
+  const resp = await fetch(webhookUrl, {
+    method: 'POST',
+    redirect: 'follow',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify(bodyObj),
+    signal: AbortSignal.timeout(10000)
+  });
+  const text = await resp.text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    return {
+      ok: false,
+      error: `Google Apps Script trả về không phải JSON (HTTP ${resp.status}). Kiểm tra lại quyền truy cập Web App là "Anyone / Bất kỳ ai".`
+    };
+  }
+}
 
 const { spawn } = require('child_process');
 const os = require('os');
@@ -485,8 +522,7 @@ app.post('/api/submit', (req, res) => {
   const finalScore = Math.round(earnedScore * 10) / 10;
   const total = e.questions.length;
 
-  const all = read(RESULTS, []);
-  all.push({
+  const record = {
     examId: e.id || examId || '',
     examTitle: e.title,
     grade: e.grade || 8,
@@ -496,14 +532,69 @@ app.post('/api/submit', (req, res) => {
     score: finalScore,
     total,
     at: new Date().toISOString()
-  });
+  };
+
+  const all = read(RESULTS, []);
+  all.push(record);
   write(RESULTS, all);
+
+  // Tự động đẩy kết quả sang Google Sheet theo từng Khối (không làm chậm phản hồi học sinh)
+  postToGoogleSheet({ action: 'append', record })
+    .then(r => { if (r && !r.ok && !r.skipped) console.error('[GSheet sync error]', r.error); })
+    .catch(err => console.error('[GSheet sync exception]', err.message));
 
   res.json({
     score: finalScore,
     total,
     review
   });
+});
+
+app.get('/api/admin/gsheet', needAdmin, (_, res) => {
+  const cfg = getGSheetConfig();
+  res.json({
+    configured: !!cfg.webhookUrl,
+    source: cfg.source,
+    webhookUrl: cfg.webhookUrl
+  });
+});
+
+app.post('/api/admin/gsheet', needAdmin, (req, res) => {
+  const webhookUrl = String((req.body && req.body.webhookUrl) || '').trim();
+  const secret = String((req.body && req.body.secret) || '').trim();
+  if (webhookUrl && !webhookUrl.startsWith('https://')) {
+    return res.status(400).json({ error: 'Link Google Apps Script phải bắt đầu bằng https://' });
+  }
+  write(GSHEET_CONFIG, { webhookUrl, secret });
+  res.json({
+    ok: true,
+    configured: !!webhookUrl,
+    message: webhookUrl
+      ? 'Đã lưu link Google Sheet thành công! Thầy bấm "Kiểm Tra Kết Nối" để xác nhận ngay nhé.'
+      : 'Đã xóa link Google Sheet lưu tạm.'
+  });
+});
+
+app.post('/api/admin/gsheet/test', needAdmin, async (_, res) => {
+  try {
+    const r = await postToGoogleSheet({ action: 'test' });
+    if (!r.ok) return res.status(400).json({ error: r.error || 'Kết nối thất bại' });
+    res.json(r);
+  } catch (e) {
+    res.status(500).json({ error: 'Lỗi kết nối Google Sheet: ' + e.message });
+  }
+});
+
+app.post('/api/admin/gsheet/sync', needAdmin, async (_, res) => {
+  try {
+    const all = read(RESULTS, []);
+    if (!all.length) return res.status(400).json({ error: 'Hiện chưa có kết quả nào trên server để đồng bộ.' });
+    const r = await postToGoogleSheet({ action: 'sync_batch', records: all });
+    if (!r.ok) return res.status(400).json({ error: r.error || 'Đồng bộ thất bại' });
+    res.json(r);
+  } catch (e) {
+    res.status(500).json({ error: 'Lỗi đồng bộ Google Sheet: ' + e.message });
+  }
 });
 
 app.get('/api/results', needAdmin, (_, res) => res.json(read(RESULTS, [])));

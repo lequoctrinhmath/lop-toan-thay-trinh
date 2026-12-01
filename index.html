@@ -1288,7 +1288,7 @@ th { background: #f8fafc; font-weight: 700; }
   <!-- 5. Admin Panel -->
   <div id="adminBox" class="card hide">
     <h3 style="margin-bottom: 12px; color: #334155;">Khu Vực Quản Trị - Giáo Viên</h3>
-    <input id="pass" type="password" placeholder="Mật khẩu giáo viên">
+    <input id="pass" type="password" placeholder="Mật khẩu giáo viên" onchange="loadGSheetStatus()">
     <input id="etitle" placeholder="Tên đề thi mới (tuỳ chọn)">
     <input id="file" type="file" accept="application/pdf">
     <button class="btn btn-primary" onclick="upload()">Tải PDF tạo đề</button>
@@ -1297,6 +1297,19 @@ th { background: #f8fafc; font-weight: 700; }
       <button class="btn" style="flex:1; min-width:140px; margin:0; background:#16a34a; color:#fff;" onclick="exportCSV()">📥 Xuất Excel (.CSV)</button>
       <button class="btn" style="flex:1; min-width:140px; margin:0; background:#4f46e5; color:#fff;" onclick="manageExams()">📁 Quản Lý & Xóa Đề Thi</button>
       <button class="btn" style="flex:1; min-width:140px; margin:0; background:#dc2626; color:#fff;" onclick="clearAllResults()">🗑️ Xóa Tất Cả Điểm</button>
+    </div>
+    <div style="margin-top:16px; padding:14px; border:1px solid #cbd5e1; border-radius:12px; background:#f8fafc;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+        <h4 style="margin:0; color:#0f172a; font-size:0.98rem;">📗 Tự Động Xuất Điểm Sang Google Sheet (Theo Từng Khối)</h4>
+        <span id="gsheetBadge" style="font-size:0.8rem; font-weight:700; padding:3px 10px; border-radius:999px; background:#e2e8f0; color:#475569;">Chưa kiểm tra</span>
+      </div>
+      <input id="gsheetUrl" placeholder="Dán link Web App Google Apps Script (https://script.google.com/macros/s/.../exec)" style="margin-bottom:8px;">
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button class="btn" style="flex:1; min-width:120px; margin:0; background:#0284c7; color:#fff; padding:9px 12px; font-size:0.88rem;" onclick="saveGSheetConfig()">💾 Lưu Link</button>
+        <button class="btn" style="flex:1; min-width:120px; margin:0; background:#0f766e; color:#fff; padding:9px 12px; font-size:0.88rem;" onclick="testGSheet()">🧪 Kiểm Tra Kết Nối</button>
+        <button class="btn" style="flex:1; min-width:140px; margin:0; background:#15803d; color:#fff; padding:9px 12px; font-size:0.88rem;" onclick="syncAllToGSheet()">📤 Đồng Bộ Điểm Hiện Có</button>
+      </div>
+      <p style="margin-top:8px; margin-bottom:0; font-size:0.78rem; color:#64748b;">💡 Mẹo: Để giữ kết nối vĩnh viễn khi Render khởi động lại, Thầy cài biến môi trường <code>GSHEET_WEBHOOK_URL</code> trên Render Dashboard.</p>
     </div>
     <p id="amsg" style="margin-top: 10px; font-weight: 600;"></p>
     <div id="rtable" style="overflow-x:auto;"></div>
@@ -2071,6 +2084,65 @@ async function deleteExam(examId, examTitle) {
     $('amsg').innerHTML = `<span style="color:#10b981; font-weight:700;">✔ ${esc(r.message || 'Đã xóa bài kiểm tra!')}</span>`;
     await initCatalog();
     manageExams();
+  } catch (e) {
+    $('amsg').innerHTML = `<span style="color:#ef4444; font-weight:700;">✘ ${esc(e.message)}</span>`;
+  }
+}
+
+async function loadGSheetStatus() {
+  if (!$('pass').value) return;
+  try {
+    const r = await api('/api/admin/gsheet', { headers: H() });
+    const badge = $('gsheetBadge');
+    if (r.configured) {
+      badge.textContent = r.source === 'env' ? '✔ Đã kết nối (Render ENV)' : '✔ Đã lưu link tạm';
+      badge.style.background = '#dcfce7';
+      badge.style.color = '#166534';
+      if (!$('gsheetUrl').value && r.webhookUrl) $('gsheetUrl').value = r.webhookUrl;
+    } else {
+      badge.textContent = '⚠️ Chưa cấu hình';
+      badge.style.background = '#fef3c7';
+      badge.style.color = '#92400e';
+    }
+  } catch (_) {}
+}
+
+async function saveGSheetConfig() {
+  if (!$('pass').value) return $('amsg').textContent = 'Vui lòng nhập mật khẩu giáo viên!';
+  const webhookUrl = $('gsheetUrl').value.trim();
+  $('amsg').textContent = 'Đang lưu cấu hình Google Sheet...';
+  try {
+    const r = await api('/api/admin/gsheet', {
+      method: 'POST',
+      headers: { ...H(), 'content-type': 'application/json' },
+      body: JSON.stringify({ webhookUrl })
+    });
+    $('amsg').innerHTML = `<span style="color:#10b981; font-weight:700;">✔ ${esc(r.message)}</span>`;
+    loadGSheetStatus();
+  } catch (e) {
+    $('amsg').innerHTML = `<span style="color:#ef4444; font-weight:700;">✘ ${esc(e.message)}</span>`;
+  }
+}
+
+async function testGSheet() {
+  if (!$('pass').value) return $('amsg').textContent = 'Vui lòng nhập mật khẩu giáo viên!';
+  $('amsg').textContent = 'Đang kiểm tra kết nối tới Google Sheet...';
+  try {
+    const r = await api('/api/admin/gsheet/test', { method: 'POST', headers: H() });
+    $('amsg').innerHTML = `<span style="color:#10b981; font-weight:700;">✔ ${esc(r.message || 'Kết nối Google Sheet thành công!')}</span>`;
+    loadGSheetStatus();
+  } catch (e) {
+    $('amsg').innerHTML = `<span style="color:#ef4444; font-weight:700;">✘ ${esc(e.message)}</span>`;
+  }
+}
+
+async function syncAllToGSheet() {
+  if (!$('pass').value) return $('amsg').textContent = 'Vui lòng nhập mật khẩu giáo viên!';
+  $('amsg').textContent = 'Đang đồng bộ toàn bộ điểm hiện có sang Google Sheet...';
+  try {
+    const r = await api('/api/admin/gsheet/sync', { method: 'POST', headers: H() });
+    $('amsg').innerHTML = `<span style="color:#10b981; font-weight:700;">✔ ${esc(r.message || 'Đã đồng bộ xong!')}</span>`;
+    loadGSheetStatus();
   } catch (e) {
     $('amsg').innerHTML = `<span style="color:#ef4444; font-weight:700;">✘ ${esc(e.message)}</span>`;
   }
