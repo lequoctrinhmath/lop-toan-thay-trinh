@@ -1,0 +1,170 @@
+{
+  "id": "toan-9-ck1-de-1",
+  "title": "Đề ôn tập Cuối học kì 1 Toán 9 – Đề số 1",
+  "description": "Bộ đề ôn tập cuối HK1 Toán 9 năm học 2026–2027 chuẩn cấu trúc 4 phần: 12 câu trắc nghiệm nhiều lựa chọn, 2 câu Đúng/Sai (4 ý), 4 câu trả lời ngắn & tự luận chi tiết",
+  "subject": "Toán",
+  "grade": 9,
+  "duration": 90,
+  "questions": [
+    {
+      "type": "mc",
+      "q": "Cặp số nào sau đây là nghiệm của hệ phương trình \\(\\begin{cases}x+y=5\\\\2x-y=1\\end{cases}\\)?",
+      "opts": ["(3; 2)", "(1; 1)", "(2; 3)", "(4; 1)"],
+      "a": "C",
+      "why": "Thử (2; 3): 2 + 3 = 5 ✓ và 2·2 − 3 = 1 ✓, cả hai phương trình đều đúng. Các cặp còn lại chỉ thỏa một phương trình."
+    },
+    {
+      "type": "mc",
+      "q": "Phương trình nào sau đây là phương trình bậc nhất hai ẩn?",
+      "opts": ["0x + 0y = 5", "\\(4x - \\dfrac{1}{2}y = 1\\)", "2xy + y = 3", "\\(\\dfrac{3}{x} + y = 2\\)"],
+      "a": "B",
+      "why": "Phương trình bậc nhất hai ẩn có dạng ax + by = c với a ≠ 0 hoặc b ≠ 0. Đáp án B có a = 4, b = −1/2, c = 1 thỏa mãn. A có a = b = 0; C chứa hạng tử xy; D có ẩn ở mẫu."
+    },
+    {
+      "type": "mc",
+      "q": "Cho hệ phương trình \\(\\begin{cases}3x-y=4\\\\2x+y=6\\end{cases}\\). Cộng từng vế hai phương trình của hệ, ta được phương trình",
+      "opts": ["5x = 2", "x = 10", "5x = 10", "5x − 2y = 10"],
+      "a": "C",
+      "why": "(3x − y) + (2x + y) = 4 + 6 ⟹ 5x = 10."
+    },
+    {
+      "type": "mc",
+      "q": "Số nào sau đây là một nghiệm của bất phương trình 3x − 7 > 2?",
+      "opts": ["x = 3", "x = 4", "x = 2", "x = −4"],
+      "a": "B",
+      "why": "Thay x = 4: 3·4 − 7 = 5 > 2 ✓. Thay x = 3: 3·3 − 7 = 2, không lớn hơn 2; x = 2 cho −1; x = −4 cho −19; đều không thỏa."
+    },
+    {
+      "type": "mc",
+      "q": "Cho số thực \\(a \\geq 2\\). Khẳng định nào sau đây luôn đúng?",
+      "opts": ["\\(5 - 3a \\leq -1\\)", "\\(5 - 3a \\geq -1\\)", "\\(5 - 3a \\leq -6\\)", "\\(5 - 3a \\geq 11\\)"],
+      "a": "A",
+      "why": "Từ a ≥ 2, nhân với −3 < 0 (đổi chiều): −3a ≤ −6. Cộng 5 vào hai vế: 5 − 3a ≤ −1."
+    },
+    {
+      "type": "mc",
+      "q": "Điều kiện xác định của căn thức \\(\\sqrt{x-7}\\) là",
+      "opts": ["x > 7", "x ≤ 7", "x ≥ 7", "x ≥ −7"],
+      "a": "C",
+      "why": "\\(\\sqrt{x-7}\\) xác định khi x − 7 ≥ 0, tức là x ≥ 7."
+    },
+    {
+      "type": "mc",
+      "q": "Với mọi số thực a, biểu thức \\(\\sqrt[3]{-a^3}\\) bằng",
+      "opts": ["a", "|a|", "−|a|", "−a"],
+      "a": "D",
+      "why": "Ta có −a³ = (−a)³ nên \\(\\sqrt[3]{-a^3} = \\sqrt[3]{(-a)^3} = -a\\) với mọi số thực a."
+    },
+    {
+      "type": "mc",
+      "q": "Trục căn thức ở mẫu, ta được \\(\\dfrac{3}{\\sqrt{6}}\\) bằng",
+      "opts": ["\\(\\dfrac{\\sqrt{6}}{3}\\)", "\\(\\dfrac{\\sqrt{6}}{2}\\)", "\\(3\\sqrt{6}\\)", "\\(\\dfrac{\\sqrt{6}}{6}\\)"],
+      "a": "B",
+      "why": "\\(\\dfrac{3}{\\sqrt{6}} = \\dfrac{3\\sqrt{6}}{6} = \\dfrac{\\sqrt{6}}{2}\\)."
+    },
+    {
+      "type": "mc",
+      "q": "Giá trị của cot 30° là",
+      "opts": ["\\(\\dfrac{\\sqrt{3}}{3}\\)", "\\(\\sqrt{3}\\)", "\\(\\dfrac{\\sqrt{3}}{2}\\)", "\\(\\dfrac{1}{2}\\)"],
+      "a": "B",
+      "why": "Theo bảng tỉ số lượng giác góc đặc biệt: tan 30° = √3/3 nên cot 30° = 1/tan 30° = √3."
+    },
+    {
+      "type": "mc",
+      "q": "Từ đỉnh một ngọn hải đăng cao 30 m so với mặt nước biển, người quan sát nhìn thấy một con thuyền với góc hạ 30° (góc tạo bởi tia nhìn và phương nằm ngang). Khoảng cách từ con thuyền đến chân hải đăng là",
+      "opts": ["30√3 m", "10√3 m", "60 m", "15 m"],
+      "a": "A",
+      "why": "Gọi A là đỉnh hải đăng, H là chân hải đăng, T là con thuyền. Tam giác AHT vuông tại H, AH = 30 m. Góc hạ bằng góc ATH (so le trong) nên ATH = 30°. HT = AH·cot 30° = 30√3 (m)."
+    },
+    {
+      "type": "mc",
+      "q": "Diện tích của hình vành khuyên giới hạn bởi hai đường tròn đồng tâm có bán kính 6 cm và 2 cm bằng",
+      "opts": ["16π cm²", "40π cm²", "8π cm²", "32π cm²"],
+      "a": "D",
+      "why": "S = π(R² − r²) = π(36 − 4) = 32π (cm²)."
+    },
+    {
+      "type": "mc",
+      "q": "Bánh trước của một chiếc xe đạp có bán kính 35 cm. Khi xe đi được quãng đường 1,1 km (bánh xe lăn không trượt) thì bánh trước quay được bao nhiêu vòng? (Lấy π ≈ 22/7.)",
+      "opts": ["250 vòng", "500 vòng", "1 000 vòng", "50 vòng"],
+      "a": "B",
+      "why": "Mỗi vòng bánh xe đi được C = 2πR ≈ 2·(22/7)·35 = 220 (cm). 1,1 km = 110 000 cm. Số vòng: 110 000 ÷ 220 = 500 (vòng)."
+    },
+    {
+      "type": "tf",
+      "q": "Trên một cánh đồng cấy 60 ha giống lúa mới và 40 ha giống lúa cũ, thu hoạch được tất cả 460 tấn thóc. Biết rằng 3 ha trồng lúa mới thu hoạch được ít hơn 4 ha trồng lúa cũ là 1 tấn. Gọi năng suất lúa mới và lúa cũ trên 1 ha lần lượt là x, y (tấn/ha).",
+      "items": [
+        {
+          "s": "a) Điều kiện là x ∈ ℕ*, y ∈ ℕ*.",
+          "a": false,
+          "why": "Sai. Năng suất không nhất thiết là số tự nhiên; điều kiện là x > 0, y > 0."
+        },
+        {
+          "s": "b) Tổng sản lượng thóc thu hoạch theo x, y là 60x + 40y (tấn).",
+          "a": true,
+          "why": "Đúng. 60 ha lúa mới thu 60x tấn, 40 ha lúa cũ thu 40y tấn; tổng là 60x + 40y (tấn)."
+        },
+        {
+          "s": "c) Phương trình 3x − 4y = 1 thể hiện 3 ha trồng lúa mới thu hoạch được ít hơn 4 ha trồng lúa cũ là 1 tấn.",
+          "a": false,
+          "why": "Sai. 3 ha lúa mới thu 3x tấn, 4 ha lúa cũ thu 4y tấn; 3x ít hơn 4y là 1 tấn nên 4y − 3x = 1, không phải 3x − 4y = 1."
+        },
+        {
+          "s": "d) Năng suất lúa mới trên 1 ha là 5 tấn.",
+          "a": true,
+          "why": "Đúng. Giải hệ 60x + 40y = 460 (tức 3x + 2y = 23) và −3x + 4y = 1: cộng vế theo vế được 6y = 24, y = 4; suy ra x = 5."
+        }
+      ]
+    },
+    {
+      "type": "tf",
+      "q": "Cho tam giác ABC vuông tại A có AB = 6 cm, AC = 8 cm.",
+      "items": [
+        {
+          "s": "a) BC = 10 cm.",
+          "a": true,
+          "why": "Đúng. Áp dụng định lí Pythagore: BC² = 36 + 64 = 100, nên BC = 10 cm."
+        },
+        {
+          "s": "b) sin C = 3/5.",
+          "a": true,
+          "why": "Đúng. sin C = AB/BC = 6/10 = 3/5."
+        },
+        {
+          "s": "c) cot B = 3/5.",
+          "a": false,
+          "why": "Sai. cot B = AB/AC = 6/8 = 3/4, không phải 3/5."
+        },
+        {
+          "s": "d) Gọi H là chân đường cao kẻ từ A. Khi đó AH = 4,8 cm.",
+          "a": true,
+          "why": "Đúng. Tam giác ABH vuông tại H: AH = AB·sin B = 6·(AC/BC) = 6·(8/10) = 4,8 cm."
+        }
+      ]
+    },
+    {
+      "type": "sa",
+      "q": "Cho số thực x thỏa mãn x ≥ 3. Giá trị nhỏ nhất của biểu thức A = 5x − 7 bằng bao nhiêu?",
+      "a": "8",
+      "why": "Từ x ≥ 3, nhân 5 > 0: 5x ≥ 15. Cộng −7: 5x − 7 ≥ 8. Dấu bằng xảy ra khi x = 3. Vậy giá trị nhỏ nhất của A là 8."
+    },
+    {
+      "type": "sa",
+      "q": "Tìm a, b để đường thẳng y = ax + b đi qua hai điểm A(2; 1) và B(−1; 7). Tính a + b.",
+      "a": "3",
+      "why": "Đường thẳng qua A(2; 1): 2a + b = 1. Qua B(−1; 7): −a + b = 7. Trừ từng vế: 3a = −6 ⟹ a = −2; suy ra b = 7 + a = 5. Vậy a + b = −2 + 5 = 3."
+    },
+    {
+      "type": "sa",
+      "q": "Tính giá trị của biểu thức \\(P = \\dfrac{\\cos 40°}{\\sin 50°} + \\dfrac{\\tan 25°}{\\cot 65°} - 3\\).",
+      "a": "−1",
+      "why": "Vì 40° + 50° = 90° nên cos 40° = sin 50°, do đó cos 40°/sin 50° = 1. Vì 25° + 65° = 90° nên tan 25° = cot 65°, do đó tan 25°/cot 65° = 1. Vậy P = 1 + 1 − 3 = −1."
+    },
+    {
+      "type": "sa",
+      "q": "Cho đường tròn (O) và hai điểm A, B thuộc đường tròn sao cho số đo cung lớn AB lớn hơn số đo cung nhỏ AB là 100°. Tính số đo (độ) của cung nhỏ AB.",
+      "a": "130",
+      "why": "Gọi số đo cung nhỏ AB là x° thì số đo cung lớn là x° + 100°. Ta có x + (x + 100) = 360 ⟹ 2x = 260 ⟹ x = 130. Vậy cung nhỏ AB có số đo 130°."
+    }
+  ]
+}
