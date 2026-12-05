@@ -1,0 +1,276 @@
+{
+  "id": "toan-12-ck1-7991-de-1",
+  "grade": 12,
+  "gradeName": "Khối 12",
+  "title": "Đề ôn tập học kì 1 Toán 12 năm học 2026 - 2027 - Đề 2",
+  "description": "Đề số 1 theo cấu trúc Công văn 7991: 12 câu trắc nghiệm nhiều lựa chọn, 2 câu Đúng/Sai (8 ý) và 4 câu Trả lời ngắn kèm hình vẽ, bảng số liệu & lời giải chi tiết",
+  "questions": [
+    {
+      "n": 1,
+      "type": "mc",
+      "q": "Đường tiệm cận ngang của đồ thị hàm số $y = \\dfrac{2024x + 2025}{x - 5}$ là",
+      "opts": [
+        "$y = 2025$",
+        "$y = 2024$",
+        "$y = 1$",
+        "$y = -5$"
+      ],
+      "a": "B",
+      "why": "Xét hàm số $y = \\dfrac{2024x + 2025}{x - 5}$. Ta có $\\lim\\limits_{x \\to \\pm\\infty} \\dfrac{2024x + 2025}{x - 5} = \\lim\\limits_{x \\to \\pm\\infty} \\dfrac{2024 + \\frac{2025}{x}}{1 - \\frac{5}{x}} = 2024$. Vậy đường tiệm cận ngang của đồ thị hàm số là $y = 2024$.",
+      "svg": ""
+    },
+    {
+      "n": 2,
+      "type": "mc",
+      "q": "Tiệm cận đứng của đồ thị hàm số $y = \\dfrac{2x + 2\\,025}{x - 1}$ là",
+      "opts": [
+        "$x = -2$",
+        "$x = 2$",
+        "$x = 1$",
+        "$x = -1$"
+      ],
+      "a": "C",
+      "why": "Tập xác định: $\\mathscr{D} = \\mathbb{R} \\setminus \\{1\\}$. Ta có $\\lim\\limits_{x \\to 1^-} y = \\lim\\limits_{x \\to 1^-} \\dfrac{2x + 2\\,025}{x - 1} = -\\infty$ và $\\lim\\limits_{x \\to 1^+} y = \\lim\\limits_{x \\to 1^+} \\dfrac{2x + 2\\,025}{x - 1} = +\\infty$. Suy ra tiệm cận đứng của đồ thị là $x = 1$.",
+      "svg": ""
+    },
+    {
+      "n": 3,
+      "type": "mc",
+      "q": "Hàm số $y = -x^3 + 3x^2 - 3$ đồng biến trên khoảng",
+      "opts": [
+        "$(1; 4)$",
+        "$(-\\infty; 0)$",
+        "$(4; +\\infty)$",
+        "$(0; 2)$"
+      ],
+      "a": "D",
+      "why": "Hàm số $y = -x^3 + 3x^2 - 3$ có tập xác định $\\mathscr{D} = \\mathbb{R}$. Đạo hàm $y' = -3x^2 + 6x$. Cho $y' = 0$, ta được $x = 0$ và $x = 2$. Vì $y' > 0$ trên $(0; 2)$ và $y' < 0$ trên $(-\\infty; 0)$, $(2; +\\infty)$ nên hàm số đồng biến trên khoảng $(0; 2)$.",
+      "svg": ""
+    },
+    {
+      "n": 4,
+      "type": "mc",
+      "q": "Số lượng vi khuẩn trong một mẻ nuôi cấy sau $t$ giờ được ước tính bởi $N(t) = 1000 + 30t^2 - t^3$ với $0 \\le t \\le 30$. Tốc độ tăng trưởng $N'(t)$ của mẻ vi khuẩn đạt cực đại tại thời điểm",
+      "opts": [
+        "$t = 10$ giờ",
+        "$t = 20$ giờ",
+        "$t = 30$ giờ",
+        "$t = 15$ giờ"
+      ],
+      "a": "A",
+      "why": "Tốc độ tăng trưởng là $g(t) = N'(t) = 60t - 3t^2$. Ta có $g'(t) = 60 - 6t = 0 \\Leftrightarrow t = 10$; $g'(t)$ đổi dấu từ dương sang âm qua $t = 10$ (trên $[0; 30]$: $g(0) = 0$, $g(10) = 300$, $g(30) = -900$). Vậy tốc độ tăng trưởng đạt cực đại tại $t = 10$ giờ (khi đó $N'(10) = 300$ vi khuẩn/giờ).",
+      "svg": ""
+    },
+    {
+      "n": 5,
+      "type": "mc",
+      "q": "Cho tứ diện $ABCD$. Đặt $\\overrightarrow{AB} = \\vec{a}$, $\\overrightarrow{AC} = \\vec{b}$, $\\overrightarrow{AD} = \\vec{c}$. Gọi $G$ là trọng tâm của tam giác $BCD$. Đẳng thức nào sau đây đúng?",
+      "opts": [
+        "$\\overrightarrow{AG} = \\dfrac{1}{3}(\\vec{a} + \\vec{b} + \\vec{c})$",
+        "$\\overrightarrow{AG} = \\vec{a} + \\vec{b} + \\vec{c}$",
+        "$\\overrightarrow{AG} = \\dfrac{1}{2}(\\vec{a} + \\vec{b} + \\vec{c})$",
+        "$\\overrightarrow{AG} = \\dfrac{1}{4}(\\vec{a} + \\vec{b} + \\vec{c})$"
+      ],
+      "a": "A",
+      "why": "Vì $G$ là trọng tâm của tam giác $BCD$ nên $\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD} = 3\\overrightarrow{AG}$. Hay $\\overrightarrow{AG} = \\dfrac{1}{3}(\\vec{a} + \\vec{b} + \\vec{c})$.",
+      "svg": ""
+    },
+    {
+      "n": 6,
+      "type": "mc",
+      "q": "Cho hình hộp $ABCD.A'B'C'D'$. Khi đó $\\overrightarrow{AB}$ bằng vectơ nào sau đây?",
+      "opts": [
+        "$\\overrightarrow{AA'}$",
+        "$\\overrightarrow{DC}$",
+        "$\\overrightarrow{CD}$",
+        "$\\overrightarrow{A'C'}$"
+      ],
+      "a": "B",
+      "why": "Trong hình hộp $ABCD.A'B'C'D'$, đáy $ABCD$ là hình bình hành nên $\\overrightarrow{AB} = \\overrightarrow{DC}$.",
+      "svg": "<svg viewBox=\"0 0 280 230\" width=\"265\" height=\"218\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <!-- Hidden edges -->\n  <line x1=\"96\" y1=\"28\" x2=\"96\" y2=\"148\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"96\" y1=\"148\" x2=\"26\" y2=\"190\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"96\" y1=\"148\" x2=\"236\" y2=\"148\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/>\n  <!-- Visible edges -->\n  <polygon points=\"96,28 236,28 166,70 26,70\" fill=\"#f8fafc\" fill-opacity=\"0.55\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"26\" y1=\"70\" x2=\"26\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"166\" y1=\"70\" x2=\"166\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"236\" y1=\"28\" x2=\"236\" y2=\"148\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"26\" y1=\"190\" x2=\"166\" y2=\"190\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"166\" y1=\"190\" x2=\"236\" y2=\"148\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <!-- Labels -->\n  <text x=\"92\" y=\"20\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A'</text>\n  <text x=\"240\" y=\"24\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">D'</text>\n  <text x=\"9\" y=\"74\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B'</text>\n  <text x=\"166\" y=\"62\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">C'</text>\n  <text x=\"100\" y=\"142\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"242\" y=\"152\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">D</text>\n  <text x=\"13\" y=\"204\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B</text>\n  <text x=\"166\" y=\"207\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">C</text>\n</svg>"
+    },
+    {
+      "n": 7,
+      "type": "mc",
+      "q": "Cho hình lăng trụ $ABC.A'B'C'$ (minh họa như hình bên). Phát biểu nào sau đây là đúng?",
+      "opts": [
+        "$\\overrightarrow{B'C} = \\overrightarrow{AA'} + \\overrightarrow{AB} - \\overrightarrow{AC}$",
+        "$\\overrightarrow{B'C} = -\\overrightarrow{AA'} + \\overrightarrow{AB} - \\overrightarrow{AC}$",
+        "$\\overrightarrow{B'C} = -\\overrightarrow{AA'} - \\overrightarrow{AB} + \\overrightarrow{AC}$",
+        "$\\overrightarrow{B'C} = \\overrightarrow{AA'} + \\overrightarrow{AB} + \\overrightarrow{AC}$"
+      ],
+      "a": "C",
+      "why": "Ta có $-\\overrightarrow{AA'} - \\overrightarrow{AB} + \\overrightarrow{AC} = -\\overrightarrow{AA'} + \\overrightarrow{BC} = \\overrightarrow{BC} - \\overrightarrow{BB'} = \\overrightarrow{B'C}$.",
+      "svg": "<svg viewBox=\"0 0 290 245\" width=\"275\" height=\"232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <!-- Hidden edge AC -->\n  <line x1=\"50\" y1=\"158\" x2=\"235\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/>\n  <!-- Top triangle A'B'C' -->\n  <polygon points=\"50,32 235,32 108,92\" fill=\"#f8fafc\" fill-opacity=\"0.6\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <!-- Vertical edges & bottom visible edges -->\n  <line x1=\"50\" y1=\"32\" x2=\"50\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"108\" y1=\"92\" x2=\"108\" y2=\"218\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"235\" y1=\"32\" x2=\"235\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"50\" y1=\"158\" x2=\"108\" y2=\"218\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"108\" y1=\"218\" x2=\"235\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <!-- Diagonal B'C -->\n  <line x1=\"108\" y1=\"92\" x2=\"235\" y2=\"158\" stroke=\"#2563eb\" stroke-width=\"1.7\"/>\n  <!-- Labels -->\n  <text x=\"36\" y=\"25\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A'</text>\n  <text x=\"240\" y=\"25\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">C'</text>\n  <text x=\"88\" y=\"95\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B'</text>\n  <text x=\"34\" y=\"164\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"242\" y=\"164\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">C</text>\n  <text x=\"104\" y=\"235\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B</text>\n</svg>"
+    },
+    {
+      "n": 8,
+      "type": "mc",
+      "q": "Trong không gian $Oxyz$, cho các điểm $A(1; 0; 3)$, $B(2; 3; -4)$, $C(-3; 1; 2)$. Điểm $D$ sao cho tứ giác $ABCD$ là hình bình hành có tọa độ là",
+      "opts": [
+        "$D(4; 2; 9)$",
+        "$D(-2; 4; 5)$",
+        "$D(6; 2; -3)$",
+        "$D(-4; -2; 9)$"
+      ],
+      "a": "D",
+      "why": "Để tứ giác $ABCD$ là hình bình hành thì $\\overrightarrow{AB} = \\overrightarrow{DC}$. Ta có $\\overrightarrow{AB} = (1; 3; -7)$ và $\\overrightarrow{DC} = (-3 - x_D; 1 - y_D; 2 - z_D)$. Suy ra $x_D = -4$, $y_D = -2$, $z_D = 9$, tức là $D(-4; -2; 9)$.",
+      "svg": ""
+    },
+    {
+      "n": 9,
+      "type": "mc",
+      "q": "Một vườn thú ghi lại tuổi thọ (đơn vị: năm) của $20$ con hổ và thu được kết quả như bảng bên dưới.\nKhoảng biến thiên (đơn vị: năm) của mẫu số liệu ghép nhóm trên bảng số liệu đã cho là",
+      "opts": [
+        "$6$",
+        "$5$",
+        "$3$",
+        "$4$"
+      ],
+      "a": "B",
+      "why": "Khoảng biến thiên của mẫu số liệu ghép nhóm trên bảng số liệu đã cho là $R = 19 - 14 = 5$.",
+      "svg": "<svg viewBox=\"0 0 440 72\" width=\"420\" height=\"69\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <rect x=\"10\" y=\"8\" width=\"420\" height=\"56\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n  <line x1=\"10\" y1=\"36\" x2=\"430\" y2=\"36\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"95\" y1=\"8\" x2=\"95\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"162\" y1=\"8\" x2=\"162\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"229\" y1=\"8\" x2=\"229\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"296\" y1=\"8\" x2=\"296\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"363\" y1=\"8\" x2=\"363\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <text x=\"52\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Tuổi thọ</text>\n  <text x=\"128\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[14; 15)</text>\n  <text x=\"195\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[15; 16)</text>\n  <text x=\"262\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[16; 17)</text>\n  <text x=\"329\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[17; 18)</text>\n  <text x=\"396\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[18; 19)</text>\n  <text x=\"52\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Số con hổ</text>\n  <text x=\"128\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">1</text>\n  <text x=\"195\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">3</text>\n  <text x=\"262\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">8</text>\n  <text x=\"329\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">6</text>\n  <text x=\"396\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">2</text>\n</svg>"
+    },
+    {
+      "n": 10,
+      "type": "mc",
+      "q": "Một mẫu số liệu ghép nhóm có độ lệch chuẩn bằng $3$ thì có phương sai bằng",
+      "opts": [
+        "$s^2 = 6$",
+        "$s^2 = 3$",
+        "$s^2 = 9$",
+        "$s^2 = \\sqrt{3}$"
+      ],
+      "a": "C",
+      "why": "Phương sai của mẫu số liệu ghép nhóm có độ lệch chuẩn bằng $3$ là $s^2 = 3^2 = 9$.",
+      "svg": ""
+    },
+    {
+      "n": 11,
+      "type": "mc",
+      "q": "Điều tra cân nặng các học sinh (tính theo đơn vị kilogram) ở một lớp 12 của một trường học người ta thu được mẫu số liệu như bảng bên dưới.\nPhương sai của mẫu số liệu trên bằng",
+      "opts": [
+        "$110$",
+        "$113$",
+        "$112$",
+        "$111$"
+      ],
+      "a": "A",
+      "why": "Các giá trị đại diện lần lượt là $35; 45; 55; 65; 75; 85$, cỡ mẫu $n = 40$. Số trung bình $\\bar{x} = \\dfrac{2 \\cdot 35 + 11 \\cdot 45 + 16 \\cdot 55 + 8 \\cdot 65 + 2 \\cdot 75 + 1 \\cdot 85}{40} = 55$. Phương sai $s^2 = \\dfrac{2 \\cdot 35^2 + 11 \\cdot 45^2 + 16 \\cdot 55^2 + 8 \\cdot 65^2 + 2 \\cdot 75^2 + 1 \\cdot 85^2}{40} - 55^2 = 110$.",
+      "svg": "<svg viewBox=\"0 0 510 72\" width=\"490\" height=\"69\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <rect x=\"10\" y=\"8\" width=\"490\" height=\"56\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n  <line x1=\"10\" y1=\"36\" x2=\"500\" y2=\"36\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"116\" y1=\"8\" x2=\"116\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"180\" y1=\"8\" x2=\"180\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"244\" y1=\"8\" x2=\"244\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"308\" y1=\"8\" x2=\"308\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"372\" y1=\"8\" x2=\"372\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"436\" y1=\"8\" x2=\"436\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <text x=\"63\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Cân nặng (kg)</text>\n  <text x=\"148\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[30; 40)</text>\n  <text x=\"212\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[40; 50)</text>\n  <text x=\"276\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[50; 60)</text>\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[60; 70)</text>\n  <text x=\"404\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[70; 80)</text>\n  <text x=\"468\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[80; 90)</text>\n  <text x=\"63\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Số học sinh</text>\n  <text x=\"148\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">2</text>\n  <text x=\"212\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">11</text>\n  <text x=\"276\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">16</text>\n  <text x=\"340\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">8</text>\n  <text x=\"404\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">2</text>\n  <text x=\"468\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">1</text>\n</svg>"
+    },
+    {
+      "n": 12,
+      "type": "mc",
+      "q": "Lượng mưa trong từng tháng của một năm (đơn vị: mm) tại một trạm khí tượng được thống kê như bảng bên dưới.\nGọi $R$ là khoảng biến thiên và $s$ là độ lệch chuẩn của mẫu số liệu ghép nhóm trên. Giá trị của tỉ số $\\dfrac{R}{s}$ (làm tròn đến hàng phần trăm) là",
+      "opts": [
+        "$3{,}30$",
+        "$3{,}95$",
+        "$0{,}24$",
+        "$4{,}12$"
+      ],
+      "a": "D",
+      "why": "Khoảng biến thiên $R = 250 - 0 = 250$ (mm). Giá trị đại diện của các nhóm lần lượt là $25; 75; 125; 175; 225$, cỡ mẫu $n = 12$. Số trung bình $\\bar{x} = \\dfrac{1400}{12} = \\dfrac{350}{3}$. Phương sai $s^2 = \\dfrac{2 \\cdot 25^2 + 3 \\cdot 75^2 + 3 \\cdot 125^2 + 3 \\cdot 175^2 + 225^2}{12} - \\left(\\dfrac{350}{3}\\right)^2 = \\dfrac{33125}{9}$. Độ lệch chuẩn $s = \\dfrac{\\sqrt{33125}}{3} \\approx 60{,}6676$. Vậy $\\dfrac{R}{s} \\approx \\dfrac{250}{60{,}6676} \\approx 4{,}12$.",
+      "svg": "<svg viewBox=\"0 0 490 72\" width=\"470\" height=\"69\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <rect x=\"10\" y=\"8\" width=\"470\" height=\"56\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n  <line x1=\"10\" y1=\"36\" x2=\"480\" y2=\"36\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"126\" y1=\"8\" x2=\"126\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"192\" y1=\"8\" x2=\"192\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"264\" y1=\"8\" x2=\"264\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"336\" y1=\"8\" x2=\"336\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"408\" y1=\"8\" x2=\"408\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <text x=\"68\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Lượng mưa (mm)</text>\n  <text x=\"159\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[0; 50)</text>\n  <text x=\"228\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[50; 100)</text>\n  <text x=\"300\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[100; 150)</text>\n  <text x=\"372\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[150; 200)</text>\n  <text x=\"444\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[200; 250)</text>\n  <text x=\"68\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Số tháng</text>\n  <text x=\"159\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">2</text>\n  <text x=\"228\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">3</text>\n  <text x=\"300\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">3</text>\n  <text x=\"372\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">3</text>\n  <text x=\"444\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">1</text>\n</svg>"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "q": "Cho hàm số $y = \\dfrac{x^2 - x + 1}{x - 1}$ có đồ thị $(C)$.",
+      "svg": "",
+      "items": [
+        {
+          "id": "a",
+          "text": "Hàm số đạt cực đại tại $x = 0$ và đạt cực tiểu tại $x = 2$.",
+          "a": "Đ",
+          "why": "Đúng. Ta có $y = x + \\dfrac{1}{x - 1}$; $y' = 1 - \\dfrac{1}{(x - 1)^2} = 0 \\Leftrightarrow x = 0$ ($y = -1$) hoặc $x = 2$ ($y = 3$). Qua $x = 0$, $y'$ đổi dấu từ $+$ sang $-$ nên hàm số đạt cực đại tại $x = 0$; qua $x = 2$, $y'$ đổi dấu từ $-$ sang $+$ nên đạt cực tiểu tại $x = 2$."
+        },
+        {
+          "id": "b",
+          "text": "Hàm số nghịch biến trên khoảng $(0; 2)$.",
+          "a": "S",
+          "why": "Sai. Hàm số không xác định tại $x = 1$ nên không nghịch biến trên khoảng $(0; 2)$, mà nghịch biến trên mỗi khoảng $(0; 1)$ và $(1; 2)$."
+        },
+        {
+          "id": "c",
+          "text": "Đồ thị $(C)$ nhận đường thẳng $x = 1$ làm tiệm cận đứng.",
+          "a": "Đ",
+          "why": "Đúng. Do $\\lim\\limits_{x \\to 1^-} \\dfrac{x^2 - x + 1}{x - 1} = -\\infty$ và $\\lim\\limits_{x \\to 1^+} \\dfrac{x^2 - x + 1}{x - 1} = +\\infty$ nên đường thẳng $x = 1$ là tiệm cận đứng của đồ thị hàm số."
+        },
+        {
+          "id": "d",
+          "text": "Đường tiệm cận xiên của đồ thị song song với đường thẳng $x + y + 6 = 0$.",
+          "a": "S",
+          "why": "Sai. Vì $\\lim\\limits_{x \\to \\pm\\infty} (y - x) = \\lim\\limits_{x \\to \\pm\\infty} \\dfrac{1}{x - 1} = 0$ nên tiệm cận xiên là đường thẳng $y = x$, không song song với $x + y + 6 = 0 \\Leftrightarrow y = -x - 6$."
+        }
+      ],
+      "why": "Xem giải thích chi tiết từng ý a, b, c, d ở trên."
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "q": "Hình minh họa sơ đồ một ngôi nhà trong hệ trục tọa độ $Oxyz$, trong đó nền nhà, bốn bức tường và hai mái nhà đều là hình chữ nhật.",
+      "svg": "<svg viewBox=\"0 0 385 275\" width=\"365\" height=\"260\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <!-- Hidden lines & axes -->\n  <line x1=\"90\" y1=\"228\" x2=\"160\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"160\" y1=\"158\" x2=\"300\" y2=\"158\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"160\" y1=\"158\" x2=\"160\" y2=\"56\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/>\n  <line x1=\"90\" y1=\"228\" x2=\"90\" y2=\"126\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/>\n  <!-- Coordinate axes extensions -->\n  <line x1=\"230\" y1=\"228\" x2=\"282\" y2=\"228\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <polyline points=\"275,224 282,228 275,232\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <line x1=\"160\" y1=\"158\" x2=\"190\" y2=\"128\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <polyline points=\"182,129 190,128 188,136\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <line x1=\"90\" y1=\"126\" x2=\"90\" y2=\"66\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <polyline points=\"86,73 90,66 94,73\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <!-- Visible house edges -->\n  <line x1=\"90\" y1=\"228\" x2=\"230\" y2=\"228\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"230\" y1=\"228\" x2=\"300\" y2=\"158\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"230\" y1=\"228\" x2=\"230\" y2=\"126\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"300\" y1=\"158\" x2=\"300\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"90\" y1=\"126\" x2=\"230\" y2=\"126\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"230\" y1=\"126\" x2=\"300\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"90\" y1=\"126\" x2=\"160\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"160\" y1=\"56\" x2=\"300\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"1.6\"/>\n  <!-- Roof -->\n  <line x1=\"90\" y1=\"126\" x2=\"160\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"230\" y1=\"126\" x2=\"160\" y2=\"92\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"160\" y1=\"56\" x2=\"230\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"300\" y1=\"56\" x2=\"230\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"160\" y1=\"92\" x2=\"230\" y2=\"22\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <!-- Points -->\n  <circle cx=\"90\" cy=\"228\" r=\"2.6\" fill=\"#0f172a\"/>\n  <circle cx=\"230\" cy=\"228\" r=\"2.6\" fill=\"#0f172a\"/>\n  <circle cx=\"300\" cy=\"158\" r=\"2.6\" fill=\"#0f172a\"/>\n  <circle cx=\"160\" cy=\"158\" r=\"2.6\" fill=\"#0f172a\"/>\n  <circle cx=\"90\" cy=\"126\" r=\"2.6\" fill=\"#0f172a\"/>\n  <circle cx=\"230\" cy=\"126\" r=\"2.6\" fill=\"#0f172a\"/>\n  <circle cx=\"300\" cy=\"56\" r=\"2.6\" fill=\"#0f172a\"/>\n  <circle cx=\"160\" cy=\"56\" r=\"2.6\" fill=\"#0f172a\"/>\n  <circle cx=\"160\" cy=\"92\" r=\"2.6\" fill=\"#0f172a\"/>\n  <circle cx=\"230\" cy=\"22\" r=\"2.6\" fill=\"#0f172a\"/>\n  <!-- Labels -->\n  <text x=\"18\" y=\"233\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\"><tspan font-style=\"italic\">O</tspan> (0; 0; 0)</text>\n  <text x=\"224\" y=\"246\" font-size=\"12\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"280\" y=\"243\" font-size=\"12\" font-style=\"italic\" fill=\"#0f172a\">x</text>\n  <text x=\"306\" y=\"163\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\"><tspan font-style=\"italic\">B</tspan> (4; 5; 0)</text>\n  <text x=\"143\" y=\"174\" font-size=\"12\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">C</text>\n  <text x=\"193\" y=\"128\" font-size=\"12\" font-style=\"italic\" fill=\"#0f172a\">y</text>\n  <text x=\"18\" y=\"130\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\"><tspan font-style=\"italic\">E</tspan> (0; 0; 3)</text>\n  <text x=\"75\" y=\"76\" font-size=\"12\" font-style=\"italic\" fill=\"#0f172a\">z</text>\n  <text x=\"236\" y=\"138\" font-size=\"12\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">F</text>\n  <text x=\"306\" y=\"60\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\"><tspan font-style=\"italic\">G</tspan> (4; 5; 3)</text>\n  <text x=\"142\" y=\"52\" font-size=\"12\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">H</text>\n  <text x=\"166\" y=\"103\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\"><tspan font-style=\"italic\">P</tspan> (2; 0; 4)</text>\n  <text x=\"202\" y=\"14\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\"><tspan font-style=\"italic\">Q</tspan> (2; 5; 4)</text>\n</svg>",
+      "items": [
+        {
+          "id": "a",
+          "text": "Tọa độ của điểm $A(5; 0; 0)$.",
+          "a": "S",
+          "why": "Sai. $OABC$ là hình chữ nhật nằm trong mặt phẳng $(Oxy)$, có $B(4; 5; 0)$ và $A$ nằm trên trục $Ox$ nên $A(4; 0; 0)$."
+        },
+        {
+          "id": "b",
+          "text": "Tọa độ của điểm $H(0; 5; 3)$.",
+          "a": "Đ",
+          "why": "Đúng. Điểm $C(0; 5; 0)$ nằm trên trục $Oy$. Điểm $H$ có cùng hoành độ, tung độ với $C$ và cùng cao độ với $G(4; 5; 3)$ nên $H(0; 5; 3)$."
+        },
+        {
+          "id": "c",
+          "text": "Góc nhị diện có cạnh là đường thẳng $PQ$, hai mặt lần lượt là $(PQGF)$ và $(PQHE)$ gọi là góc của mái nhà. Số đo của góc của mái nhà bằng $53{,}1^\\circ$ (làm tròn kết quả đến hàng phần mười của độ).",
+          "a": "S",
+          "why": "Sai. Vì $PF \\perp PQ$ và $PE \\perp PQ$ nên số đo góc nhị diện bằng góc giữa $\\overrightarrow{PE}$ và $\\overrightarrow{PF}$. Với $F(4; 0; 3)$, ta có $\\overrightarrow{PE} = (-2; 0; -1)$, $\\overrightarrow{PF} = (2; 0; -1)$, suy ra $\\cos(\\overrightarrow{PE}, \\overrightarrow{PF}) = \\dfrac{-2 \\cdot 2 + 0 + (-1)(-1)}{\\sqrt{5} \\cdot \\sqrt{5}} = -0{,}6$, nên góc mái nhà là $\\arccos(-0{,}6) \\approx 126{,}9^\\circ \\ne 53{,}1^\\circ$."
+        },
+        {
+          "id": "d",
+          "text": "Chiều cao của ngôi nhà là $4$.",
+          "a": "Đ",
+          "why": "Đúng. Nóc nhà là đường thẳng $PQ$ với $P(2; 0; 4)$ và $Q(2; 5; 4)$ đều có cao độ $z = 4$, nên chiều cao ngôi nhà bằng $4$."
+        }
+      ],
+      "why": "Xem giải thích chi tiết từng ý a, b, c, d ở trên."
+    },
+    {
+      "n": 15,
+      "type": "sa",
+      "q": "Cho hai vectơ $\\vec{u} = (2; 1; -2)$ và $\\vec{v} = (3; -4; 0)$. Tính tích vô hướng của hai vectơ $\\vec{u}$, $\\vec{v}$.",
+      "a": "2",
+      "why": "Ta có $\\vec{u} \\cdot \\vec{v} = 2 \\cdot 3 + 1 \\cdot (-4) + (-2) \\cdot 0 = 6 - 4 + 0 = 2$.",
+      "svg": ""
+    },
+    {
+      "n": 16,
+      "type": "sa",
+      "q": "Cự li cú nhảy $3$ bước của $40$ học sinh lớp 12 được ghi lại ở bảng tần số ghép nhóm bên dưới.\nTính độ lệch chuẩn của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến hàng phần mười).",
+      "a": "1,2",
+      "why": "Giá trị đại diện các nhóm lần lượt là $9{,}5; 10{,}5; 11{,}5; 12{,}5; 13{,}5$, cỡ mẫu $n = 40$. Số trung bình $\\bar{x} = \\dfrac{18 \\cdot 9{,}5 + 10 \\cdot 10{,}5 + 6 \\cdot 11{,}5 + 4 \\cdot 12{,}5 + 2 \\cdot 13{,}5}{40} = 10{,}55$. Phương sai $s^2 = \\dfrac{1}{40}(18 \\cdot 9{,}5^2 + 10 \\cdot 10{,}5^2 + 6 \\cdot 11{,}5^2 + 4 \\cdot 12{,}5^2 + 2 \\cdot 13{,}5^2) - 10{,}55^2 = 1{,}4475$. Độ lệch chuẩn $s = \\sqrt{1{,}4475} \\approx 1{,}2$.",
+      "svg": "<svg viewBox=\"0 0 460 72\" width=\"440\" height=\"69\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <rect x=\"10\" y=\"8\" width=\"440\" height=\"56\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n  <line x1=\"10\" y1=\"36\" x2=\"450\" y2=\"36\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"105\" y1=\"8\" x2=\"105\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"174\" y1=\"8\" x2=\"174\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"243\" y1=\"8\" x2=\"243\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"312\" y1=\"8\" x2=\"312\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <line x1=\"381\" y1=\"8\" x2=\"381\" y2=\"64\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <text x=\"57\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Độ dài (m)</text>\n  <text x=\"139\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[9; 10)</text>\n  <text x=\"208\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[10; 11)</text>\n  <text x=\"277\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[11; 12)</text>\n  <text x=\"346\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[12; 13)</text>\n  <text x=\"415\" y=\"26\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[13; 14)</text>\n  <text x=\"57\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Tần số</text>\n  <text x=\"139\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">18</text>\n  <text x=\"208\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">10</text>\n  <text x=\"277\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">6</text>\n  <text x=\"346\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">4</text>\n  <text x=\"415\" y=\"54\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">2</text>\n</svg>"
+    },
+    {
+      "n": 17,
+      "type": "sa",
+      "q": "Một nhà hàng có tổng cộng $30$ nhân viên. Mỗi nhân viên khi làm tăng ca được trả mức lương cố định là $400$ USD/tháng. Vì nhà hàng liên tục đón những đoàn khách với số lượng lớn nhưng không thể thuê thêm nhân viên nên chủ nhà hàng này muốn khuyến khích nhân viên của mình tăng ca. Ông chủ đưa ra quy định như sau:\n- Mỗi khi có thêm một nhân viên tăng ca, mức lương của tất cả nhân viên tăng ca sẽ được tăng thêm $2\\%$ so với mức lương cố định;\n- Do đó, nếu có $k$ nhân viên tăng ca thì lương cho mỗi nhân viên tăng ca sẽ tăng $2k\\%$ so với mức lương cố định. Bên cạnh tiền lương cho nhân viên thì tiền điện nước và duy trì cơ sở vật chất là cố định $8\\,000$ USD/tháng.\nBiết nhà hàng có doanh thu trung bình từ khách hàng (không tính tiền tip) là $10\\,000$ USD/tháng. Ngoài ra, mỗi nhân viên tăng ca trung bình sẽ được khách hàng tip $800$ USD/tháng. Tuy nhiên toàn bộ tiền tip phải được nộp lại cho chủ nhà hàng và khoản tiền này sẽ được tính vào doanh thu của nhà hàng.\nĐể lợi nhuận của nhà hàng đạt lớn nhất thì số nhân viên tăng ca là bao nhiêu?\n(Tiền tip là khoản tiền khách hàng thưởng cho nhân viên phục vụ trên tinh thần tự nguyện để cảm ơn họ đã phục vụ mình nhiệt tình, chu đáo).",
+      "a": "25",
+      "unit": "nhân viên",
+      "why": "Tiền lương mỗi người khi có $k$ người tăng ca là $400(1 + 0{,}02k)$ (USD), tổng tiền lương là $400(1 + 0{,}02k)\\cdot k = 400k + 8k^2$ (USD). Tổng doanh thu là $10\\,000 + 800k$ (USD). Lợi nhuận $f(k) = 10\\,000 + 800k - (400k + 8k^2) - 8\\,000 = -8k^2 + 400k + 2\\,000$ ($0 \\le k \\le 30$). Ta có $f'(k) = -16k + 400 = 0 \\Leftrightarrow k = 25$ (cực đại). Vậy cần $25$ nhân viên tăng ca.",
+      "svg": ""
+    },
+    {
+      "n": 18,
+      "type": "sa",
+      "q": "Trong không gian với hệ tọa độ cho trước, đơn vị đo lấy là kilômét, rada phát hiện một máy bay chiến đấu X di chuyển với vận tốc và hướng không đổi từ điểm $A(1\\,200; 500; 13)$ đến điểm $B$ trong $30$ phút. Nếu máy bay giữ nguyên vận tốc và hướng bay thì vị trí của máy bay sau $10$ phút tiếp theo là $C(1\\,900; 800; 17)$. Tọa độ vị trí điểm $B(a; b; c)$, tính $a + b + c$.",
+      "a": "2466",
+      "why": "Thời gian bay từ $A$ đến $B$ là $30$ phút, từ $A$ đến $C$ là $40$ phút nên $\\overrightarrow{AC} = \\dfrac{4}{3}\\overrightarrow{AB} \\Rightarrow \\overrightarrow{AB} = \\dfrac{3}{4}\\overrightarrow{AC}$. Ta có $\\overrightarrow{AC} = (700; 300; 4)$, suy ra $\\overrightarrow{AB} = (525; 225; 3)$. Do đó $a = 1\\,200 + 525 = 1\\,725$, $b = 500 + 225 = 725$, $c = 13 + 3 = 16$. Vậy $a + b + c = 1\\,725 + 725 + 16 = 2\\,466$.",
+      "svg": ""
+    }
+  ]
+}
