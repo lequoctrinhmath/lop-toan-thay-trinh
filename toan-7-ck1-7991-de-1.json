@@ -1,0 +1,277 @@
+{
+  "id": "toan-7-ck1-7991-de-1",
+  "grade": 7,
+  "gradeName": "Khối 7",
+  "title": "Đề ôn tập học kì 1 Toán 7 năm học 2026 - 2027 - Đề 2",
+  "description": "Đề số 1 theo cấu trúc Công văn 7991: 12 câu trắc nghiệm nhiều lựa chọn, 2 câu Đúng/Sai (8 ý) và 4 câu Trả lời ngắn kèm hình vẽ, biểu đồ & lời giải chi tiết",
+  "questions": [
+    {
+      "n": 1,
+      "type": "mc",
+      "q": "Trên trục số nằm ngang, điểm biểu diễn số hữu tỉ nào sau đây nằm bên trái điểm $0$?",
+      "opts": [
+        "$\\dfrac{3}{7}$",
+        "$0{,}1$",
+        "$\\dfrac{-2}{-9}$",
+        "$\\dfrac{1}{-6}$"
+      ],
+      "a": "D",
+      "why": "Điểm nằm bên trái điểm $0$ biểu diễn số hữu tỉ âm. Các số $\\dfrac{3}{7}$, $0{,}1$, $\\dfrac{-2}{-9} = \\dfrac{2}{9}$ đều dương; $\\dfrac{1}{-6} = -\\dfrac{1}{6}$ là số âm.",
+      "svg": ""
+    },
+    {
+      "n": 2,
+      "type": "mc",
+      "q": "Số đối của số hữu tỉ $-\\dfrac{5}{8}$ là",
+      "opts": [
+        "$\\dfrac{8}{5}$",
+        "$-\\dfrac{5}{8}$",
+        "$-\\dfrac{8}{5}$",
+        "$\\dfrac{5}{8}$"
+      ],
+      "a": "D",
+      "why": "Số đối của $-\\dfrac{5}{8}$ là $\\dfrac{5}{8}$.",
+      "svg": ""
+    },
+    {
+      "n": 3,
+      "type": "mc",
+      "q": "Giá trị của $x$ thỏa mãn $\\dfrac{1}{2} - x = -\\dfrac{3}{4}$ là",
+      "opts": [
+        "$-\\dfrac{1}{4}$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{5}{4}$",
+        "$-\\dfrac{5}{4}$"
+      ],
+      "a": "C",
+      "why": "Chuyển vế: $\\dfrac{1}{2} + \\dfrac{3}{4} = x$, suy ra $x = \\dfrac{2}{4} + \\dfrac{3}{4} = \\dfrac{5}{4}$.",
+      "svg": ""
+    },
+    {
+      "n": 4,
+      "type": "mc",
+      "q": "Số nào sau đây là số thập phân vô hạn tuần hoàn?",
+      "opts": [
+        "$0{,}125$",
+        "$-2{,}75$",
+        "$0{,}(6)$",
+        "$3{,}04$"
+      ],
+      "a": "C",
+      "why": "Số $0{,}(6) = 0{,}666\\ldots$ có chữ số $6$ lặp lại mãi mãi nên là số thập phân vô hạn tuần hoàn. Các số $0{,}125$; $-2{,}75$; $3{,}04$ là số thập phân hữu hạn.",
+      "svg": ""
+    },
+    {
+      "n": 5,
+      "type": "mc",
+      "q": "Viết phân số $\\dfrac{5}{11}$ dưới dạng số thập phân ta được",
+      "opts": [
+        "$0{,}4(5)$",
+        "$0{,}(54)$",
+        "$0{,}45$",
+        "$0{,}(45)$"
+      ],
+      "a": "D",
+      "why": "Thực hiện phép chia $5 : 11 = 0{,}4545\\ldots$, nhóm chữ số $45$ lặp lại mãi. Vậy $\\dfrac{5}{11} = 0{,}(45)$.",
+      "svg": ""
+    },
+    {
+      "n": 6,
+      "type": "mc",
+      "q": "Đường thẳng $xy$ cắt hai đường thẳng $mn$ và $pq$ lần lượt tại $A$ và $B$, trong đó các điểm $x, A, B, y$ nằm trên đường thẳng $xy$ theo đúng thứ tự đó và hai tia $Am, Bp$ nằm cùng phía đối với đường thẳng $xy$. Biết $\\widehat{xAm} = 70^\\circ$. Để $mn \\parallel pq$ thì số đo góc $\\widehat{xBp}$ phải bằng",
+      "opts": [
+        "$70^\\circ$",
+        "$110^\\circ$",
+        "$20^\\circ$",
+        "$140^\\circ$"
+      ],
+      "a": "A",
+      "why": "$\\widehat{xAm}$ và $\\widehat{xBp}$ là cặp góc đồng vị. Nếu $\\widehat{xBp} = \\widehat{xAm} = 70^\\circ$ thì $mn \\parallel pq$. Vậy $\\widehat{xBp} = 70^\\circ$.",
+      "svg": "<svg viewBox=\"0 0 340 195\" width=\"320\" height=\"184\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <line x1=\"30\" y1=\"96\" x2=\"310\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"82\" y1=\"25\" x2=\"134\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"210\" y1=\"25\" x2=\"234\" y2=\"168\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <path d=\"M 88,96 A 20,20 0 0,1 101,77\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/>\n  <circle cx=\"108\" cy=\"96\" r=\"2.5\" fill=\"#0f172a\"/>\n  <circle cx=\"222\" cy=\"96\" r=\"2.5\" fill=\"#0f172a\"/>\n  <text x=\"18\" y=\"100\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">x</text>\n  <text x=\"316\" y=\"100\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y</text>\n  <text x=\"72\" y=\"20\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">m</text>\n  <text x=\"136\" y=\"178\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">n</text>\n  <text x=\"202\" y=\"20\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">p</text>\n  <text x=\"236\" y=\"178\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">q</text>\n  <text x=\"116\" y=\"88\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"230\" y=\"88\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B</text>\n  <text x=\"68\" y=\"76\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\">70°</text>\n</svg>"
+    },
+    {
+      "n": 7,
+      "type": "mc",
+      "q": "Định lí là",
+      "opts": [
+        "một khẳng định được suy ra từ những khẳng định được coi là đúng.",
+        "một khẳng định được thừa nhận là đúng mà không cần chứng minh.",
+        "một khẳng định chỉ đúng với một hình vẽ cụ thể.",
+        "một khẳng định được kiểm tra bằng cách đo trên hình vẽ."
+      ],
+      "a": "A",
+      "why": "Định lí là một khẳng định được suy ra từ những khẳng định được coi là đúng. Khẳng định được thừa nhận mà không chứng minh là tiên đề (ví dụ tiên đề Euclid).",
+      "svg": ""
+    },
+    {
+      "n": 8,
+      "type": "mc",
+      "q": "Cho hai góc kề bù $\\widehat{xOy}$ và $\\widehat{yOx'}$, biết $\\widehat{xOy} = 3\\widehat{yOx'}$. Số đo $\\widehat{xOy}$ là",
+      "opts": [
+        "$45^\\circ$",
+        "$135^\\circ$",
+        "$60^\\circ$",
+        "$120^\\circ$"
+      ],
+      "a": "B",
+      "why": "Hai góc kề bù nên $\\widehat{xOy} + \\widehat{yOx'} = 180^\\circ$, tức là $3\\widehat{yOx'} + \\widehat{yOx'} = 180^\\circ$. Suy ra $\\widehat{yOx'} = 45^\\circ$ và $\\widehat{xOy} = 3 \\cdot 45^\\circ = 135^\\circ$.",
+      "svg": "<svg viewBox=\"0 0 300 130\" width=\"285\" height=\"124\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <line x1=\"40\" y1=\"96\" x2=\"260\" y2=\"96\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"150\" y1=\"96\" x2=\"76\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <circle cx=\"150\" cy=\"96\" r=\"2.6\" fill=\"#0f172a\"/>\n  <text x=\"24\" y=\"100\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">x'</text>\n  <text x=\"266\" y=\"100\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">x</text>\n  <text x=\"144\" y=\"116\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">O</text>\n  <text x=\"65\" y=\"22\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y</text>\n</svg>"
+    },
+    {
+      "n": 9,
+      "type": "mc",
+      "q": "Cho tam giác $MNP$ vuông tại $M$ có $\\widehat{N} = 38^\\circ$. Số đo góc $\\widehat{P}$ là",
+      "opts": [
+        "$142^\\circ$",
+        "$38^\\circ$",
+        "$62^\\circ$",
+        "$52^\\circ$"
+      ],
+      "a": "D",
+      "why": "Trong tam giác vuông, hai góc nhọn phụ nhau: $\\widehat{P} = 90^\\circ - 38^\\circ = 52^\\circ$.",
+      "svg": "<svg viewBox=\"0 0 280 185\" width=\"265\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <polygon points=\"65,28 65,152 224,152\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <polyline points=\"65,140 77,140 77,152\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <path d=\"M 196,152 A 28,28 0 0,1 202,135\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <path d=\"M 65,54 A 26,26 0 0,0 85,44\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\"/>\n  <text x=\"59\" y=\"20\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">P</text>\n  <text x=\"46\" y=\"166\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">M</text>\n  <text x=\"228\" y=\"166\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">N</text>\n  <text x=\"166\" y=\"144\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\">38°</text>\n  <text x=\"72\" y=\"72\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\">?</text>\n</svg>"
+    },
+    {
+      "n": 10,
+      "type": "mc",
+      "q": "Cho tam giác $ABC$ vuông tại $A$ và tam giác $DEF$ vuông tại $D$ có $AB = DE$, $\\widehat{B} = \\widehat{E} = 35^\\circ$. Biết $AC = 4\\text{ cm}$. Độ dài cạnh $DF$ là",
+      "opts": [
+        "$2\\text{ cm}$",
+        "$4\\text{ cm}$",
+        "$8\\text{ cm}$",
+        "$5\\text{ cm}$"
+      ],
+      "a": "B",
+      "why": "Xét $\\triangle ABC$ vuông tại $A$ và $\\triangle DEF$ vuông tại $D$ có $AB = DE$ (cạnh góc vuông), $\\widehat{B} = \\widehat{E}$ (góc nhọn kề cạnh đó) nên $\\triangle ABC = \\triangle DEF$ (cạnh góc vuông – góc nhọn kề). Suy ra $DF = AC = 4\\text{ cm}$ (hai cạnh tương ứng).",
+      "svg": "<svg viewBox=\"0 0 400 155\" width=\"380\" height=\"148\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <!-- Triangle ABC -->\n  <polygon points=\"55,34 55,126 186,126\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <polyline points=\"55,115 66,115 66,126\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/>\n  <line x1=\"120\" y1=\"121\" x2=\"120\" y2=\"131\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <path d=\"M 160,126 A 26,26 0 0,1 165,111\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"49\" y=\"26\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">C</text>\n  <text x=\"42\" y=\"142\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"188\" y=\"142\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B</text>\n  <text x=\"16\" y=\"84\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">4 cm</text>\n  <text x=\"128\" y=\"119\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">35°</text>\n  <!-- Triangle DEF -->\n  <polygon points=\"240,34 240,126 371,126\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <polyline points=\"240,115 251,115 251,126\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/>\n  <line x1=\"305\" y1=\"121\" x2=\"305\" y2=\"131\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <path d=\"M 345,126 A 26,26 0 0,1 350,111\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"235\" y=\"26\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">F</text>\n  <text x=\"227\" y=\"142\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">D</text>\n  <text x=\"373\" y=\"142\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">E</text>\n  <text x=\"224\" y=\"84\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\">?</text>\n  <text x=\"313\" y=\"119\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">35°</text>\n</svg>"
+    },
+    {
+      "n": 11,
+      "type": "mc",
+      "q": "Dữ liệu nào sau đây là dữ liệu định tính?",
+      "opts": [
+        "Chiều cao (cm) của các bạn trong tổ.",
+        "Số anh chị em ruột của các bạn trong tổ.",
+        "Phương tiện đến trường của các bạn trong tổ.",
+        "Điểm kiểm tra môn Toán của các bạn trong tổ."
+      ],
+      "a": "C",
+      "why": "Phương tiện đến trường (xe đạp, đi bộ, xe buýt, ...) được biểu diễn bằng chữ, không phải bằng số nên là dữ liệu định tính. Ba dữ liệu còn lại là số nên là dữ liệu định lượng.",
+      "svg": ""
+    },
+    {
+      "n": 12,
+      "type": "mc",
+      "q": "Lớp 7A có $40$ học sinh, mỗi bạn chọn một môn thể thao yêu thích. Biểu đồ hình quạt tròn biểu diễn kết quả gồm: Bóng đá $35\\%$; Cầu lông $25\\%$; Bơi $30\\%$; Cờ vua $10\\%$. Số học sinh lớp 7A chọn cầu lông là",
+      "opts": [
+        "$10$",
+        "$25$",
+        "$14$",
+        "$12$"
+      ],
+      "a": "A",
+      "why": "Số học sinh chọn cầu lông: $25\\% \\cdot 40 = 10$ (học sinh).",
+      "svg": "<svg viewBox=\"0 0 320 230\" width=\"305\" height=\"219\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <!-- Bóng đá 35% (0 to 126 deg) -->\n  <path d=\"M 150,120 L 150,50 A 70,70 0 0,1 206.6,161.1 Z\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <!-- Cầu lông 25% (126 to 216 deg) -->\n  <path d=\"M 150,120 L 206.6,161.1 A 70,70 0 0,1 108.9,176.6 Z\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <!-- Bơi 30% (216 to 324 deg) -->\n  <path d=\"M 150,120 L 108.9,176.6 A 70,70 0 0,1 108.9,63.4 Z\" fill=\"#ffedd5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <!-- Cờ vua 10% (324 to 360 deg) -->\n  <path d=\"M 150,120 L 108.9,63.4 A 70,70 0 0,1 150,50 Z\" fill=\"#dcfce7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <!-- Percentage labels -->\n  <text x=\"188\" y=\"103\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">35%</text>\n  <text x=\"157\" y=\"164\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">25%</text>\n  <text x=\"107\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">30%</text>\n  <text x=\"136\" y=\"75\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"600\" fill=\"#0f172a\">10%</text>\n  <!-- Outside category labels -->\n  <text x=\"226\" y=\"76\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">Bóng đá</text>\n  <text x=\"158\" y=\"212\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">Cầu lông</text>\n  <text x=\"50\" y=\"124\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">Bơi</text>\n  <text x=\"74\" y=\"36\" font-size=\"12.5\" font-weight=\"600\" fill=\"#0f172a\">Cờ vua</text>\n  <line x1=\"116\" y1=\"40\" x2=\"130\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/>\n</svg>"
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "q": "Cho biểu thức $A = \\dfrac{2}{3} - \\dfrac{1}{3} \\cdot \\left(-\\dfrac{3}{2}\\right)^2$.",
+      "svg": "",
+      "items": [
+        {
+          "id": "a",
+          "text": "Khi tính $A$, ta thực hiện phép nâng lên lũy thừa trước tiên.",
+          "a": "Đ",
+          "why": "Đúng. Theo thứ tự thực hiện phép tính, lũy thừa được thực hiện trước nhân, chia, cộng, trừ."
+        },
+        {
+          "id": "b",
+          "text": "$\\dfrac{1}{3} \\cdot \\left(-\\dfrac{3}{2}\\right)^2 = \\dfrac{3}{4}$.",
+          "a": "Đ",
+          "why": "Đúng. $\\left(-\\dfrac{3}{2}\\right)^2 = \\dfrac{9}{4}$; $\\dfrac{1}{3} \\cdot \\dfrac{9}{4} = \\dfrac{3}{4}$."
+        },
+        {
+          "id": "c",
+          "text": "$A = \\dfrac{1}{12}$.",
+          "a": "S",
+          "why": "Sai. $A = \\dfrac{2}{3} - \\dfrac{3}{4} = \\dfrac{8}{12} - \\dfrac{9}{12} = -\\dfrac{1}{12}$."
+        },
+        {
+          "id": "d",
+          "text": "$12 \\cdot A + 1 = 0$.",
+          "a": "Đ",
+          "why": "Đúng. $12 \\cdot \\left(-\\dfrac{1}{12}\\right) + 1 = -1 + 1 = 0$."
+        }
+      ],
+      "why": "Xem giải thích chi tiết từng ý a, b, c, d ở trên."
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "q": "Một chiếc kéo đang mở có hai lưỡi kéo bắt chéo nhau tại chốt $O$. Coi hai lưỡi kéo nằm trên hai đường thẳng $AB$ và $CD$ cắt nhau tại $O$, trong đó $A, C$ là hai đầu mũi kéo và $B, D$ là hai đầu tay cầm (tay cầm $B$ cùng một lưỡi với mũi $A$). Biết $\\widehat{AOC} = 40^\\circ$.",
+      "svg": "<svg viewBox=\"0 0 320 135\" width=\"305\" height=\"128\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <!-- Handle loops D and B -->\n  <ellipse cx=\"68\" cy=\"36\" rx=\"16\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <ellipse cx=\"68\" cy=\"96\" rx=\"16\" ry=\"12\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <!-- Blades CD and BA crossing at O(152, 66) -->\n  <line x1=\"84\" y1=\"42\" x2=\"244\" y2=\"98\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"84\" y1=\"90\" x2=\"244\" y2=\"34\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <circle cx=\"152\" cy=\"66\" r=\"2.8\" fill=\"#0f172a\"/>\n  <path d=\"M 184,55 A 34,34 0 0,1 184,77\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.5\"/>\n  <text x=\"36\" y=\"40\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">D</text>\n  <text x=\"36\" y=\"100\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B</text>\n  <text x=\"148\" y=\"54\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">O</text>\n  <text x=\"250\" y=\"36\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"250\" y=\"104\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">C</text>\n  <text x=\"192\" y=\"71\" font-size=\"12.5\" font-weight=\"600\" fill=\"#2563eb\">40°</text>\n</svg>",
+      "items": [
+        {
+          "id": "a",
+          "text": "$\\widehat{BOD} = 40^\\circ$.",
+          "a": "Đ",
+          "why": "Đúng. $\\widehat{BOD}$ đối đỉnh với $\\widehat{AOC}$ nên $\\widehat{BOD} = 40^\\circ$."
+        },
+        {
+          "id": "b",
+          "text": "$\\widehat{AOD} = 140^\\circ$.",
+          "a": "Đ",
+          "why": "Đúng. $\\widehat{AOD}$ kề bù với $\\widehat{AOC}$ nên $\\widehat{AOD} = 180^\\circ - 40^\\circ = 140^\\circ$."
+        },
+        {
+          "id": "c",
+          "text": "$\\widehat{AOC}$ và $\\widehat{BOD}$ là hai góc kề bù.",
+          "a": "S",
+          "why": "Sai. $\\widehat{AOC}$ và $\\widehat{BOD}$ là hai góc đối đỉnh, tổng của chúng là $80^\\circ \\ne 180^\\circ$."
+        },
+        {
+          "id": "d",
+          "text": "Nếu mở kéo rộng thêm để $\\widehat{AOC}$ tăng thêm $15^\\circ$ thì $\\widehat{AOD} = 135^\\circ$.",
+          "a": "S",
+          "why": "Sai. Khi đó $\\widehat{AOC} = 55^\\circ$ nên $\\widehat{AOD} = 180^\\circ - 55^\\circ = 125^\\circ$."
+        }
+      ],
+      "why": "Xem giải thích chi tiết từng ý a, b, c, d ở trên."
+    },
+    {
+      "n": 15,
+      "type": "sa",
+      "q": "Một biểu đồ hình quạt tròn gồm năm hình quạt, trong đó bốn hình quạt có kích thước bằng nhau và mỗi hình quạt này biểu diễn $15\\%$. Hình quạt còn lại biểu diễn bao nhiêu phần trăm?",
+      "a": "40",
+      "unit": "%",
+      "why": "Bốn hình quạt bằng nhau biểu diễn $4 \\cdot 15\\% = 60\\%$. Hình quạt còn lại biểu diễn $100\\% - 60\\% = 40\\%$.",
+      "svg": "<svg viewBox=\"0 0 260 210\" width=\"248\" height=\"200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <!-- Sector 1: 15% (0 to 54 deg) -->\n  <path d=\"M 130,105 L 130,33 A 72,72 0 0,1 188.2,62.7 Z\" fill=\"#dbeafe\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <!-- Sector 2: 15% (54 to 108 deg) -->\n  <path d=\"M 130,105 L 188.2,62.7 A 72,72 0 0,1 198.5,127.2 Z\" fill=\"#f1f5f9\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <!-- Sector 3: 15% (108 to 162 deg) -->\n  <path d=\"M 130,105 L 198.5,127.2 A 72,72 0 0,1 152.2,173.5 Z\" fill=\"#ffedd5\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <!-- Sector 4: 15% (162 to 216 deg) -->\n  <path d=\"M 130,105 L 152.2,173.5 A 72,72 0 0,1 87.7,163.2 Z\" fill=\"#dcfce7\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <!-- Sector 5: 40% (216 to 360 deg) -->\n  <path d=\"M 130,105 L 87.7,163.2 A 72,72 0 0,1 130,33 Z\" fill=\"#fce7f3\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <text x=\"150\" y=\"69\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">15%</text>\n  <text x=\"174\" y=\"101\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">15%</text>\n  <text x=\"161\" y=\"141\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">15%</text>\n  <text x=\"122\" y=\"152\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">15%</text>\n  <text x=\"88\" y=\"96\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"bold\" fill=\"#dc2626\">?</text>\n</svg>"
+    },
+    {
+      "n": 16,
+      "type": "sa",
+      "q": "Để đo khoảng cách từ điểm $A$ đến một cái cây $B$ ở bờ bên kia con sông, người ta làm như sau: trên bờ sông kẻ đoạn $AC$ vuông góc với $AB$, $AC = 30\\text{ m}$, lấy $O$ là trung điểm của $AC$. Từ $C$ kẻ tia $Cy$ vuông góc với $AC$ và nằm ở nửa mặt phẳng bờ $AC$ không chứa $B$. Đi trên tia $Cy$ đến điểm $D$ sao cho $B, O, D$ thẳng hàng thì đo được $CD = 42{,}5\\text{ m}$. Khoảng cách $AB$ bằng bao nhiêu mét?",
+      "a": "42,5",
+      "unit": "m",
+      "why": "Xét $\\triangle OAB$ và $\\triangle OCD$ có $\\widehat{OAB} = \\widehat{OCD} = 90^\\circ$, $OA = OC$, $\\widehat{AOB} = \\widehat{COD}$ (đối đỉnh). Do đó $\\triangle OAB = \\triangle OCD$ (g.c.g). Suy ra $AB = CD = 42{,}5\\text{ m}$.",
+      "svg": "<svg viewBox=\"0 0 380 185\" width=\"360\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <!-- River shading -->\n  <rect x=\"64\" y=\"18\" width=\"122\" height=\"148\" fill=\"#e0e7ff\" fill-opacity=\"0.7\"/>\n  <line x1=\"64\" y1=\"18\" x2=\"64\" y2=\"166\" stroke=\"#64748b\" stroke-width=\"1.2\"/>\n  <text x=\"118\" y=\"40\" font-size=\"12.5\" font-weight=\"600\" fill=\"#4f46e5\">sông</text>\n  <!-- Segment AC (bank) -->\n  <line x1=\"186\" y1=\"28\" x2=\"186\" y2=\"156\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <!-- Ray Cy -->\n  <line x1=\"186\" y1=\"36\" x2=\"344\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <!-- Dashed AB -->\n  <line x1=\"56\" y1=\"148\" x2=\"186\" y2=\"148\" stroke=\"#0f172a\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/>\n  <!-- Line BOD: from B(56,148) through O(186,92) to D(316,36) -->\n  <line x1=\"56\" y1=\"148\" x2=\"316\" y2=\"36\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <!-- Right angle marks -->\n  <polyline points=\"186,47 197,47 197,36\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n  <polyline points=\"175,148 175,137 186,137\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n  <!-- Midpoint tick marks on OA and OC -->\n  <line x1=\"181\" y1=\"64\" x2=\"191\" y2=\"64\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <line x1=\"181\" y1=\"120\" x2=\"191\" y2=\"120\" stroke=\"#0f172a\" stroke-width=\"1.4\"/>\n  <!-- Points -->\n  <circle cx=\"56\" cy=\"148\" r=\"4.5\" fill=\"#16a34a\" stroke=\"#0f172a\" stroke-width=\"1.2\"/>\n  <circle cx=\"186\" cy=\"148\" r=\"2.5\" fill=\"#0f172a\"/>\n  <circle cx=\"186\" cy=\"92\" r=\"2.5\" fill=\"#0f172a\"/>\n  <circle cx=\"186\" cy=\"36\" r=\"2.5\" fill=\"#0f172a\"/>\n  <circle cx=\"316\" cy=\"36\" r=\"2.5\" fill=\"#0f172a\"/>\n  <!-- Labels -->\n  <text x=\"38\" y=\"153\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B</text>\n  <text x=\"186\" y=\"172\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"193\" y=\"97\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">O</text>\n  <text x=\"176\" y=\"24\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">C</text>\n  <text x=\"312\" y=\"54\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">D</text>\n  <text x=\"348\" y=\"40\" font-size=\"13\" font-style=\"italic\" fill=\"#0f172a\">y</text>\n  <text x=\"148\" y=\"72\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">30 m</text>\n  <text x=\"236\" y=\"28\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">42,5 m</text>\n  <text x=\"118\" y=\"164\" font-size=\"13\" font-weight=\"bold\" fill=\"#dc2626\">?</text>\n</svg>"
+    },
+    {
+      "n": 17,
+      "type": "sa",
+      "q": "Làm tròn phân số $\\dfrac{5}{7}$ với độ chính xác $0{,}005$.",
+      "a": "0,71",
+      "why": "Ta có $\\dfrac{5}{7} = 0{,}714285\\ldots$. Độ chính xác $0{,}005$ nên làm tròn đến hàng phần trăm; chữ số sau hàng phần trăm là $4 < 5$ nên $\\dfrac{5}{7} \\approx 0{,}71$.",
+      "svg": ""
+    },
+    {
+      "n": 18,
+      "type": "sa",
+      "q": "Tính giá trị của biểu thức $\\left(\\dfrac{2}{5}\\right)^3 \\cdot 125 + \\left(-\\dfrac{1}{2}\\right)^2$ (viết kết quả dưới dạng số thập phân).",
+      "a": "8,25",
+      "why": "Ta có $\\left(\\dfrac{2}{5}\\right)^3 \\cdot 125 = \\dfrac{8}{125} \\cdot 125 = 8$; $\\left(-\\dfrac{1}{2}\\right)^2 = \\dfrac{1}{4} = 0{,}25$. Giá trị biểu thức: $8 + 0{,}25 = 8{,}25$.",
+      "svg": ""
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "toan-10-ck1-de-2",
+  "grade": 10,
+  "gradeName": "Khối 10",
+  "title": "Đề ôn tập học kì 1 Toán 10 năm học 2026 - 2027 - Đề 2",
+  "description": "Đề số 1 theo cấu trúc mới (12 câu trắc nghiệm nhiều lựa chọn, 2 câu Đúng/Sai gồm 8 ý và 4 câu Trả lời ngắn) kèm hình vẽ, bảng số liệu & lời giải chi tiết",
+  "questions": [
+    {
+      "n": 1,
+      "type": "mc",
+      "q": "Mệnh đề phủ định của mệnh đề “$\\forall x \\in \\mathbb{R}, x^2 - 3x + 5 > 0$” là",
+      "opts": [
+        "“$\\exists x \\in \\mathbb{R}, x^2 - 3x + 5 \\le 0$”.",
+        "“$\\exists x \\in \\mathbb{R}, x^2 - 3x + 5 < 0$”.",
+        "“$\\forall x \\in \\mathbb{R}, x^2 - 3x + 5 \\le 0$”.",
+        "“$\\exists x \\in \\mathbb{R}, x^2 - 3x + 5 \\ge 0$”."
+      ],
+      "a": "A",
+      "why": "Phủ định của lượng từ “$\\forall$” là “$\\exists$” và phủ định của quan hệ “$>$” là “$\\le$”. Vậy mệnh đề phủ định của mệnh đề đã cho là “$\\exists x \\in \\mathbb{R}, x^2 - 3x + 5 \\le 0$”.",
+      "svg": ""
+    },
+    {
+      "n": 2,
+      "type": "mc",
+      "q": "Cho hai tập hợp $A = \\{x \\in \\mathbb{N} \\mid x \\le 4\\}$ và $B = \\{1; 3; 4; 5; 6\\}$. Tập hợp $A \\setminus B$ bằng",
+      "opts": [
+        "$\\{0; 2\\}$",
+        "$\\{2\\}$",
+        "$\\{1; 3; 4\\}$",
+        "$\\{0; 2; 5; 6\\}$"
+      ],
+      "a": "A",
+      "why": "Ta viết tập hợp $A$ dưới dạng liệt kê các phần tử: $A = \\{0; 1; 2; 3; 4\\}$. Hiệu của hai tập hợp $A$ và $B$ gồm các phần tử thuộc $A$ nhưng không thuộc $B$: $A \\setminus B = \\{0; 2\\}$.",
+      "svg": ""
+    },
+    {
+      "n": 3,
+      "type": "mc",
+      "q": "Cặp số $(-1; 3)$ là một nghiệm của bất phương trình nào dưới đây?",
+      "opts": [
+        "$3x - y + 2 > 0$",
+        "$2x + y - 1 \\ge 0$",
+        "$x + 2y - 5 < 0$",
+        "$2x - y + 6 \\le 0$"
+      ],
+      "a": "B",
+      "why": "Thay $x = -1$ và $y = 3$ vào từng bất phương trình: $3(-1) - 3 + 2 = -4 < 0$ (sai); $2(-1) + 3 - 1 = 0 \\ge 0$ (đúng); $-1 + 2 \\cdot 3 - 5 = 0$ (không nhỏ hơn $0$); $2(-1) - 3 + 6 = 1 > 0$ (không thỏa $\\le 0$). Vậy cặp số $(-1; 3)$ là nghiệm của bất phương trình $2x + y - 1 \\ge 0$.",
+      "svg": ""
+    },
+    {
+      "n": 4,
+      "type": "mc",
+      "q": "Điểm nào sau đây thuộc miền nghiệm của hệ bất phương trình $\\begin{cases} 2x - y + 1 \\le 0 \\\\ x + 2y - 3 > 0 \\end{cases}$?",
+      "opts": [
+        "$M(1; 1)$",
+        "$N(2; 2)$",
+        "$P(-1; 3)$",
+        "$Q(0; 1)$"
+      ],
+      "a": "C",
+      "why": "Thay tọa độ điểm $P(-1; 3)$ vào hệ bất phương trình, ta được $2(-1) - 3 + 1 = -4 \\le 0$ (đúng) và $-1 + 2 \\cdot 3 - 3 = 2 > 0$ (đúng). Các điểm $M(1; 1)$, $N(2; 2)$ vi phạm bất phương trình thứ nhất ($2 > 0$ và $3 > 0$), còn $Q(0; 1)$ vi phạm bất phương trình thứ hai ($-1 < 0$).",
+      "svg": ""
+    },
+    {
+      "n": 5,
+      "type": "mc",
+      "q": "Cho tam giác $ABC$ có $BC = a$, $AC = b$, $AB = c$ và bán kính đường tròn ngoại tiếp là $R$. Đẳng thức nào sau đây là đúng?",
+      "opts": [
+        "$b^2 = a^2 + c^2 + 2ac\\cos B$",
+        "$b^2 = a^2 + c^2 - 2ac\\cos B$",
+        "$\\dfrac{b}{\\sin B} = R$",
+        "$b^2 = a^2 + b^2 - 2ab\\cos C$"
+      ],
+      "a": "B",
+      "why": "Theo định lí côsin trong tam giác $ABC$, bình phương một cạnh bằng tổng bình phương hai cạnh còn lại trừ đi hai lần tích hai cạnh đó với côsin của góc xen giữa chúng: $b^2 = a^2 + c^2 - 2ac\\cos B$.",
+      "svg": ""
+    },
+    {
+      "n": 6,
+      "type": "mc",
+      "q": "Cho tam giác $ABC$ có $M$ là trung điểm của cạnh $AB$ và $N$ là trung điểm của cạnh $AC$ như hình vẽ. Cặp vectơ nào sau đây là hai vectơ ngược hướng?",
+      "opts": [
+        "$\\overrightarrow{MN}$ và $\\overrightarrow{CB}$",
+        "$\\overrightarrow{MN}$ và $\\overrightarrow{BC}$",
+        "$\\overrightarrow{AM}$ và $\\overrightarrow{AB}$",
+        "$\\overrightarrow{AN}$ và $\\overrightarrow{NC}$"
+      ],
+      "a": "A",
+      "why": "Vì $MN$ là đường trung bình của $\\triangle ABC$ nên $\\overrightarrow{MN} = \\dfrac{1}{2}\\overrightarrow{BC} = -\\dfrac{1}{2}\\overrightarrow{CB}$. Do đó hai vectơ $\\overrightarrow{MN}$ và $\\overrightarrow{CB}$ ngược hướng.",
+      "svg": "<svg viewBox=\"0 0 280 175\" width=\"265\" height=\"166\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <polygon points=\"112,26 42,148 238,148\" fill=\"#f8fafc\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <line x1=\"77\" y1=\"87\" x2=\"175\" y2=\"87\" stroke=\"#0f172a\" stroke-width=\"1.8\"/>\n  <circle cx=\"77\" cy=\"87\" r=\"2.4\" fill=\"#0f172a\"/>\n  <circle cx=\"175\" cy=\"87\" r=\"2.4\" fill=\"#0f172a\"/>\n  <text x=\"108\" y=\"18\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"26\" y=\"160\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B</text>\n  <text x=\"244\" y=\"160\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">C</text>\n  <text x=\"55\" y=\"89\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">M</text>\n  <text x=\"184\" y=\"89\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">N</text>\n</svg>"
+    },
+    {
+      "n": 7,
+      "type": "mc",
+      "q": "Cho bốn điểm phân biệt $A, B, C, D$ bất kì. Đẳng thức nào dưới đây là đúng?",
+      "opts": [
+        "$\\overrightarrow{AB} - \\overrightarrow{AC} = \\overrightarrow{BC}$",
+        "$\\overrightarrow{AB} + \\overrightarrow{BC} = \\overrightarrow{CA}$",
+        "$\\overrightarrow{AB} + \\overrightarrow{CD} + \\overrightarrow{BC} = \\overrightarrow{AD}$",
+        "$\\overrightarrow{AB} + \\overrightarrow{AD} = \\overrightarrow{BD}$"
+      ],
+      "a": "C",
+      "why": "Áp dụng tính chất giao hoán và quy tắc ba điểm của phép cộng vectơ, ta có $\\overrightarrow{AB} + \\overrightarrow{CD} + \\overrightarrow{BC} = (\\overrightarrow{AB} + \\overrightarrow{BC}) + \\overrightarrow{CD} = \\overrightarrow{AC} + \\overrightarrow{CD} = \\overrightarrow{AD}$.",
+      "svg": ""
+    },
+    {
+      "n": 8,
+      "type": "mc",
+      "q": "Trong mặt phẳng tọa độ $Oxy$, cho vectơ $\\vec{a}$ được biểu diễn trên lưới ô vuông đơn vị như hình vẽ. Tọa độ của vectơ $\\vec{a}$ là",
+      "opts": [
+        "$(3; 2)$",
+        "$(2; 3)$",
+        "$(4; 2)$",
+        "$(-3; -2)$"
+      ],
+      "a": "A",
+      "why": "Quan sát hình vẽ trên lưới ô vuông đơn vị, vectơ $\\vec{a}$ có điểm đầu là $M(1; 1)$ và điểm cuối là $N(4; 3)$. Khi đó $\\vec{a} = \\overrightarrow{MN} = (4 - 1; 3 - 1) = (3; 2)$, hay $\\vec{a} = 3\\vec{i} + 2\\vec{j}$.",
+      "svg": "<svg viewBox=\"0 0 280 220\" width=\"265\" height=\"208\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <defs>\n    <marker id=\"arrBlk\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\">\n      <polygon points=\"0,1 6,3.5 0,6\" fill=\"#0f172a\"/>\n    </marker>\n    <marker id=\"arrBlu\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\">\n      <polygon points=\"0,1 6,3.5 0,6\" fill=\"#2563eb\"/>\n    </marker>\n    <marker id=\"arrRed\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\">\n      <polygon points=\"0,1 7,4 0,7\" fill=\"#dc2626\"/>\n    </marker>\n  </defs>\n  <!-- Gridlines: origin at (50, 175), 1 unit = 38px -->\n  <g stroke=\"#cbd5e1\" stroke-width=\"1\">\n    <line x1=\"50\" y1=\"23\" x2=\"240\" y2=\"23\"/>\n    <line x1=\"50\" y1=\"61\" x2=\"240\" y2=\"61\"/>\n    <line x1=\"50\" y1=\"99\" x2=\"240\" y2=\"99\"/>\n    <line x1=\"50\" y1=\"137\" x2=\"240\" y2=\"137\"/>\n    <line x1=\"88\" y1=\"23\" x2=\"88\" y2=\"175\"/>\n    <line x1=\"126\" y1=\"23\" x2=\"126\" y2=\"175\"/>\n    <line x1=\"164\" y1=\"23\" x2=\"164\" y2=\"175\"/>\n    <line x1=\"202\" y1=\"23\" x2=\"202\" y2=\"175\"/>\n    <line x1=\"240\" y1=\"23\" x2=\"240\" y2=\"175\"/>\n  </g>\n  <!-- Axes -->\n  <line x1=\"36\" y1=\"175\" x2=\"254\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#arrBlk)\"/>\n  <line x1=\"50\" y1=\"188\" x2=\"50\" y2=\"14\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#arrBlk)\"/>\n  <!-- Unit vectors i, j -->\n  <line x1=\"50\" y1=\"175\" x2=\"86\" y2=\"175\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#arrBlu)\"/>\n  <line x1=\"50\" y1=\"175\" x2=\"50\" y2=\"139\" stroke=\"#2563eb\" stroke-width=\"2.2\" marker-end=\"url(#arrBlu)\"/>\n  <!-- Vector a from (1,1)=(88,137) to (4,3)=(202,61) -->\n  <line x1=\"88\" y1=\"137\" x2=\"200\" y2=\"62\" stroke=\"#dc2626\" stroke-width=\"2.4\" marker-end=\"url(#arrRed)\"/>\n  <circle cx=\"88\" cy=\"137\" r=\"2.6\" fill=\"#dc2626\"/>\n  <!-- Labels -->\n  <text x=\"34\" y=\"192\" font-size=\"12.5\" font-style=\"italic\" fill=\"#0f172a\">O</text>\n  <text x=\"256\" y=\"189\" font-size=\"12.5\" font-style=\"italic\" fill=\"#0f172a\">x</text>\n  <text x=\"35\" y=\"22\" font-size=\"12.5\" font-style=\"italic\" fill=\"#0f172a\">y</text>\n  <text x=\"67\" y=\"194\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#2563eb\">i⃗</text>\n  <text x=\"32\" y=\"158\" font-size=\"12.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#2563eb\">j⃗</text>\n  <text x=\"134\" y=\"88\" font-size=\"13.5\" font-weight=\"bold\" font-style=\"italic\" fill=\"#dc2626\">a⃗</text>\n</svg>"
+    },
+    {
+      "n": 9,
+      "type": "mc",
+      "q": "Trong mặt phẳng tọa độ $Oxy$, cho hai điểm $A(4; -2)$ và $B(-6; 8)$. Tọa độ trung điểm $I$ của đoạn thẳng $AB$ là",
+      "opts": [
+        "$(-2; 6)$",
+        "$(-1; 3)$",
+        "$(-5; 5)$",
+        "$(-10; 10)$"
+      ],
+      "a": "B",
+      "why": "Tọa độ trung điểm $I$ của đoạn thẳng $AB$ là $x_I = \\dfrac{x_A + x_B}{2} = \\dfrac{4 + (-6)}{2} = -1$ và $y_I = \\dfrac{y_A + y_B}{2} = \\dfrac{-2 + 8}{2} = 3$. Vậy $I(-1; 3)$.",
+      "svg": ""
+    },
+    {
+      "n": 10,
+      "type": "mc",
+      "q": "Trong mặt phẳng tọa độ $Oxy$, cho hai vectơ khác vectơ-không $\\vec{u} = (x_1; y_1)$ và $\\vec{v} = (x_2; y_2)$. Khẳng định nào sau đây là sai?",
+      "opts": [
+        "$|\\vec{u}| = \\sqrt{x_1^2 + y_1^2}$",
+        "$\\vec{u} \\cdot \\vec{v} = x_1x_2 + y_1y_2$",
+        "$\\vec{u} \\perp \\vec{v} \\Leftrightarrow x_1x_2 + y_1y_2 = 0$",
+        "$\\cos(\\vec{u}, \\vec{v}) = \\dfrac{x_1x_2 - y_1y_2}{\\sqrt{x_1^2 + y_1^2} \\cdot \\sqrt{x_2^2 + y_2^2}}$"
+      ],
+      "a": "D",
+      "why": "Theo công thức tính góc giữa hai vectơ trong mặt phẳng tọa độ $Oxy$, ta có $\\cos(\\vec{u}, \\vec{v}) = \\dfrac{\\vec{u} \\cdot \\vec{v}}{|\\vec{u}| \\cdot |\\vec{v}|} = \\dfrac{x_1x_2 + y_1y_2}{\\sqrt{x_1^2 + y_1^2} \\cdot \\sqrt{x_2^2 + y_2^2}}$. Do đó công thức có tử số $x_1x_2 - y_1y_2$ ở đáp án D là sai.",
+      "svg": ""
+    },
+    {
+      "n": 11,
+      "type": "mc",
+      "q": "Kết quả đo chiều dài của một cây cầu được ghi là $\\bar{a} = 248{,}36\\text{ m} \\pm 0{,}05\\text{ m}$. Số quy tròn của số gần đúng $a = 248{,}36$ là",
+      "opts": [
+        "$248{,}4$",
+        "$248{,}3$",
+        "$248$",
+        "$248{,}36$"
+      ],
+      "a": "A",
+      "why": "Vì độ chính xác $d = 0{,}05$ đến hàng phần trăm nên ta quy tròn số gần đúng $a = 248{,}36$ đến hàng phần mười (hàng lớn hơn hàng của $d$ một hàng). Chữ số ngay sau hàng phần mười là $6 \\ge 5$ nên số quy tròn là $248{,}4$.",
+      "svg": ""
+    },
+    {
+      "n": 12,
+      "type": "mc",
+      "q": "Thống kê điểm kiểm tra thường xuyên môn Toán của một tổ gồm $10$ học sinh lớp 10 thu được mẫu số liệu sau:\n$5{,}5\\quad 7{,}0\\quad 8{,}5\\quad 4{,}0\\quad 9{,}5\\quad 6{,}5\\quad 8{,}0\\quad 7{,}5\\quad 6{,}0\\quad 9{,}0$\nKhoảng biến thiên $R$ của mẫu số liệu trên bằng",
+      "opts": [
+        "$3{,}5$",
+        "$4{,}5$",
+        "$5{,}5$",
+        "$5{,}0$"
+      ],
+      "a": "C",
+      "why": "Trong mẫu số liệu đã cho, giá trị lớn nhất là $x_{\\max} = 9{,}5$ và giá trị nhỏ nhất là $x_{\\min} = 4{,}0$. Khoảng biến thiên của mẫu số liệu là $R = x_{\\max} - x_{\\min} = 9{,}5 - 4{,}0 = 5{,}5$.",
+      "svg": ""
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "q": "Trong mặt phẳng tọa độ $Oxy$, cho ba điểm $A(-1; 4)$, $B(2; 0)$ và $C(6; 3)$. Xét tính đúng-sai của các khẳng định sau:",
+      "svg": "",
+      "items": [
+        {
+          "id": "a",
+          "text": "Tọa độ của vectơ $\\overrightarrow{AB}$ là $\\overrightarrow{AB} = (3; -4)$.",
+          "a": "Đ",
+          "why": "Đúng. Ta có $\\overrightarrow{AB} = (2 - (-1); 0 - 4) = (3; -4)$."
+        },
+        {
+          "id": "b",
+          "text": "Hai đoạn thẳng $AB$ và $BC$ có độ dài bằng nhau.",
+          "a": "Đ",
+          "why": "Đúng. Ta có $AB = |\\overrightarrow{AB}| = \\sqrt{3^2 + (-4)^2} = 5$ và $\\overrightarrow{BC} = (6 - 2; 3 - 0) = (4; 3) \\Rightarrow BC = |\\overrightarrow{BC}| = \\sqrt{4^2 + 3^2} = 5$, nên $AB = BC = 5$."
+        },
+        {
+          "id": "c",
+          "text": "Tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = 24$.",
+          "a": "S",
+          "why": "Sai. Tích vô hướng của hai vectơ là $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = 3 \\cdot 4 + (-4) \\cdot 3 = 12 - 12 = 0 \\ne 24$."
+        },
+        {
+          "id": "d",
+          "text": "Tam giác $ABC$ là tam giác vuông cân tại đỉnh $B$.",
+          "a": "Đ",
+          "why": "Đúng. Vì $\\overrightarrow{AB} \\cdot \\overrightarrow{BC} = 0$ nên $AB \\perp BC$, kết hợp với $AB = BC = 5$ suy ra $\\triangle ABC$ vuông cân tại $B$."
+        }
+      ],
+      "why": "Xem giải thích chi tiết từng ý a, b, c, d ở trên."
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "q": "Số liệu thu nhập bình quân đầu người một tháng (đơn vị: triệu đồng) của $6$ vùng kinh tế - xã hội được thống kê trong bảng bên dưới. Xét tính đúng-sai của các khẳng định sau:",
+      "svg": "<svg viewBox=\"0 0 430 198\" width=\"410\" height=\"189\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <rect x=\"10\" y=\"8\" width=\"410\" height=\"182\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.3\"/>\n  <rect x=\"10\" y=\"8\" width=\"410\" height=\"26\" fill=\"#f1f5f9\" stroke=\"#334155\" stroke-width=\"1.2\"/>\n  <line x1=\"10\" y1=\"60\" x2=\"420\" y2=\"60\" stroke=\"#334155\" stroke-width=\"1\"/>\n  <line x1=\"10\" y1=\"86\" x2=\"420\" y2=\"86\" stroke=\"#334155\" stroke-width=\"1\"/>\n  <line x1=\"10\" y1=\"112\" x2=\"420\" y2=\"112\" stroke=\"#334155\" stroke-width=\"1\"/>\n  <line x1=\"10\" y1=\"138\" x2=\"420\" y2=\"138\" stroke=\"#334155\" stroke-width=\"1\"/>\n  <line x1=\"10\" y1=\"164\" x2=\"420\" y2=\"164\" stroke=\"#334155\" stroke-width=\"1\"/>\n  <line x1=\"286\" y1=\"8\" x2=\"286\" y2=\"190\" stroke=\"#334155\" stroke-width=\"1.1\"/>\n  <text x=\"148\" y=\"25\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Vùng kinh tế - xã hội</text>\n  <text x=\"353\" y=\"25\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" fill=\"#0f172a\">Thu nhập (triệu đồng)</text>\n  <text x=\"20\" y=\"51\" font-size=\"12\" fill=\"#0f172a\">Đồng bằng sông Hồng</text>\n  <text x=\"353\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">6,4</text>\n  <text x=\"20\" y=\"77\" font-size=\"12\" fill=\"#0f172a\">Trung du và miền núi phía Bắc</text>\n  <text x=\"353\" y=\"77\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">3,5</text>\n  <text x=\"20\" y=\"103\" font-size=\"12\" fill=\"#0f172a\">Bắc Trung Bộ và Duyên hải miền Trung</text>\n  <text x=\"353\" y=\"103\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">4,3</text>\n  <text x=\"20\" y=\"129\" font-size=\"12\" fill=\"#0f172a\">Tây Nguyên</text>\n  <text x=\"353\" y=\"129\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">3,7</text>\n  <text x=\"20\" y=\"155\" font-size=\"12\" fill=\"#0f172a\">Đông Nam Bộ</text>\n  <text x=\"353\" y=\"155\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">6,7</text>\n  <text x=\"20\" y=\"181\" font-size=\"12\" fill=\"#0f172a\">Đồng bằng sông Cửu Long</text>\n  <text x=\"353\" y=\"181\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">4,8</text>\n</svg>",
+      "items": [
+        {
+          "id": "a",
+          "text": "Vùng Tây Nguyên có mức thu nhập bình quân đầu người thấp nhất trong $6$ vùng.",
+          "a": "S",
+          "why": "Sai. Vùng có mức thu nhập bình quân thấp nhất là Trung du và miền núi phía Bắc ($3{,}5$ triệu đồng), không phải Tây Nguyên ($3{,}7$ triệu đồng)."
+        },
+        {
+          "id": "b",
+          "text": "Thu nhập trung bình của $6$ vùng kinh tế - xã hội trên là $4{,}9$ triệu đồng/tháng.",
+          "a": "Đ",
+          "why": "Đúng. Số trung bình cộng $\\bar{x} = \\dfrac{3{,}5 + 3{,}7 + 4{,}3 + 4{,}8 + 6{,}4 + 6{,}7}{6} = \\dfrac{29{,}4}{6} = 4{,}9$ triệu đồng/tháng."
+        },
+        {
+          "id": "c",
+          "text": "Khoảng biến thiên của mẫu số liệu thu nhập giữa các vùng là $3{,}2$ triệu đồng.",
+          "a": "Đ",
+          "why": "Đúng. Khoảng biến thiên của mẫu số liệu là $R = 6{,}7 - 3{,}5 = 3{,}2$ triệu đồng."
+        },
+        {
+          "id": "d",
+          "text": "Nếu tất cả các vùng đều có mức thu nhập tăng thêm $1{,}5$ triệu đồng/tháng thì độ lệch chuẩn của mẫu số liệu mới không thay đổi so với số liệu ban đầu.",
+          "a": "Đ",
+          "why": "Đúng. Khi cộng thêm cùng một hằng số $c = 1{,}5$ vào mọi giá trị thì số trung bình cũng tăng thêm $1{,}5$, do đó hiệu $(x_i + 1{,}5) - (\\bar{x} + 1{,}5) = x_i - \\bar{x}$ không đổi nên phương sai và độ lệch chuẩn không thay đổi."
+        }
+      ],
+      "why": "Xem giải thích chi tiết từng ý a, b, c, d ở trên."
+    },
+    {
+      "n": 15,
+      "type": "sa",
+      "q": "Cho hai tập hợp $A = (-\\infty; 8]$ và $B = (3; 15)$. Biết tập hợp $B \\setminus A = (a; b)$. Tính giá trị của biểu thức $S = 3a - 2b$.",
+      "a": "-6",
+      "why": "Ta có hiệu của hai tập hợp $B = (3; 15)$ và $A = (-\\infty; 8]$ là $B \\setminus A = (8; 15) \\Rightarrow a = 8$, $b = 15$. Khi đó $S = 3a - 2b = 3 \\cdot 8 - 2 \\cdot 15 = 24 - 30 = -6$.",
+      "svg": ""
+    },
+    {
+      "n": 16,
+      "type": "sa",
+      "q": "Khoảng cách từ điểm $C$ đến điểm $B$ không thể đo trực tiếp được vì phải qua một đầm lầy. Người ta chọn một điểm $A$ trên đất liền sao cho có thể đo được khoảng cách $AC = 240\\text{ m}$, $AB = 300\\text{ m}$ và góc $\\widehat{CAB} = 110^\\circ$ như hình vẽ. Khoảng cách $CB$ bằng bao nhiêu mét (làm tròn kết quả đến hàng đơn vị)?",
+      "a": "444",
+      "unit": "m",
+      "why": "Áp dụng định lí côsin trong tam giác $ABC$, ta có $BC^2 = AC^2 + AB^2 - 2 \\cdot AC \\cdot AB \\cdot \\cos\\widehat{CAB} = 240^2 + 300^2 - 2 \\cdot 240 \\cdot 300 \\cdot \\cos 110^\\circ \\approx 196\\,850{,}9$. Suy ra $BC \\approx \\sqrt{196\\,850{,}9} \\approx 443{,}68 \\approx 444\\text{ (m)}$.",
+      "svg": "<svg viewBox=\"0 0 360 185\" width=\"340\" height=\"175\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <!-- Land & marsh background -->\n  <rect x=\"10\" y=\"10\" width=\"340\" height=\"165\" rx=\"8\" fill=\"#ecfdf5\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <ellipse cx=\"180\" cy=\"58\" rx=\"130\" ry=\"36\" fill=\"#dbeafe\" stroke=\"#93c5fd\" stroke-width=\"1.4\"/>\n  <!-- Dashed CB across marsh -->\n  <line x1=\"62\" y1=\"56\" x2=\"298\" y2=\"56\" stroke=\"#2563eb\" stroke-width=\"1.8\" stroke-dasharray=\"6,4\"/>\n  <!-- Triangle sides AC and AB -->\n  <line x1=\"162\" y1=\"146\" x2=\"62\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <line x1=\"162\" y1=\"146\" x2=\"298\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"2\"/>\n  <!-- Angle arc 110 deg at A -->\n  <path d=\"M 142,128 A 27,27 0 0,1 185,131\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\"/>\n  <!-- Vertices -->\n  <circle cx=\"62\" cy=\"56\" r=\"4\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <circle cx=\"298\" cy=\"56\" r=\"4\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <circle cx=\"162\" cy=\"146\" r=\"4\" fill=\"#ffffff\" stroke=\"#dc2626\" stroke-width=\"2\"/>\n  <!-- Labels -->\n  <rect x=\"48\" y=\"30\" width=\"20\" height=\"18\" rx=\"4\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/>\n  <text x=\"58\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">C</text>\n  <rect x=\"292\" y=\"30\" width=\"20\" height=\"18\" rx=\"4\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/>\n  <text x=\"302\" y=\"43\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B</text>\n  <rect x=\"152\" y=\"154\" width=\"20\" height=\"18\" rx=\"4\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1\"/>\n  <text x=\"162\" y=\"167\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"165\" y=\"114\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"bold\" fill=\"#dc2626\">110°</text>\n  <text x=\"82\" y=\"114\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">240 m</text>\n  <text x=\"236\" y=\"114\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">300 m</text>\n</svg>"
+    },
+    {
+      "n": 17,
+      "type": "sa",
+      "q": "Hai ngôi nhà $A$ và $B$ nằm cùng một bên bờ sông thẳng. Khoảng cách từ hai nhà đến bờ sông lần lượt là $OA = 180\\text{ m}$, $BP = 270\\text{ m}$ ($OA \\perp OP$, $BP \\perp OP$) và đoạn bờ sông $OP = 450\\text{ m}$ như hình vẽ. Các kỹ sư cần chọn một vị trí $M$ trên đoạn bờ sông $OP$ để xây dựng trạm cấp nước sạch sao cho tổng chiều dài đường ống dẫn nước $MA + MB$ từ trạm đến hai nhà là nhỏ nhất. Tính khoảng cách từ vị trí $M$ đến điểm $O$ (đơn vị: mét).",
+      "a": "180",
+      "unit": "m",
+      "why": "Chọn hệ trục tọa độ $Oxy$ với $O(0; 0)$, $A(0; 180)$, $P(450; 0)$, $B(450; 270)$ và $M(x; 0)$ ($0 \\le x \\le 450$). Gọi $A'(0; -180)$ là điểm đối xứng với $A$ qua $Ox$, khi đó $MA = MA'$ nên $MA + MB = MA' + MB \\ge A'B$. Tổng nhỏ nhất khi $A', M, B$ thẳng hàng, tức $\\overrightarrow{A'M} = (x; 180)$ và $\\overrightarrow{A'B} = (450; 450)$ cùng phương: $\\dfrac{x}{450} = \\dfrac{180}{450} \\Leftrightarrow x = 180\\text{ (m)}$.",
+      "svg": "<svg viewBox=\"0 0 320 205\" width=\"300\" height=\"192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\">\n  <defs>\n    <marker id=\"arrAxis\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\">\n      <polygon points=\"0,1 6,3.5 0,6\" fill=\"#0f172a\"/>\n    </marker>\n  </defs>\n  <!-- Axes Ox, Oy -->\n  <line x1=\"46\" y1=\"172\" x2=\"286\" y2=\"172\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#arrAxis)\"/>\n  <line x1=\"46\" y1=\"172\" x2=\"46\" y2=\"24\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#arrAxis)\"/>\n  <!-- Vertical BP -->\n  <line x1=\"250\" y1=\"172\" x2=\"250\" y2=\"48\" stroke=\"#0f172a\" stroke-width=\"1.6\"/>\n  <!-- Segments AM and MB (M at x=46 + 0.4*204 = 127.6) -->\n  <line x1=\"46\" y1=\"90\" x2=\"127.6\" y2=\"172\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <line x1=\"127.6\" y1=\"172\" x2=\"250\" y2=\"48\" stroke=\"#2563eb\" stroke-width=\"2\"/>\n  <!-- Points -->\n  <circle cx=\"46\" cy=\"172\" r=\"2.5\" fill=\"#0f172a\"/>\n  <circle cx=\"46\" cy=\"90\" r=\"3\" fill=\"#dc2626\"/>\n  <circle cx=\"127.6\" cy=\"172\" r=\"3\" fill=\"#2563eb\"/>\n  <circle cx=\"250\" cy=\"172\" r=\"2.5\" fill=\"#0f172a\"/>\n  <circle cx=\"250\" cy=\"48\" r=\"3\" fill=\"#dc2626\"/>\n  <!-- Labels -->\n  <text x=\"30\" y=\"188\" font-size=\"12.5\" font-style=\"italic\" fill=\"#0f172a\">O</text>\n  <text x=\"30\" y=\"32\" font-size=\"12.5\" font-style=\"italic\" fill=\"#0f172a\">y</text>\n  <text x=\"288\" y=\"188\" font-size=\"12.5\" font-style=\"italic\" fill=\"#0f172a\">x</text>\n  <text x=\"28\" y=\"94\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">A</text>\n  <text x=\"122\" y=\"190\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">M</text>\n  <text x=\"246\" y=\"190\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">P</text>\n  <text x=\"246\" y=\"38\" font-size=\"13\" font-weight=\"bold\" font-style=\"italic\" fill=\"#0f172a\">B</text>\n</svg>"
+    },
+    {
+      "n": 18,
+      "type": "sa",
+      "q": "Trung tâm Dự báo Khí tượng Thủy văn theo dõi lộ trình của một cơn bão trên bản đồ vệ tinh được gắn hệ trục tọa độ $Oxy$ (đơn vị độ dài trên các trục là km). Giả sử tâm bão chuyển động thẳng đều theo một hướng cố định. Lúc 6 giờ 00, tâm bão ở vị trí điểm $A(80; -30)$. Lúc 8 giờ 00 cùng ngày, tâm bão di chuyển đến vị trí điểm $B(120; 10)$. Nếu giữ nguyên tốc độ và hướng di chuyển thì đến 11 giờ 00 trưa cùng ngày, tâm bão sẽ ở vị trí điểm $C(x; y)$. Tính giá trị của biểu thức $T = x - 3y$.",
+      "a": "-30",
+      "why": "Thời gian tâm bão di chuyển từ $A$ đến $B$ (6h đến 8h) là $2$ giờ, từ $A$ đến $C$ (6h đến 11h) là $5$ giờ nên $\\overrightarrow{AC} = \\dfrac{5}{2}\\overrightarrow{AB}$. Ta có $\\overrightarrow{AB} = (120 - 80; 10 - (-30)) = (40; 40)$ và $\\overrightarrow{AC} = (x - 80; y + 30) = \\dfrac{5}{2}(40; 40) = (100; 100)$, suy ra $x = 180$, $y = 70$. Vậy $T = x - 3y = 180 - 3 \\cdot 70 = -30$.",
+      "svg": ""
+    }
+  ]
+}
