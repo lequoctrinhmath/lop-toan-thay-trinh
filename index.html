@@ -1938,16 +1938,80 @@ async function upload() {
   }
 }
 
+let adminResultsCache = [];
+
+function showResultDetail(idx) {
+  const r = adminResultsCache[idx];
+  const box = $('resultDetailBox');
+  if (!r || !box) return;
+  const score = r.score !== undefined ? r.score : 0;
+  const total = r.total !== undefined ? r.total : 0;
+  const tenPoint = total > 0 ? ((score / total) * 10).toFixed(1) : '0.0';
+
+  let gridHtml = '';
+  if (Array.isArray(r.details) && r.details.length > 0) {
+    gridHtml = `
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(175px, 1fr)); gap:8px; margin-top:10px;">
+        ${r.details.map(d => {
+          if (d.type === 'tf') {
+            const subHtml = (d.items || []).map(it =>
+              `<span style="display:inline-block; margin-right:6px; color:${it.ok ? '#065f46' : '#991b1b'}; font-weight:700;">${esc(it.id)}:${esc(it.user)}${it.ok ? '✔' : `→${esc(it.ans)}`}</span>`
+            ).join('');
+            return `
+              <div style="padding:8px 10px; border-radius:8px; border:1px solid ${d.ok ? '#10b981' : '#f59e0b'}; background:${d.ok ? '#ecfdf5' : '#fffbeb'}; font-size:0.82rem;">
+                <div style="font-weight:800; color:${d.ok ? '#065f46' : '#92400e'}; margin-bottom:2px;">
+                  ${d.ok ? '✔' : '⚡'} Câu ${d.n} (Đ/S: ${d.points !== undefined ? d.points : 0}đ)
+                </div>
+                <div>${subHtml}</div>
+              </div>
+            `;
+          }
+          return `
+            <div style="padding:8px 10px; border-radius:8px; border:1px solid ${d.ok ? '#10b981' : '#ef4444'}; background:${d.ok ? '#ecfdf5' : '#fef2f2'}; font-size:0.82rem;">
+              <div style="font-weight:800; color:${d.ok ? '#065f46' : '#991b1b'};">
+                ${d.ok ? '✔' : '✘'} Câu ${d.n}
+              </div>
+              <div style="color:#334155;">
+                Chọn: <b>${esc(d.user)}</b>${d.ok ? '' : ` | Đúng: <b style="color:#065f46;">${esc(d.ans)}</b>`}
+              </div>
+            </div>
+          `;
+        }).join('')}
+      </div>
+    `;
+  } else {
+    gridHtml = `<p style="margin-top:8px; font-size:0.85rem; color:#64748b;">Bài làm này nộp trước khi bật tính năng lưu chi tiết từng câu.</p>`;
+  }
+
+  box.innerHTML = `
+    <div style="margin-top:14px; padding:14px; border:2px solid #93c5fd; border-radius:12px; background:#f8fafc;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+        <div>
+          <b style="font-size:1rem; color:#1e3a8a;">🔍 Chi tiết bài làm: ${esc(r.name)} (${esc(r.cls)})</b>
+          <div style="font-size:0.84rem; color:#475569;">${esc(r.examTitle || '')} — <b>${score}/${total}</b> (${tenPoint}đ)</div>
+        </div>
+        <button type="button" style="width:auto; padding:5px 10px; font-size:0.8rem; background:#e2e8f0; color:#334155; border:none; border-radius:8px; font-weight:700; cursor:pointer;" onclick="$('resultDetailBox').innerHTML=''">✕ Đóng</button>
+      </div>
+      ${r.correctText ? `<div style="margin-top:8px; font-size:0.84rem;"><b style="color:#15803d;">✔ Câu đúng:</b> ${esc(r.correctText)}</div>` : ''}
+      ${r.wrongText ? `<div style="margin-top:4px; font-size:0.84rem;"><b style="color:#b91c1c;">✘ Câu sai / Chưa đúng:</b> ${esc(r.wrongText)}</div>` : ''}
+      ${gridHtml}
+    </div>
+  `;
+  box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
 async function results() {
   if (!$('pass').value) return $('amsg').textContent = 'Vui lòng nhập mật khẩu giáo viên!';
   try {
     const rs = await api('/api/results', { headers: H() });
+    adminResultsCache = rs || [];
     if (!rs || !rs.length) {
       $('rtable').innerHTML = '<p style="margin-top:10px; color:#64748b;">Chưa có học sinh nào nộp bài.</p>';
       return;
     }
     $('rtable').innerHTML = `
       <h4 style="margin-top:16px; margin-bottom:8px; color:#1e293b; font-weight:800;">📊 Kết Quả Làm Bài Của Học Sinh (${rs.length} lượt thi):</h4>
+      <div id="resultDetailBox"></div>
       <table>
         <tr>
           <th>STT</th>
@@ -1970,7 +2034,8 @@ async function results() {
               <td><span class="badge-grade">${esc(r.cls)}</span></td>
               <td style="font-size:0.85rem;">${esc(r.examTitle || r.exam || '')}</td>
               <td><b>${score}/${total}</b> <span style="color:#2563eb; font-weight:800;">(${tenPoint}đ)</span></td>
-              <td>
+              <td style="white-space:nowrap;">
+                <button type="button" style="width:auto; padding:4px 8px; font-size:0.78rem; background:#dbeafe; color:#1d4ed8; border:1px solid #93c5fd; border-radius:6px; cursor:pointer; margin-right:4px; font-weight:700;" onclick="showResultDetail(${i})">🔍 Chi tiết</button>
                 <button type="button" style="width:auto; padding:4px 8px; font-size:0.78rem; background:#fee2e2; color:#b91c1c; border:1px solid #f87171; border-radius:6px; cursor:pointer;" onclick="deleteResult(${i})">Xóa</button>
               </td>
             </tr>
@@ -1992,7 +2057,7 @@ async function exportCSV() {
       alert('Chưa có kết quả học sinh nào để xuất file!');
       return;
     }
-    let csv = '\uFEFFSTT,Họ và tên,Lớp,Khối,Bài kiểm tra,Số câu đúng,Tổng số câu,Điểm hệ 10,Thời gian nộp\n';
+    let csv = '\uFEFFSTT,Họ và tên,Lớp,Khối,Bài kiểm tra,Số câu đúng,Tổng số câu,Điểm hệ 10,Thời gian nộp,Câu làm đúng,Câu sai / Chưa đúng\n';
     rs.forEach((r, i) => {
       const name = `"${(r.name || '').replace(/"/g, '""')}"`;
       const cls = `"${(r.cls || '').replace(/"/g, '""')}"`;
@@ -2002,7 +2067,9 @@ async function exportCSV() {
       const total = r.total !== undefined ? r.total : 0;
       const tenPoint = total > 0 ? ((score / total) * 10).toFixed(1) : '0.0';
       const date = `"${new Date(r.at).toLocaleString('vi-VN')}"`;
-      csv += `${i + 1},${name},${cls},${grade},${title},${score},${total},${tenPoint},${date}\n`;
+      const okCols = `"${(r.correctText || '').replace(/"/g, '""')}"`;
+      const badCols = `"${(r.wrongText || '').replace(/"/g, '""')}"`;
+      csv += `${i + 1},${name},${cls},${grade},${title},${score},${total},${tenPoint},${date},${okCols},${badCols}\n`;
     });
     const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
     const url = URL.createObjectURL(blob);

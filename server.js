@@ -522,6 +522,40 @@ app.post('/api/submit', (req, res) => {
   const finalScore = Math.round(earnedScore * 10) / 10;
   const total = e.questions.length;
 
+  const correctParts = [];
+  const wrongParts = [];
+  const details = review.map(r => {
+    if (r.type === 'tf') {
+      const items = (r.itemResults || []).map(it => ({
+        id: it.id,
+        ok: !!it.isCorrect,
+        user: it.userChoice || 'Trống',
+        ans: it.correctAnswer
+      }));
+      const okIds = items.filter(it => it.ok).map(it => it.id);
+      const badItems = items.filter(it => !it.ok);
+      if (okIds.length === items.length && items.length > 0) {
+        correctParts.push(String(r.n));
+      } else if (okIds.length > 0) {
+        correctParts.push(`${r.n}(${okIds.join(',')})`);
+      }
+      badItems.forEach(it => {
+        wrongParts.push(`${r.n}${it.id} (${it.user}→${it.ans})`);
+      });
+      return { n: r.n, type: 'tf', ok: !!r.isCorrect, points: r.points, items };
+    }
+    const userVal = r.userChoice ? String(r.userChoice) : 'Trống';
+    if (r.isCorrect) {
+      correctParts.push(String(r.n));
+    } else {
+      wrongParts.push(`${r.n} (${userVal}→${r.a})`);
+    }
+    return { n: r.n, type: r.type, ok: !!r.isCorrect, user: userVal, ans: r.a };
+  });
+
+  const correctText = correctParts.length ? correctParts.join(', ') : 'Không có';
+  const wrongText = wrongParts.length ? wrongParts.join('; ') : 'Không có (Đúng hết!)';
+
   const record = {
     examId: e.id || examId || '',
     examTitle: e.title,
@@ -531,6 +565,9 @@ app.post('/api/submit', (req, res) => {
     cls,
     score: finalScore,
     total,
+    correctText,
+    wrongText,
+    details,
     at: new Date().toISOString()
   };
 
