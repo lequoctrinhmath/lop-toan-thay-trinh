@@ -1,0 +1,276 @@
+{
+  "id": "toan-9-ck1-de-2",
+  "grade": 9,
+  "gradeName": "Khối 9",
+  "title": "Đề ôn tập học kì 1 Toán 9 năm học 2026 - 2027 - Đề 2",
+  "description": "Bộ đề ôn tập cuối HK1 Toán 9 năm học 2026 - 2027 theo cấu trúc Công văn 7991: 12 câu trắc nghiệm nhiều phương án lựa chọn, 2 câu Đúng/Sai (8 ý) và 4 câu Trả lời ngắn kèm hình vẽ trực quan & lời giải chi tiết",
+  "questions": [
+    {
+      "n": 1,
+      "type": "mc",
+      "q": "Cặp số nào sau đây là nghiệm của hệ phương trình $\\begin{cases} x + y = 5 \\\\ 2x - y = 1 \\end{cases}$?",
+      "opts": [
+        "$(3; 2)$.",
+        "$(1; 1)$.",
+        "$(2; 3)$.",
+        "$(4; 1)$."
+      ],
+      "a": "C",
+      "why": "Với $(2; 3)$: $2 + 3 = 5$ và $2 \\cdot 2 - 3 = 1$, cả hai phương trình đều đúng nên $(2; 3)$ là nghiệm của hệ.\n$(3; 2)$ và $(4; 1)$ chỉ thỏa mãn phương trình thứ nhất ($2 \\cdot 3 - 2 = 4 \\ne 1$; $2 \\cdot 4 - 1 = 7 \\ne 1$); $(1; 1)$ chỉ thỏa mãn phương trình thứ hai ($1 + 1 = 2 \\ne 5$).",
+      "svg": ""
+    },
+    {
+      "n": 2,
+      "type": "mc",
+      "q": "Phương trình nào sau đây là phương trình bậc nhất hai ẩn?",
+      "opts": [
+        "$0x + 0y = 5$.",
+        "$4x - \\dfrac{1}{2}y = 1$.",
+        "$2xy + y = 3$.",
+        "$\\dfrac{3}{x} + y = 2$."
+      ],
+      "a": "B",
+      "why": "Phương trình bậc nhất hai ẩn có dạng $ax + by = c$, trong đó $a, b, c$ là các số đã biết, $a \\ne 0$ hoặc $b \\ne 0$.\n$4x - \\dfrac{1}{2}y = 1$ có $a = 4$, $b = -\\dfrac{1}{2}$, $c = 1$ nên là phương trình bậc nhất hai ẩn.\n$0x + 0y = 5$ có $a = b = 0$; $2xy + y = 3$ chứa hạng tử $xy$; $\\dfrac{3}{x} + y = 2$ có ẩn ở mẫu, nên đều không phải.",
+      "svg": ""
+    },
+    {
+      "n": 3,
+      "type": "mc",
+      "q": "Cho hệ phương trình $\\begin{cases} 3x - y = 4 \\\\ 2x + y = 6 \\end{cases}$. Cộng từng vế hai phương trình của hệ, ta được phương trình",
+      "opts": [
+        "$5x = 2$.",
+        "$x = 10$.",
+        "$5x = 10$.",
+        "$5x - 2y = 10$."
+      ],
+      "a": "C",
+      "why": "Cộng từng vế hai phương trình của hệ:\n$(3x - y) + (2x + y) = 4 + 6 \\Leftrightarrow 5x = 10$.",
+      "svg": ""
+    },
+    {
+      "n": 4,
+      "type": "mc",
+      "q": "Số nào sau đây là một nghiệm của bất phương trình $3x - 7 > 2$?",
+      "opts": [
+        "$x = 3$.",
+        "$x = 4$.",
+        "$x = 2$.",
+        "$x = -4$."
+      ],
+      "a": "B",
+      "why": "Thay $x = 4$: $3 \\cdot 4 - 7 = 5 > 2$ (đúng).\nThay $x = 3$: $3 \\cdot 3 - 7 = 2$, không lớn hơn $2$; thay $x = 2$ được $-1$; thay $x = -4$ được $-19$; đều không thỏa mãn.",
+      "svg": ""
+    },
+    {
+      "n": 5,
+      "type": "mc",
+      "q": "Cho số thực $a \\ge 2$. Khẳng định nào sau đây luôn đúng?",
+      "opts": [
+        "$5 - 3a \\le -1$.",
+        "$5 - 3a \\ge -1$.",
+        "$5 - 3a \\le -6$.",
+        "$5 - 3a \\ge 11$."
+      ],
+      "a": "A",
+      "why": "Từ $a \\ge 2$, nhân hai vế với $-3 < 0$ (đổi chiều): $-3a \\le -6$.\nCộng $5$ vào hai vế: $5 - 3a \\le -1$.\nPhương án $5 - 3a \\ge -1$ là lỗi quên đổi chiều khi nhân với $-3$.",
+      "svg": ""
+    },
+    {
+      "n": 6,
+      "type": "mc",
+      "q": "Điều kiện xác định của căn thức $\\sqrt{x - 7}$ là",
+      "opts": [
+        "$x > 7$.",
+        "$x \\le 7$.",
+        "$x \\ge 7$.",
+        "$x \\ge -7$."
+      ],
+      "a": "C",
+      "why": "$\\sqrt{x - 7}$ xác định khi $x - 7 \\ge 0$, tức là $x \\ge 7$.",
+      "svg": ""
+    },
+    {
+      "n": 7,
+      "type": "mc",
+      "q": "Với mọi số thực $a$, biểu thức $\\sqrt[3]{-a^3}$ bằng",
+      "opts": [
+        "$a$.",
+        "$|a|$.",
+        "$-|a|$.",
+        "$-a$."
+      ],
+      "a": "D",
+      "why": "Ta có $-a^3 = (-a)^3$ nên $\\sqrt[3]{-a^3} = \\sqrt[3]{(-a)^3} = -a$ với mọi số thực $a$.\nLỗi thường gặp: nhầm với căn bậc hai ($\\sqrt{A^2} = |A|$) nên viết thêm dấu giá trị tuyệt đối.",
+      "svg": ""
+    },
+    {
+      "n": 8,
+      "type": "mc",
+      "q": "Trục căn thức ở mẫu, ta được $\\dfrac{3}{\\sqrt{6}}$ bằng",
+      "opts": [
+        "$\\dfrac{\\sqrt{6}}{3}$.",
+        "$\\dfrac{\\sqrt{6}}{2}$.",
+        "$3\\sqrt{6}$.",
+        "$\\dfrac{\\sqrt{6}}{6}$."
+      ],
+      "a": "B",
+      "why": "$\\dfrac{3}{\\sqrt{6}} = \\dfrac{3\\sqrt{6}}{6} = \\dfrac{\\sqrt{6}}{2}$.",
+      "svg": ""
+    },
+    {
+      "n": 9,
+      "type": "mc",
+      "q": "Giá trị của $\\cot 30^\\circ$ là",
+      "opts": [
+        "$\\dfrac{\\sqrt{3}}{3}$.",
+        "$\\sqrt{3}$.",
+        "$\\dfrac{\\sqrt{3}}{2}$.",
+        "$\\dfrac{1}{2}$."
+      ],
+      "a": "B",
+      "why": "Theo bảng tỉ số lượng giác của các góc đặc biệt: $\\tan 30^\\circ = \\dfrac{\\sqrt{3}}{3}$ nên $\\cot 30^\\circ = \\sqrt{3}$.\nLỗi thường gặp: nhầm với $\\tan 30^\\circ = \\dfrac{\\sqrt{3}}{3}$, $\\cos 30^\\circ = \\dfrac{\\sqrt{3}}{2}$ hoặc $\\sin 30^\\circ = \\dfrac{1}{2}$.",
+      "svg": ""
+    },
+    {
+      "n": 10,
+      "type": "mc",
+      "q": "Từ đỉnh một ngọn hải đăng cao $30\\text{ m}$ so với mặt nước biển, người quan sát nhìn thấy một con thuyền với góc hạ $30^\\circ$ (góc tạo bởi tia nhìn và phương nằm ngang). Khoảng cách từ con thuyền đến chân hải đăng là",
+      "opts": [
+        "$30\\sqrt{3}\\text{ m}$.",
+        "$10\\sqrt{3}\\text{ m}$.",
+        "$60\\text{ m}$.",
+        "$15\\text{ m}$."
+      ],
+      "a": "A",
+      "why": "Gọi $A$ là đỉnh hải đăng, $H$ là chân hải đăng, $T$ là con thuyền. Tam giác $AHT$ vuông tại $H$, $AH = 30\\text{ m}$.\nGóc hạ bằng góc $\\widehat{ATH}$ (so le trong) nên $\\widehat{ATH} = 30^\\circ$.\nDo đó $HT = AH \\cdot \\cot 30^\\circ = 30\\sqrt{3}\\text{ m}$.\nLỗi thường gặp: dùng $\\tan 30^\\circ$ thay cho $\\cot 30^\\circ$ (được $10\\sqrt{3}\\text{ m}$) hoặc tính độ dài tia nhìn $AT = 60\\text{ m}$.",
+      "svg": "<svg viewBox=\"0 0 340 190\" width=\"340\" height=\"190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;display:block;margin:8px auto;\"><line x1=\"35\" y1=\"155\" x2=\"310\" y2=\"155\" stroke=\"#2563eb\" stroke-width=\"2\"/><line x1=\"65\" y1=\"38\" x2=\"305\" y2=\"38\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-dasharray=\"5,4\"/><line x1=\"65\" y1=\"38\" x2=\"65\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"2\"/><line x1=\"65\" y1=\"38\" x2=\"268\" y2=\"155\" stroke=\"#0f172a\" stroke-width=\"2\"/><polyline points=\"65,145 75,145 75,155\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.5\"/><path d=\"M 101 38 A 36 36 0 0 1 96.2 56\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.6\"/><circle cx=\"65\" cy=\"38\" r=\"2.8\" fill=\"#0f172a\"/><circle cx=\"268\" cy=\"155\" r=\"3\" fill=\"#0f172a\"/><text x=\"65\" y=\"25\" font-size=\"13\" fill=\"#475569\" text-anchor=\"middle\" font-family=\"sans-serif\">hải đăng</text><text x=\"56\" y=\"101\" font-size=\"13\" fill=\"#0f172a\" text-anchor=\"end\" font-family=\"sans-serif\">30 m</text><text x=\"108\" y=\"54\" font-size=\"13\" fill=\"#2563eb\" font-weight=\"bold\" font-family=\"sans-serif\">30°</text><text x=\"268\" y=\"174\" font-size=\"13\" fill=\"#475569\" text-anchor=\"middle\" font-family=\"sans-serif\">con thuyền</text></svg>"
+    },
+    {
+      "n": 11,
+      "type": "mc",
+      "q": "Diện tích của hình vành khuyên giới hạn bởi hai đường tròn đồng tâm có bán kính $6\\text{ cm}$ và $2\\text{ cm}$ bằng",
+      "opts": [
+        "$16\\pi\\text{ cm}^2$.",
+        "$40\\pi\\text{ cm}^2$.",
+        "$8\\pi\\text{ cm}^2$.",
+        "$32\\pi\\text{ cm}^2$."
+      ],
+      "a": "D",
+      "why": "Diện tích hình vành khuyên là:\n$S = \\pi(R^2 - r^2) = \\pi(6^2 - 2^2) = \\pi(36 - 4) = 32\\pi\\text{ (cm}^2\\text{)}$.",
+      "svg": "<svg viewBox=\"0 0 280 210\" width=\"280\" height=\"210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"max-width:100%;height:auto;display:block;margin:8px auto;\"><circle cx=\"140\" cy=\"105\" r=\"82\" fill=\"#e2e8f0\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"140\" cy=\"105\" r=\"28\" fill=\"#ffffff\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"140\" y1=\"105\" x2=\"207\" y2=\"58\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"105\" x2=\"112\" y2=\"105\" stroke=\"#0f172a\" stroke-width=\"1.6\"/><circle cx=\"140\" cy=\"105\" r=\"2.5\" fill=\"#0f172a\"/><text x=\"176\" y=\"71\" font-size=\"13\" fill=\"#0f172a\" font-family=\"sans-serif\">6 cm</text><text x=\"126\" y=\"99\" font-size=\"11\" fill=\"#0f172a\" text-anchor=\"middle\" font-family=\"sans-serif\">2 cm</text></svg>"
+    },
+    {
+      "n": 12,
+      "type": "mc",
+      "q": "Bánh trước của một chiếc xe đạp có bán kính $35\\text{ cm}$. Khi xe đi được quãng đường $1{,}1\\text{ km}$ (bánh xe lăn không trượt) thì bánh trước quay được bao nhiêu vòng? (Lấy $\\pi \\approx \\dfrac{22}{7}$.)",
+      "opts": [
+        "$250$ vòng.",
+        "$500$ vòng.",
+        "$1\\,000$ vòng.",
+        "$50$ vòng."
+      ],
+      "a": "B",
+      "why": "Mỗi vòng bánh xe đi được quãng đường bằng chu vi bánh:\n$C = 2\\pi R \\approx 2 \\cdot \\dfrac{22}{7} \\cdot 35 = 220\\text{ (cm)}$.\nĐổi $1{,}1\\text{ km} = 110\\,000\\text{ cm}$.\nSố vòng bánh xe quay được là: $110\\,000 : 220 = 500$ (vòng).",
+      "svg": ""
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "q": "Trên một cánh đồng cấy $60\\text{ ha}$ giống lúa mới và $40\\text{ ha}$ giống lúa cũ, thu hoạch được tất cả $460$ tấn thóc. Biết rằng $3\\text{ ha}$ trồng lúa mới thu hoạch được ít hơn $4\\text{ ha}$ trồng lúa cũ là $1$ tấn. Gọi năng suất lúa mới và lúa cũ trên $1\\text{ ha}$ lần lượt là $x$, $y$ (tấn/ha).",
+      "svg": "",
+      "items": [
+        {
+          "id": "a",
+          "text": "Điều kiện là $x \\in \\mathbb{N}^*$, $y \\in \\mathbb{N}^*$.",
+          "a": "S",
+          "why": "Sai. Năng suất không nhất thiết là số tự nhiên; điều kiện đúng là $x > 0$, $y > 0$."
+        },
+        {
+          "id": "b",
+          "text": "Tổng sản lượng thóc thu hoạch theo $x, y$ là $60x + 40y$ (tấn).",
+          "a": "Đ",
+          "why": "Đúng. $60\\text{ ha}$ lúa mới thu $60x$ tấn, $40\\text{ ha}$ lúa cũ thu $40y$ tấn; tổng là $60x + 40y$ (tấn)."
+        },
+        {
+          "id": "c",
+          "text": "Phương trình $3x - 4y = 1$ thể hiện $3\\text{ ha}$ trồng lúa mới thu hoạch được ít hơn $4\\text{ ha}$ trồng lúa cũ là $1$ tấn.",
+          "a": "S",
+          "why": "Sai. $3\\text{ ha}$ lúa mới thu $3x$ tấn, $4\\text{ ha}$ lúa cũ thu $4y$ tấn; $3x$ ít hơn $4y$ là $1$ tấn nên $4y - 3x = 1$, không phải $3x - 4y = 1$."
+        },
+        {
+          "id": "d",
+          "text": "Năng suất lúa mới trên $1\\text{ ha}$ là $5$ tấn.",
+          "a": "Đ",
+          "why": "Đúng. Giải hệ $\\begin{cases} 60x + 40y = 460 \\\\ -3x + 4y = 1 \\end{cases}$ (tức $3x + 2y = 23$ và $-3x + 4y = 1$): cộng vế theo vế được $6y = 24 \\Rightarrow y = 4$; suy ra $x = 5$."
+        }
+      ],
+      "why": "Xem giải thích chi tiết từng ý a, b, c, d ở trên."
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "q": "Cho tam giác $ABC$ vuông tại $A$ có $AB = 6\\text{ cm}$, $AC = 8\\text{ cm}$.",
+      "svg": "",
+      "items": [
+        {
+          "id": "a",
+          "text": "$BC = 10\\text{ cm}$.",
+          "a": "Đ",
+          "why": "Đúng. Áp dụng định lí Pythagore: $BC^2 = AB^2 + AC^2 = 36 + 64 = 100$, nên $BC = 10\\text{ cm}$."
+        },
+        {
+          "id": "b",
+          "text": "$\\sin C = \\dfrac{3}{5}$.",
+          "a": "Đ",
+          "why": "Đúng. $\\sin C = \\dfrac{AB}{BC} = \\dfrac{6}{10} = \\dfrac{3}{5}$."
+        },
+        {
+          "id": "c",
+          "text": "$\\cot B = \\dfrac{3}{5}$.",
+          "a": "S",
+          "why": "Sai. $\\cot B = \\dfrac{AB}{AC} = \\dfrac{6}{8} = \\dfrac{3}{4}$, không phải $\\dfrac{3}{5}$."
+        },
+        {
+          "id": "d",
+          "text": "Gọi $H$ là chân đường cao kẻ từ $A$. Khi đó $AH = 4{,}8\\text{ cm}$.",
+          "a": "Đ",
+          "why": "Đúng. Tam giác $ABH$ vuông tại $H$: $AH = AB \\cdot \\sin B = 6 \\cdot \\dfrac{AC}{BC} = 6 \\cdot \\dfrac{8}{10} = 4{,}8\\text{ (cm)}$."
+        }
+      ],
+      "why": "Xem giải thích chi tiết từng ý a, b, c, d ở trên."
+    },
+    {
+      "n": 15,
+      "type": "sa",
+      "q": "Cho số thực $x$ thỏa mãn $x \\ge 3$. Giá trị nhỏ nhất của biểu thức $A = 5x - 7$ bằng bao nhiêu?",
+      "a": "8",
+      "why": "Từ $x \\ge 3$, nhân hai vế với $5 > 0$: $5x \\ge 15$.\nCộng $-7$ vào hai vế: $5x - 7 \\ge 8$.\nDấu bằng xảy ra khi $x = 3$. Vậy giá trị nhỏ nhất của $A$ là $8$.",
+      "svg": ""
+    },
+    {
+      "n": 16,
+      "type": "sa",
+      "q": "Tìm $a, b$ để đường thẳng $y = ax + b$ đi qua hai điểm $A(2; 1)$ và $B(-1; 7)$. Tính $a + b$.",
+      "a": "3",
+      "why": "Đường thẳng đi qua $A(2; 1)$: $2a + b = 1$. Đi qua $B(-1; 7)$: $-a + b = 7$.\nTrừ từng vế: $3a = -6 \\Rightarrow a = -2$; suy ra $b = 7 + a = 5$.\nVậy $a + b = -2 + 5 = 3$.",
+      "svg": ""
+    },
+    {
+      "n": 17,
+      "type": "sa",
+      "q": "Tính giá trị của biểu thức $\\dfrac{\\cos 40^\\circ}{\\sin 50^\\circ} + \\dfrac{\\tan 25^\\circ}{\\cot 65^\\circ} - 3$.",
+      "a": "-1",
+      "why": "Vì $40^\\circ + 50^\\circ = 90^\\circ$ nên $\\cos 40^\\circ = \\sin 50^\\circ$; vì $25^\\circ + 65^\\circ = 90^\\circ$ nên $\\tan 25^\\circ = \\cot 65^\\circ$.\nGiá trị biểu thức: $1 + 1 - 3 = -1$.",
+      "svg": ""
+    },
+    {
+      "n": 18,
+      "type": "sa",
+      "q": "Cho đường tròn $(O)$ và hai điểm $A, B$ thuộc đường tròn sao cho số đo cung lớn $AB$ lớn hơn số đo cung nhỏ $AB$ là $100^\\circ$. Tính số đo (độ) của cung nhỏ $AB$.",
+      "a": "130",
+      "unit": "độ",
+      "why": "Gọi số đo cung nhỏ $AB$ là $x^\\circ$ thì số đo cung lớn là $x^\\circ + 100^\\circ$.\nTa có $x + (x + 100) = 360 \\Rightarrow x = 130$. Vậy cung nhỏ $AB$ có số đo $130^\\circ$.",
+      "svg": ""
+    }
+  ]
+}
