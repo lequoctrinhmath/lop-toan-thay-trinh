@@ -125,7 +125,6 @@ app.get('/', (req, res) => {
 });
 
 app.use(express.static('public'));
-app.use(express.static(__dirname));
 const up = multer({ limits: { fileSize: 20e6 } });
 
 const needAdmin = (req, res, next) =>
