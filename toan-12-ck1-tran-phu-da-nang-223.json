@@ -3,7 +3,7 @@
   "grade": 12,
   "gradeName": "Khối 12",
   "title": "Đề kiểm tra cuối học kì 1 Toán 12 năm học 2026 - 2027 – THPT Trần Phú, Đà Nẵng (Mã đề 223)",
-  "description": "12 câu trắc nghiệm nhiều lựa chọn, 2 câu Đúng/Sai (8 ý), 4 câu Trả lời ngắn và 3 câu Tự luận, kèm hình vẽ, bảng số liệu & lời giải chi tiết",
+  "description": "12 câu trắc nghiệm nhiều lựa chọn, 2 câu Đúng/Sai (8 ý), 7 câu Trả lời ngắn, kèm hình vẽ, bảng số liệu & lời giải chi tiết",
   "questions": [
     {
       "n": 1,
@@ -264,7 +264,7 @@
     },
     {
       "n": 19,
-      "type": "tl",
+      "type": "sa",
       "q": "Một trụ ăng-ten thẳng đứng cao $7$ m được dựng trên mặt bằng phẳng nằm ngang của một trạm thu phát sóng. Để giữ trụ đứng vững trước gió bão, từ đỉnh $S$ của trụ, người ta căng ba sợi dây cáp $SA$, $SB$, $SC$ xuống ba điểm neo cố định $A$, $B$, $C$ trên mặt bằng này: điểm neo $A$ cách chân trụ $O$ về phía Tây $4$ m và về phía Bắc $3$ m; điểm neo $B$ cách chân trụ $O$ về phía Tây $4$ m và về phía Nam $3$ m; điểm neo $C$ cách chân trụ $O$ về phía chính Đông $5$ m. Biết rằng để buộc khóa tăng-đơ và neo cố định hai đầu, mỗi sợi dây cáp cần lấy dư thêm $0{,}5$ m so với khoảng cách hình học.\nTính tổng chiều dài dây cáp tối thiểu cần chuẩn bị (làm tròn kết quả đến hàng phần mười của mét).",
       "a": "27,3",
       "why": "Chọn gốc $O$, $Ox$ hướng Đông, $Oy$ hướng Bắc: $S(0; 0; 7)$, $A(-4; 3; 0)$, $B(-4; -3; 0)$, $C(5; 0; 0)$.\n$SA = SB = SC = \\sqrt{74}$.\nTổng chiều dài dây: $3(\\sqrt{74} + 0{,}5) \\approx 27{,}3$ m.",
@@ -272,14 +272,14 @@
     },
     {
       "n": 20,
-      "type": "tl",
+      "type": "sa",
       "q": "Một cơ sở sản xuất cần làm những chiếc hộp carton không nắp có dạng hình hộp chữ nhật với thể tích mỗi hộp là $3600\\text{ cm}^3$. Đáy hộp là hình chữ nhật có chiều dài gấp $1{,}25$ lần chiều rộng. Biết giá vật liệu carton là $28000$ đồng/$\\text{m}^2$ và bỏ qua phần mép gấp, mép dán. Hỏi chi phí vật liệu ít nhất cho mỗi hộp là bao nhiêu đồng (làm tròn kết quả đến hàng đơn vị)?",
       "a": "3145",
       "why": "Gọi chiều rộng đáy là $x$ (cm), $x > 0$: chiều dài $1{,}25x$, chiều cao $h = \\dfrac{2\\,880}{x^2}$.\nDiện tích vật liệu: $S(x) = 1{,}25x^2 + \\dfrac{12\\,960}{x}$.\n$S'(x) = 0 \\Leftrightarrow x^3 = 5\\,184 \\Leftrightarrow x = 12\\sqrt[3]{3}$, và $S_{\\min} = 540\\sqrt[3]{9}\\text{ cm}^2$.\nChi phí: $\\dfrac{540\\sqrt[3]{9}}{10\\,000}\\cdot 28\\,000 \\approx 3\\,145$ đồng."
     },
     {
       "n": 21,
-      "type": "tl",
+      "type": "sa",
       "q": "Trong một đợt thu hoạch và chế biến, một cơ sở sấy nông sản dự kiến xuất bán $x$ tấn thành phẩm, với $x \\in [2; 10]$. Qua khảo sát thị trường, nếu xuất bán $x$ tấn thì giá bán trung bình mỗi tấn (đơn vị: triệu đồng) được ước lượng theo công thức $p(x) = 86 - 3{,}5x$. Trong khi đó, tổng chi phí thu mua nguyên liệu, vận hành lò sấy và đóng gói (đơn vị: triệu đồng) được ước lượng theo công thức $C(x) = 38x + 42$. Hỏi trong đợt này, lợi nhuận lớn nhất của cơ sở là bao nhiêu triệu đồng (làm tròn kết quả đến hàng phần trăm)?",
       "a": "122,57",
       "why": "Lợi nhuận: $L(x) = x\\,p(x) - C(x) = -3{,}5x^2 + 48x - 42$.\n$L'(x) = 0 \\Leftrightarrow x = \\dfrac{48}{7} \\in [2; 10]$.\n$L(2) = 40$, $L\\left(\\dfrac{48}{7}\\right) = \\dfrac{858}{7}$, $L(10) = 88$. Lợi nhuận lớn nhất là $\\dfrac{858}{7} \\approx 122{,}57$ triệu đồng."
