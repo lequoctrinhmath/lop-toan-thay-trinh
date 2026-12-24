@@ -334,6 +334,18 @@ if (!fs.existsSync(toan8File)) {
   }
 }
 
+function detectExamCategory(data, idFallback) {
+  if (data && data.category) return data.category;
+  const text = `${data && data.title ? data.title : ''} ${idFallback || ''}`.toLowerCase();
+  if (/giữa\s*(học\s*)?k[ìy]\s*1|\bgk1\b/.test(text)) return 'gk1';
+  if (/giữa\s*(học\s*)?k[ìy]\s*2|\bgk2\b/.test(text)) return 'gk2';
+  if (/cuối\s*(học\s*)?k[ìy]\s*2|học\s*k[ìy]\s*2|\bck2\b|\bhk2\b/.test(text)) return 'ck2';
+  if (/cuối\s*(học\s*)?k[ìy]\s*1|học\s*k[ìy]\s*1|\bck1\b|\bhk1\b/.test(text)) return 'ck1';
+  return 'chapter';
+}
+
+const CATEGORY_ORDER = { chapter: 1, gk1: 2, ck1: 3, gk2: 4, ck2: 5 };
+
 function getAllExamsMeta() {
   const list = [];
   if (fs.existsSync(EXAMS_DIR)) {
@@ -341,10 +353,12 @@ function getAllExamsMeta() {
     for (const f of files) {
       const data = read(path.join(EXAMS_DIR, f));
       if (data && data.title && data.questions) {
+        const id = data.id || f.replace('.json', '');
         list.push({
-          id: data.id || f.replace('.json', ''),
+          id,
           grade: data.grade || 8,
           gradeName: data.gradeName || `Khối ${data.grade || 8}`,
+          category: detectExamCategory(data, id),
           title: data.title,
           description: data.description || '',
           count: data.questions.length
@@ -358,11 +372,13 @@ function getAllExamsMeta() {
     const rootFiles = fs.readdirSync(__dirname).filter(f => f.startsWith('toan-') && f.endsWith('.json'));
     for (const f of rootFiles) {
       const data = read(path.join(__dirname, f));
-      if (data && data.title && data.questions && !list.find(item => item.id === (data.id || f.replace('.json', '')))) {
+      const id = (data && data.id) || f.replace('.json', '');
+      if (data && data.title && data.questions && !list.find(item => item.id === id)) {
         list.push({
-          id: data.id || f.replace('.json', ''),
+          id,
           grade: data.grade || 7,
           gradeName: data.gradeName || `Khối ${data.grade || 7}`,
+          category: detectExamCategory(data, id),
           title: data.title,
           description: data.description || '',
           count: data.questions.length
@@ -379,6 +395,7 @@ function getAllExamsMeta() {
         id: 'toan-8-tu-giac',
         grade: 8,
         gradeName: 'Khối 8',
+        category: 'chapter',
         title: e.title || 'Đấu trường tư duy trắc nghiệm Toán - Tứ Giác Hình Học 8',
         description: 'Hình thoi & Hình vuông - 40 câu trắc nghiệm kèm hình vẽ chuẩn mực SGK',
         count: e.questions ? e.questions.length : 0
@@ -386,7 +403,13 @@ function getAllExamsMeta() {
     }
   }
 
-  return list.sort((a, b) => a.grade - b.grade);
+  return list.sort((a, b) => {
+    if (a.grade !== b.grade) return a.grade - b.grade;
+    const ca = CATEGORY_ORDER[a.category] || 99;
+    const cb = CATEGORY_ORDER[b.category] || 99;
+    if (ca !== cb) return ca - cb;
+    return String(a.title).localeCompare(String(b.title), 'vi', { numeric: true, sensitivity: 'base' });
+  });
 }
 
 function getExamById(id) {
