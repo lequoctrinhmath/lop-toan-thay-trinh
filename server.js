@@ -125,6 +125,7 @@ app.get('/', (req, res) => {
 });
 
 app.use(express.static('public'));
+app.use(express.static(__dirname));
 const up = multer({ limits: { fileSize: 20e6 } });
 
 const needAdmin = (req, res, next) =>
@@ -504,6 +505,12 @@ app.post('/api/submit', (req, res) => {
         isCorrect,
         why: q.why || ''
       };
+    } else if (type === 'essay') {
+      return {
+        n: q.n,
+        type: 'essay',
+        why: q.why || ''
+      };
     } else {
       isCorrect = String(userAns || '').toUpperCase() === String(q.a || '').toUpperCase();
       if (isCorrect) earnedScore += 1;
@@ -519,11 +526,15 @@ app.post('/api/submit', (req, res) => {
   });
 
   const finalScore = Math.round(earnedScore * 10) / 10;
-  const total = e.questions.length;
+  const gradableCount = (e.questions || []).filter(q => (q.type || 'mc') !== 'essay').length;
+  const total = gradableCount > 0 ? gradableCount : (e.questions || []).length;
 
   const correctParts = [];
   const wrongParts = [];
   const details = review.map(r => {
+    if (r.type === 'essay') {
+      return { n: r.n, type: 'essay' };
+    }
     if (r.type === 'tf') {
       const items = (r.itemResults || []).map(it => ({
         id: it.id,
