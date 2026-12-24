@@ -1,0 +1,288 @@
+{
+  "id": "toan-11-ck1-tran-phu-da-nang-238",
+  "grade": 11,
+  "gradeName": "Khối 11",
+  "title": "Đề kiểm tra cuối kì 1 Toán 11 năm học 2026 - 2027 – THPT Trần Phú, Đà Nẵng (Mã đề 238)",
+  "description": "12 câu trắc nghiệm nhiều lựa chọn, 2 câu Đúng/Sai (8 ý), 4 câu Trả lời ngắn và 4 câu Tự luận (xem lời giải chi tiết sau khi nộp bài)",
+  "questions": [
+    {
+      "n": 1,
+      "type": "mc",
+      "q": "Với $\\alpha, \\beta$ là hai góc bất kì. Chọn khẳng định đúng.",
+      "opts": [
+        "$\\cos(\\alpha - \\beta) = \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta$.",
+        "$\\cos(\\alpha - \\beta) = \\cos\\alpha\\cos\\beta + \\sin\\alpha\\sin\\beta$.",
+        "$\\cos(\\alpha - \\beta) = \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta$.",
+        "$\\cos(\\alpha - \\beta) = \\sin\\alpha\\cos\\beta - \\cos\\alpha\\sin\\beta$."
+      ],
+      "a": "B",
+      "why": "Theo công thức cộng lượng giác: $\\cos(\\alpha - \\beta) = \\cos\\alpha\\cos\\beta + \\sin\\alpha\\sin\\beta$. (Các đáp án A, C, D lần lượt là công thức của $\\sin(\\alpha+\\beta)$, $\\cos(\\alpha+\\beta)$, $\\sin(\\alpha-\\beta)$)."
+    },
+    {
+      "n": 2,
+      "type": "mc",
+      "q": "Hàm số $y = 3\\cos x$ tuần hoàn với chu kì $T$ là bao nhiêu?",
+      "opts": [
+        "$T = \\dfrac{\\pi}{2}$.",
+        "$T = 2\\pi$.",
+        "$T = \\pi$.",
+        "$T = 4\\pi$."
+      ],
+      "a": "B",
+      "why": "Hàm số $y = a\\cos(bx)$ tuần hoàn với chu kì $T = \\dfrac{2\\pi}{|b|}$. Với $y = 3\\cos x$ có $b = 1$ nên $T = 2\\pi$."
+    },
+    {
+      "n": 3,
+      "type": "mc",
+      "q": "Cho cấp số cộng $(u_n)$ có $u_1 = -3$ và công sai $d = 4$. Tìm số hạng thứ $15$ của cấp số cộng $(u_n)$.",
+      "opts": [
+        "$u_{15} = -59$.",
+        "$u_{15} = 53$.",
+        "$u_{15} = 49$.",
+        "$u_{15} = 57$."
+      ],
+      "a": "B",
+      "why": "Áp dụng công thức số hạng tổng quát của cấp số cộng: $u_{15} = u_1 + 14d = -3 + 14 \\cdot 4 = 53$."
+    },
+    {
+      "n": 4,
+      "type": "mc",
+      "q": "Khảo sát cân nặng (đơn vị: kg) của $100$ học sinh khối $11$, người ta thu được mẫu số liệu ghép nhóm như bảng dưới đây.\nGiá trị trung bình của mẫu số liệu ghép nhóm đó bằng (kết quả làm tròn đến hàng phần chục):",
+      "opts": [
+        "$49$.",
+        "$53{,}2$.",
+        "$50{,}8$.",
+        "$51{,}5$."
+      ],
+      "a": "D",
+      "why": "Giá trị đại diện các nhóm lần lượt là $42{,}5$; $47{,}5$; $52{,}5$; $57{,}5$; $62{,}5$.\nSố trung bình $\\bar{x} = \\dfrac{12\\cdot 42{,}5 + 28\\cdot 47{,}5 + 35\\cdot 52{,}5 + 18\\cdot 57{,}5 + 7\\cdot 62{,}5}{100} = \\dfrac{5150}{100} = 51{,}5$.",
+      "svg": "<svg viewBox=\"0 0 430 64\" width=\"430\" height=\"64\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><rect x=\"2\" y=\"2\" width=\"426\" height=\"60\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"2\" y1=\"32\" x2=\"428\" y2=\"32\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"112\" y1=\"2\" x2=\"112\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"175\" y1=\"2\" x2=\"175\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"238\" y1=\"2\" x2=\"238\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"301\" y1=\"2\" x2=\"301\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"364\" y1=\"2\" x2=\"364\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><text x=\"57\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">Cân nặng (kg)</text><text x=\"143.5\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[40;45)</text><text x=\"206.5\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[45;50)</text><text x=\"269.5\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[50;55)</text><text x=\"332.5\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[55;60)</text><text x=\"396\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[60;65)</text><text x=\"57\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">Số học sinh</text><text x=\"143.5\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">12</text><text x=\"206.5\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">28</text><text x=\"269.5\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">35</text><text x=\"332.5\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">18</text><text x=\"396\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">7</text></svg>"
+    },
+    {
+      "n": 5,
+      "type": "mc",
+      "q": "Một góc lượng giác có số đo là $45^\\circ$ thì số đo radian của nó là",
+      "opts": [
+        "$\\dfrac{\\pi}{6}$.",
+        "$\\dfrac{\\pi}{4}$.",
+        "$\\dfrac{\\pi}{3}$.",
+        "$\\dfrac{\\pi}{2}$."
+      ],
+      "a": "B",
+      "why": "Đổi từ độ sang radian: $45^\\circ = 45 \\cdot \\dfrac{\\pi}{180} = \\dfrac{\\pi}{4}$."
+    },
+    {
+      "n": 6,
+      "type": "mc",
+      "q": "Cho hình lăng trụ $ABC.A'B'C'$ có $N$ là trung điểm cạnh $AC$. Phép chiếu song song lên mặt phẳng $(BCC'B')$ theo phương chiếu $A'C'$ biến điểm $N$ thành điểm nào sau đây?",
+      "opts": [
+        "Trung điểm cạnh $BC$.",
+        "Điểm $C'$.",
+        "Điểm $C$.",
+        "Trung điểm cạnh $A'C'$."
+      ],
+      "a": "C",
+      "why": "Vì $ABC.A'B'C'$ là hình lăng trụ nên $AC \\parallel A'C'$. Điểm $N \\in AC$ nên đường thẳng qua $N$ song song với phương chiếu $A'C'$ chính là đường thẳng $AC$. Giao điểm của $AC$ và mặt phẳng $(BCC'B')$ là điểm $C$.",
+      "svg": "<svg viewBox=\"0 0 240 200\" width=\"240\" height=\"200\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><polygon points=\"80,25 190,25 125,60\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"80\" y1=\"25\" x2=\"55\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"25\" x2=\"165\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"125\" y1=\"60\" x2=\"100\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"135\" x2=\"100\" y2=\"170\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"100\" y1=\"170\" x2=\"165\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"135\" x2=\"165\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text x=\"72\" y=\"20\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">A</text><text x=\"122\" y=\"52\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">B</text><text x=\"195\" y=\"25\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">C</text><text x=\"40\" y=\"140\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">A'</text><text x=\"96\" y=\"188\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">B'</text><text x=\"170\" y=\"140\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">C'</text></svg>"
+    },
+    {
+      "n": 7,
+      "type": "mc",
+      "q": "Tính giới hạn $\\lim_{n \\to +\\infty} \\dfrac{-7}{n^3}$.",
+      "opts": [
+        "$-7$.",
+        "$-\\infty$.",
+        "$0$.",
+        "$+\\infty$."
+      ],
+      "a": "C",
+      "why": "Vì $\\lim_{n \\to +\\infty} \\dfrac{1}{n^3} = 0$ nên $\\lim_{n \\to +\\infty} \\dfrac{-7}{n^3} = -7 \\cdot 0 = 0$."
+    },
+    {
+      "n": 8,
+      "type": "mc",
+      "q": "Cho hai dãy số $(u_n), (v_n)$ thỏa mãn $\\lim_{n \\to +\\infty} u_n = b\\ (b > 0)$ và $\\lim_{n \\to +\\infty} v_n = +\\infty$. Giá trị của $\\lim_{n \\to +\\infty} (u_n v_n)$ bằng",
+      "opts": [
+        "$1$.",
+        "$+\\infty$.",
+        "$-\\infty$.",
+        "$0$."
+      ],
+      "a": "B",
+      "why": "Theo quy tắc tính giới hạn vô cực: vì $\\lim u_n = b > 0$ và $\\lim v_n = +\\infty$ nên $\\lim (u_n v_n) = +\\infty$."
+    },
+    {
+      "n": 9,
+      "type": "mc",
+      "q": "Hình bên dưới có tên gọi là",
+      "opts": [
+        "Hình chóp tứ giác.",
+        "Hình lăng trụ ngũ giác.",
+        "Hình lăng trụ tam giác.",
+        "Hình hộp."
+      ],
+      "a": "D",
+      "why": "Hình gồm hai đáy là hai hình bình hành $ABCD$ và $A'B'C'D'$ nằm trên hai mặt phẳng song song và các cạnh bên song song, bằng nhau nên đây là hình hộp.",
+      "svg": "<svg viewBox=\"0 0 240 190\" width=\"240\" height=\"190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><polygon points=\"85,25 190,25 160,65 55,65\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"55\" y1=\"65\" x2=\"75\" y2=\"160\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"160\" y1=\"65\" x2=\"180\" y2=\"160\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"190\" y1=\"25\" x2=\"210\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"75\" y1=\"160\" x2=\"180\" y2=\"160\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"180\" y1=\"160\" x2=\"210\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"25\" x2=\"105\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"105\" y1=\"120\" x2=\"75\" y2=\"160\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"105\" y1=\"120\" x2=\"210\" y2=\"120\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><text x=\"78\" y=\"18\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">A'</text><text x=\"190\" y=\"18\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">D'</text><text x=\"152\" y=\"58\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">C'</text><text x=\"38\" y=\"68\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">B'</text><text x=\"109\" y=\"116\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">A</text><text x=\"62\" y=\"174\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">B</text><text x=\"180\" y=\"174\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">C</text><text x=\"214\" y=\"124\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">D</text></svg>"
+    },
+    {
+      "n": 10,
+      "type": "mc",
+      "q": "Cho hai hàm số $f(x)$ và $g(x)$ có $\\lim_{x \\to 2} f(x) = -4$ và $\\lim_{x \\to 2} g(x) = 5$. Giá trị của $\\lim_{x \\to 2} [2f(x) + g(x)]$ bằng",
+      "opts": [
+        "$3$.",
+        "$13$.",
+        "$-3$.",
+        "$-13$."
+      ],
+      "a": "C",
+      "why": "$\\lim_{x \\to 2} [2f(x) + g(x)] = 2\\lim_{x \\to 2} f(x) + \\lim_{x \\to 2} g(x) = 2(-4) + 5 = -3$."
+    },
+    {
+      "n": 11,
+      "type": "mc",
+      "q": "Dung lượng dữ liệu di động 4G đã sử dụng trong một tháng (đơn vị: GB) của $40$ khách hàng đăng kí gói cước cơ bản được thống kê trong bảng dưới đây.\nNhà mạng dự định gửi tin nhắn tư vấn nâng cấp lên gói cước không giới hạn cho những khách hàng có nhu cầu sử dụng cao (từ $10\\text{ GB/tháng}$ trở lên). Hỏi có bao nhiêu khách hàng trong nhóm khảo sát nhận được tin nhắn tư vấn này?",
+      "opts": [
+        "$24$.",
+        "$16$.",
+        "$5$.",
+        "$11$."
+      ],
+      "a": "B",
+      "why": "Số khách hàng sử dụng từ $10\\text{ GB/tháng}$ trở lên thuộc hai nhóm $[10;15)$ và $[15;20)$, do đó có $11 + 5 = 16$ khách hàng.",
+      "svg": "<svg viewBox=\"0 0 380 64\" width=\"380\" height=\"64\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><rect x=\"2\" y=\"2\" width=\"376\" height=\"60\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"2\" y1=\"32\" x2=\"378\" y2=\"32\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"130\" y1=\"2\" x2=\"130\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"192\" y1=\"2\" x2=\"192\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"254\" y1=\"2\" x2=\"254\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"316\" y1=\"2\" x2=\"316\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><text x=\"66\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">Dung lượng (GB)</text><text x=\"161\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[0;5)</text><text x=\"223\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[5;10)</text><text x=\"285\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[10;15)</text><text x=\"347\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[15;20)</text><text x=\"66\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">Số khách hàng</text><text x=\"161\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">9</text><text x=\"223\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">15</text><text x=\"285\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">11</text><text x=\"347\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">5</text></svg>"
+    },
+    {
+      "n": 12,
+      "type": "mc",
+      "q": "Trong các khẳng định sau, khẳng định nào **sai**?",
+      "opts": [
+        "Hai đường thẳng không có điểm chung thì song song với nhau.",
+        "Hai đường thẳng phân biệt không cắt nhau và không song song thì chéo nhau.",
+        "Hai đường thẳng chéo nhau thì không có điểm chung.",
+        "Hai đường thẳng phân biệt không chéo nhau thì hoặc cắt nhau hoặc song song."
+      ],
+      "a": "A",
+      "why": "Trong không gian, hai đường thẳng không có điểm chung có thể song song hoặc chéo nhau. Vì vậy khẳng định A sai."
+    },
+    {
+      "n": 13,
+      "type": "tf",
+      "q": "Cho hình tứ diện $ABCD$. Gọi $I, J, K$ lần lượt là trọng tâm của các tam giác $ABC, ACD, ABD$ và $N$ là trung điểm của cạnh $CD$.",
+      "items": [
+        {
+          "id": "a",
+          "text": "Đường thẳng $IK$ song song với đường thẳng $AB$.",
+          "a": "S",
+          "why": "Gọi $E$ là trung điểm $AB$. Ta có $\\dfrac{EI}{EC} = \\dfrac{EK}{ED} = \\dfrac{1}{3}$ nên $IK \\parallel CD$, không song song với $AB$."
+        },
+        {
+          "id": "b",
+          "text": "Hình chiếu của điểm $N$ qua phép chiếu song song theo phương $BC$ lên mặt phẳng $(ABD)$ là trung điểm của đoạn thẳng $BD$.",
+          "a": "Đ",
+          "why": "Trong $\\triangle BCD$, đường thẳng qua trung điểm $N$ của $CD$ và song song với $BC$ đi qua trung điểm của $BD$ (thuộc $(ABD)$)."
+        },
+        {
+          "id": "c",
+          "text": "Đường thẳng $BN$ song song với mặt phẳng $(IJK)$.",
+          "a": "Đ",
+          "why": "Ta có $(IJK) \\parallel (BCD)$ mà $BN \\subset (BCD)$ nên $BN \\parallel (IJK)$."
+        },
+        {
+          "id": "d",
+          "text": "Mặt phẳng $(IJK)$ song song với mặt phẳng $(BCD)$.",
+          "a": "Đ",
+          "why": "Gọi $M, P$ lần lượt là trung điểm $BC, BD$. Ta có $\\dfrac{AI}{AM} = \\dfrac{AJ}{AN} = \\dfrac{AK}{AP} = \\dfrac{2}{3}$ nên $IJ \\parallel MN$ và $IK \\parallel MP$, suy ra $(IJK) \\parallel (BCD)$."
+        }
+      ],
+      "why": "Gọi $M, P$ lần lượt là trung điểm $BC, BD$. Vì $I, J, K$ là trọng tâm $\\triangle ABC, \\triangle ACD, \\triangle ABD$ nên $\\dfrac{AI}{AM} = \\dfrac{AJ}{AN} = \\dfrac{AK}{AP} = \\dfrac{2}{3}$, suy ra $(IJK) \\parallel (BCD)$.",
+      "svg": "<svg viewBox=\"0 0 260 220\" width=\"260\" height=\"220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><line x1=\"140\" y1=\"18\" x2=\"45\" y2=\"130\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"18\" x2=\"110\" y2=\"185\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"140\" y1=\"18\" x2=\"220\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"130\" x2=\"110\" y2=\"185\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"110\" y1=\"185\" x2=\"220\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"130\" x2=\"220\" y2=\"135\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"140\" y1=\"18\" x2=\"165\" y2=\"160\" stroke=\"#475569\" stroke-width=\"1.1\"/><polygon points=\"98,111 157,113 135,94\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/><circle cx=\"98\" cy=\"111\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"157\" cy=\"113\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"135\" cy=\"94\" r=\"2.5\" fill=\"#2563eb\"/><circle cx=\"165\" cy=\"160\" r=\"2.5\" fill=\"#0f172a\"/><text x=\"138\" y=\"13\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">A</text><text x=\"31\" y=\"134\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">B</text><text x=\"106\" y=\"202\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">C</text><text x=\"226\" y=\"140\" font-size=\"13\" font-weight=\"600\" fill=\"#0f172a\">D</text><text x=\"86\" y=\"114\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">I</text><text x=\"162\" y=\"117\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">J</text><text x=\"124\" y=\"90\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">K</text><text x=\"170\" y=\"172\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">N</text></svg>"
+    },
+    {
+      "n": 14,
+      "type": "tf",
+      "q": "Cho hàm số $f(x) = x^2 - 4$ và $g(x) = \\dfrac{2x + 1}{x - 1}$.",
+      "items": [
+        {
+          "id": "a",
+          "text": "$\\lim_{x \\to 0} f(x) = -4$.",
+          "a": "Đ",
+          "why": "$\\lim_{x \\to 0} (x^2 - 4) = 0^2 - 4 = -4$."
+        },
+        {
+          "id": "b",
+          "text": "$\\lim_{x \\to -\\infty} g(x) = 2$.",
+          "a": "Đ",
+          "why": "$\\lim_{x \\to -\\infty} \\dfrac{2x+1}{x-1} = \\lim_{x \\to -\\infty} \\dfrac{2 + \\frac{1}{x}}{1 - \\frac{1}{x}} = 2$."
+        },
+        {
+          "id": "c",
+          "text": "$\\lim_{x \\to +\\infty} \\dfrac{g(x)}{f(x)} = 2$.",
+          "a": "S",
+          "why": "Vì $\\lim_{x \\to +\\infty} g(x) = 2$ và $\\lim_{x \\to +\\infty} f(x) = +\\infty$ nên $\\lim_{x \\to +\\infty} \\dfrac{g(x)}{f(x)} = 0 \\neq 2$."
+        },
+        {
+          "id": "d",
+          "text": "$\\lim_{x \\to 2} [f(x) + g(x)] = 5$.",
+          "a": "Đ",
+          "why": "$f(2) + g(2) = (2^2 - 4) + \\dfrac{2\\cdot 2 + 1}{2 - 1} = 0 + 5 = 5$."
+        }
+      ],
+      "why": "Thay trực tiếp với giới hạn tại điểm xác định và chia cả tử, mẫu cho lũy thừa bậc cao nhất khi $x \\to \\pm\\infty$."
+    },
+    {
+      "n": 15,
+      "type": "sa",
+      "q": "Nghiệm của phương trình $\\cot\\left(3x - \\dfrac{\\pi}{4}\\right) = 1$ có dạng $x = \\dfrac{\\pi}{m} + \\dfrac{k\\pi}{n}$ với $m, n \\in \\mathbb{N}^*$ và $k \\in \\mathbb{Z}$; $\\dfrac{k}{n}$ là phân số tối giản. Tính giá trị $m - 2n$.",
+      "a": "0",
+      "why": "Ta có $\\cot\\left(3x - \\dfrac{\\pi}{4}\\right) = 1 \\Leftrightarrow 3x - \\dfrac{\\pi}{4} = \\dfrac{\\pi}{4} + k\\pi \\Leftrightarrow 3x = \\dfrac{\\pi}{2} + k\\pi \\Leftrightarrow x = \\dfrac{\\pi}{6} + \\dfrac{k\\pi}{3}\\ (k \\in \\mathbb{Z})$.\nSuy ra $m = 6, n = 3 \\Rightarrow m - 2n = 6 - 2\\cdot 3 = 0$."
+    },
+    {
+      "n": 16,
+      "type": "sa",
+      "q": "Biết giới hạn $\\lim_{n \\to +\\infty} \\left(\\sqrt{4n^2 - 12n + 2026} - 2n\\right) = a$. Tìm $a$.",
+      "a": "-3",
+      "why": "Nhân lượng liên hợp:\n$\\lim_{n \\to +\\infty} \\dfrac{(4n^2 - 12n + 2026) - 4n^2}{\\sqrt{4n^2 - 12n + 2026} + 2n} = \\lim_{n \\to +\\infty} \\dfrac{-12 + \\frac{2026}{n}}{\\sqrt{4 - \\frac{12}{n} + \\frac{2026}{n^2}} + 2} = \\dfrac{-12}{2 + 2} = -3$. Vậy $a = -3$."
+    },
+    {
+      "n": 17,
+      "type": "sa",
+      "q": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với $AB \\parallel CD$ và $AB = 2CD$. Gọi $N$ là điểm thuộc cạnh $SD$ sao cho $SN = 2ND$. Gọi $K$ là giao điểm của đường thẳng $AN$ và mặt phẳng $(SBC)$. Biết $\\dfrac{AK}{AN} = \\dfrac{a}{b}$ (với $a, b \\in \\mathbb{N}^*$ và $\\dfrac{a}{b}$ là phân số tối giản). Tính giá trị $a + 2b$.",
+      "a": "7",
+      "why": "Trong $(ABCD)$, gọi $E = AD \\cap BC$. Vì $AB \\parallel CD$ và $AB = 2CD$ nên $\\dfrac{ED}{EA} = \\dfrac{CD}{AB} = \\dfrac{1}{2}$, suy ra $D$ là trung điểm $AE$.\nTrong $(SAD)$, $K = AN \\cap SE$. Áp dụng định lý Menelaus cho $\\triangle AND$ với cát tuyến $S-K-E$: $\\dfrac{SN}{SD} \\cdot \\dfrac{ED}{EA} \\cdot \\dfrac{KA}{KN} = 1 \\Rightarrow \\dfrac{2}{3} \\cdot \\dfrac{1}{2} \\cdot \\dfrac{KA}{KN} = 1 \\Rightarrow \\dfrac{KA}{KN} = 3$.\nVì $K$ nằm ngoài đoạn $AN$ về phía $N$ nên $KA = 3KN \\Rightarrow \\dfrac{AK}{AN} = \\dfrac{3}{2}$. Vậy $a = 3, b = 2 \\Rightarrow a + 2b = 3 + 2\\cdot 2 = 7$."
+    },
+    {
+      "n": 18,
+      "type": "sa",
+      "q": "Lan khảo sát mức lương khởi điểm (đơn vị: triệu đồng/tháng) của các sinh viên mới ra trường tại một trường đại học và thu được bảng số liệu dưới đây.\nMức lương phổ biến (mức lương của nhiều người nhất) của các sinh viên này xấp xỉ bằng bao nhiêu? (Kết quả làm tròn đến hàng phần chục).",
+      "a": "9.3",
+      "why": "Nhóm chứa mốt là $[8;10)$ (tần số lớn nhất $n_2 = 42$). Áp dụng công thức tính mốt:\n$M_o = 8 + \\dfrac{42 - 12}{(42 - 12) + (42 - 26)} \\cdot 2 = 8 + \\dfrac{30}{46} \\cdot 2 = 8 + \\dfrac{30}{23} \\approx 9{,}3$ (triệu đồng).",
+      "svg": "<svg viewBox=\"0 0 450 64\" width=\"450\" height=\"64\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><rect x=\"2\" y=\"2\" width=\"446\" height=\"60\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"1.2\"/><line x1=\"2\" y1=\"32\" x2=\"448\" y2=\"32\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"145\" y1=\"2\" x2=\"145\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"206\" y1=\"2\" x2=\"206\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"267\" y1=\"2\" x2=\"267\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"328\" y1=\"2\" x2=\"328\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><line x1=\"389\" y1=\"2\" x2=\"389\" y2=\"62\" stroke=\"#334155\" stroke-width=\"1\"/><text x=\"73.5\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">Mức lương (triệu đồng)</text><text x=\"175.5\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[6;8)</text><text x=\"236.5\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[8;10)</text><text x=\"297.5\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[10;12)</text><text x=\"358.5\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[12;14)</text><text x=\"419\" y=\"21\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">[14;16)</text><text x=\"73.5\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">Số sinh viên</text><text x=\"175.5\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">12</text><text x=\"236.5\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">42</text><text x=\"297.5\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">26</text><text x=\"358.5\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">14</text><text x=\"419\" y=\"51\" text-anchor=\"middle\" font-size=\"12\" fill=\"#0f172a\">6</text></svg>"
+    },
+    {
+      "n": 19,
+      "type": "essay",
+      "q": "**Phần IV - Câu 1 (1,0 điểm):**\na) *(0,5 điểm)* Tính giới hạn $\\lim_{n \\to +\\infty} \\dfrac{3n^2 + 5n - 1}{2 - n - 6n^2}$.\nb) *(0,5 điểm)* Tính giới hạn $\\lim_{x \\to -3} \\dfrac{2x^2 + 5x - 3}{x^2 - 9}$.",
+      "why": "**a)** Chia cả tử và mẫu cho $n^2$:\n$\\lim_{n \\to +\\infty} \\dfrac{3n^2 + 5n - 1}{2 - n - 6n^2} = \\lim_{n \\to +\\infty} \\dfrac{3 + \\frac{5}{n} - \\frac{1}{n^2}}{\\frac{2}{n^2} - \\frac{1}{n} - 6} = \\dfrac{3}{-6} = -\\dfrac{1}{2}$.\n\n**b)** Phân tích tử và mẫu thành nhân tử:\n$\\lim_{x \\to -3} \\dfrac{2x^2 + 5x - 3}{x^2 - 9} = \\lim_{x \\to -3} \\dfrac{(x + 3)(2x - 1)}{(x - 3)(x + 3)} = \\lim_{x \\to -3} \\dfrac{2x - 1}{x - 3} = \\dfrac{2(-3) - 1}{-3 - 3} = \\dfrac{-7}{-6} = \\dfrac{7}{6}$."
+    },
+    {
+      "n": 20,
+      "type": "essay",
+      "q": "**Phần IV - Câu 2 (1,0 điểm):** Một trung tâm dữ liệu AI mới đi vào vận hành ghi nhận tổng lưu lượng dữ liệu xử lí trong tháng đầu tiên là $300\\text{ TB}$. Do lượng người dùng tăng nhanh, kể từ tháng thứ hai trở đi, lưu lượng dữ liệu xử lí mỗi tháng tăng $10\\%$ so với tháng liền trước đó. Biết hạ tầng lưu trữ dự phòng của giai đoạn 1 chỉ đáp ứng tổng lưu lượng tích lũy tối đa $6500\\text{ TB}$. Kỹ sư trưởng cho rằng trung tâm có thể vận hành ổn định trọn vẹn $12$ tháng đầu mà chưa cần nâng cấp hạ tầng. Theo em, nhận định của kỹ sư trưởng có đúng không? Hãy giải thích vì sao.",
+      "why": "Lưu lượng dữ liệu xử lí mỗi tháng lập thành cấp số nhân $(u_n)$ với số hạng đầu $u_1 = 300\\text{ (TB)}$ và công bội $q = 1 + 10\\% = 1{,}1$.\nTổng lưu lượng tích lũy trong $12$ tháng đầu là:\n$S_{12} = u_1 \\cdot \\dfrac{q^{12} - 1}{q - 1} = 300 \\cdot \\dfrac{1{,}1^{12} - 1}{1{,}1 - 1} = 3000\\,(1{,}1^{12} - 1) \\approx 6415{,}29\\text{ (TB)}$.\nVì $6415{,}29 < 6500$ nên hạ tầng lưu trữ vẫn đáp ứng đủ trong $12$ tháng đầu.\nVậy nhận định của kỹ sư trưởng là **đúng**."
+    },
+    {
+      "n": 21,
+      "type": "essay",
+      "q": "**Phần IV - Câu 3 (0,5 điểm):** Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của các cạnh $BC, AD$. Chứng minh rằng đường thẳng $MD$ song song với mặt phẳng $(SBN)$.",
+      "why": "Vì $ABCD$ là hình bình hành nên $AD \\parallel BC$ và $AD = BC$.\nDo $M, N$ lần lượt là trung điểm của $BC, AD$ nên $ND \\parallel BM$ và $ND = BM = \\dfrac{1}{2}AD$.\nSuy ra tứ giác $BMDN$ là hình bình hành, do đó $MD \\parallel BN$.\nMặt khác, $MD \\not\\subset (SBN)$ và $BN \\subset (SBN)$.\nVậy $MD \\parallel (SBN)$ (điều phải chứng minh)."
+    },
+    {
+      "n": 22,
+      "type": "essay",
+      "q": "**Phần IV - Câu 4 (0,5 điểm):** Một chi tiết in 3D có các mặt là một phần của mặt phẳng với đáy $(ABCD)$ đặt sát bàn in song song với mặt trên $(EFMH)$ và $CK$ song song với $BF$. Khi gần hoàn tất, đầu phun va chạm làm hỏng một góc của chi tiết tới điểm $K$ (tham khảo hình vẽ). Để khắc phục, người ta cắt khối theo mặt phẳng $(\\alpha)$ qua $K$ và song song với $(ABCD)$, sau đó in bù phần khối phía trên để ghép lại.\nGọi $I, J$ lần lượt là giao điểm của $BF, DH$ với $(\\alpha)$. Biết $DH = 24\\text{ cm}$, $BF = 30\\text{ cm}$ và $CK = 16\\text{ cm}$. Tính độ dài đoạn $HJ$.",
+      "why": "Gọi $M$ là đỉnh trên cạnh bên đi qua $C$ và $K$ (như hình vẽ). Vì hai mặt phẳng $(ABCD)$ và $(EFMH)$ song song nên mặt phẳng chứa $BF$ và $CM$ cắt hai mặt phẳng đó theo hai giao tuyến song song $BC \\parallel FM$.\nLại có $CM \\parallel BF$ (do $CK \\parallel BF$) nên tứ giác $BCMF$ là hình bình hành, suy ra $CM = BF = 30\\text{ cm}$.\nDo đó $KM = CM - CK = 30 - 16 = 14\\text{ cm}$.\nVì ba mặt phẳng $(ABCD)$, $(\\alpha)$ và $(EFMH)$ đôi một song song và lần lượt cắt hai đường thẳng $CM, DH$ tại $C, K, M$ và $D, J, H$, theo định lí Thales trong không gian ta có:\n$\\dfrac{HJ}{DH} = \\dfrac{KM}{CM} = \\dfrac{14}{30} = \\dfrac{7}{15} \\Rightarrow HJ = \\dfrac{7}{15} \\cdot 24 = \\dfrac{56}{5} = 11{,}2\\text{ cm}$.",
+      "svg": "<svg viewBox=\"0 0 280 185\" width=\"280\" height=\"185\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><polygon points=\"60,108 165,120 220,90 115,82\" fill=\"#e2e8f0\" fill-opacity=\"0.55\" stroke=\"#64748b\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"85\" y1=\"25\" x2=\"145\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"25\" x2=\"45\" y2=\"52\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"52\" x2=\"135\" y2=\"60\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"135\" y1=\"60\" x2=\"145\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"145\" y1=\"22\" x2=\"200\" y2=\"48\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"135\" y1=\"60\" x2=\"200\" y2=\"48\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/><line x1=\"45\" y1=\"52\" x2=\"45\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"135\" y1=\"60\" x2=\"172\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"220\" y1=\"128\" x2=\"195\" y2=\"78\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"45\" y1=\"148\" x2=\"172\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"172\" y1=\"162\" x2=\"220\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.6\"/><line x1=\"85\" y1=\"25\" x2=\"92\" y2=\"122\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"92\" y1=\"122\" x2=\"45\" y2=\"148\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><line x1=\"92\" y1=\"122\" x2=\"220\" y2=\"128\" stroke=\"#1e293b\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><circle cx=\"195\" cy=\"78\" r=\"2.8\" fill=\"#2563eb\"/><text x=\"80\" y=\"19\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">H</text><text x=\"148\" y=\"19\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">M</text><text x=\"32\" y=\"56\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">E</text><text x=\"124\" y=\"54\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">F</text><text x=\"203\" y=\"82\" font-size=\"12\" font-weight=\"600\" fill=\"#2563eb\">K</text><text x=\"80\" y=\"120\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">D</text><text x=\"33\" y=\"158\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">A</text><text x=\"174\" y=\"174\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">B</text><text x=\"226\" y=\"132\" font-size=\"12\" font-weight=\"600\" fill=\"#0f172a\">C</text></svg>"
+    }
+  ]
+}
