@@ -494,6 +494,92 @@ body {
   box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
 }
 
+.catalog-tools {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.catalog-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.catalog-search-icon {
+  position: absolute;
+  left: 14px;
+  font-size: 1rem;
+  color: #64748b;
+  pointer-events: none;
+}
+.catalog-search-input {
+  width: 100%;
+  padding: 10px 14px 10px 40px;
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  color: var(--text);
+  background: #f8fafc;
+  transition: all 0.2s;
+}
+.catalog-search-input:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+.cat-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.cat-tab {
+  background: #f8fafc;
+  border: 1.5px solid var(--border);
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 0.84rem;
+  padding: 6px 12px;
+  border-radius: 99px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.cat-tab:hover {
+  border-color: #93c5fd;
+  color: var(--primary);
+  background: #eff6ff;
+}
+.cat-tab.active {
+  background: #1e293b;
+  color: #ffffff;
+  border-color: #1e293b;
+}
+.catalog-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 12px 4px 2px;
+  padding: 6px 12px;
+  background: #f1f5f9;
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: #1e293b;
+}
+.badge-cat {
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
 /* Exam Catalog Cards */
 .catalog-list {
   display: flex;
@@ -1216,6 +1302,13 @@ th { background: #f8fafc; font-weight: 700; }
         <button class="grade-tab" onclick="filterGrade(11, this)">Khối 11</button>
         <button class="grade-tab" onclick="filterGrade(12, this)">Khối 12</button>
       </div>
+      <div class="catalog-tools">
+        <div class="catalog-search-wrap">
+          <span class="catalog-search-icon">🔍</span>
+          <input type="text" id="catalogSearch" class="catalog-search-input" placeholder="Tìm nhanh tên đề thi, chương bài học, trường (vd: cuối kì 1, đề 3, vectơ)..." oninput="filterSearch(this.value)">
+        </div>
+        <div id="categoryTabs" class="cat-tabs"></div>
+      </div>
     </div>
 
     <div style="display:flex; justify-content:space-between; align-items:center; margin: 16px 4px 10px;">
@@ -1394,6 +1487,26 @@ let who = null;
 let timerInterval = null, secondsElapsed = 0;
 let soundEnabled = true;
 let currentGradeFilter = 'all';
+let currentCategoryFilter = 'all';
+let currentSearchQuery = '';
+
+const CATEGORY_ORDER = ['chapter', 'gk1', 'ck1', 'gk2', 'ck2'];
+const CATEGORY_META = {
+  chapter: { label: '📖 Theo Chương / Chuyên đề', short: '📖 Chuyên đề', bg: '#f0fdf4', color: '#15803d', border: '#bbf7d0' },
+  gk1:     { label: '📝 Ôn tập Giữa kì 1', short: '📝 Giữa kì 1', bg: '#fffbeb', color: '#b45309', border: '#fde68a' },
+  ck1:     { label: '🎯 Ôn tập Cuối kì 1', short: '🎯 Cuối kì 1', bg: '#eff6ff', color: '#1d4ed8', border: '#bfdbfe' },
+  gk2:     { label: '📝 Ôn tập Giữa kì 2', short: '📝 Giữa kì 2', bg: '#faf5ff', color: '#7e22ce', border: '#e9d5ff' },
+  ck2:     { label: '🎯 Ôn tập Cuối kì 2', short: '🎯 Cuối kì 2', bg: '#fef2f2', color: '#b91c1c', border: '#fecaca' }
+};
+
+function normSearch(s) {
+  return String(s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd').replace(/Đ/g, 'D')
+    .toLowerCase()
+    .trim();
+}
 
 // Web Audio API Sound generator
 let audioCtx = null;
@@ -1446,6 +1559,7 @@ const esc = s => (s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 async function initCatalog() {
   try {
     allExams = await api('/api/exams');
+    renderCategoryTabs();
     renderCatalog();
   } catch (e) {
     $('catalogList').innerHTML = `<p style="color:#ef4444; font-weight:600;">Lỗi tải danh mục đề thi: ${esc(e.message)}</p>`;
@@ -1455,39 +1569,56 @@ initCatalog();
 
 function filterGrade(grade, btn) {
   currentGradeFilter = grade;
+  currentCategoryFilter = 'all';
   document.querySelectorAll('.grade-tab').forEach(el => el.classList.remove('active'));
   btn.classList.add('active');
+  renderCategoryTabs();
   renderCatalog();
 }
 
-function renderCatalog() {
-  let filtered = allExams;
-  if (currentGradeFilter !== 'all') {
-    filtered = allExams.filter(e => String(e.grade) === String(currentGradeFilter));
-  }
+function filterCategory(cat) {
+  currentCategoryFilter = cat;
+  renderCategoryTabs();
+  renderCatalog();
+}
 
-  $('catalogCount').textContent = `${filtered.length} bài thi`;
-  if (currentGradeFilter === 'all') {
-    $('catalogHeader').textContent = '📚 Tất Cả Các Bài Kiểm Tra:';
-  } else {
-    $('catalogHeader').textContent = `📚 Các Bài Kiểm Tra Khối ${currentGradeFilter}:`;
-  }
+function filterSearch(val) {
+  currentSearchQuery = val || '';
+  renderCatalog();
+}
 
-  if (filtered.length === 0) {
-    $('catalogList').innerHTML = `
-      <div class="card" style="text-align:center; padding:36px 20px; color:#64748b;">
-        <div style="font-size:2.4rem; margin-bottom:8px;">⏳</div>
-        <p style="font-weight:700; font-size:1.1rem; color:#334155;">Chưa có bài thi cho Khối ${currentGradeFilter}</p>
-        <p style="font-size:0.92rem; margin-top:4px;">Thầy Trịnh đang soạn thêm đề mới cho khối này. Em hãy chọn các khối khác để luyện tập nhé!</p>
-      </div>
-    `;
-    return;
-  }
+function renderCategoryTabs() {
+  const gradeExams = currentGradeFilter === 'all'
+    ? allExams
+    : allExams.filter(e => String(e.grade) === String(currentGradeFilter));
+  const counts = {};
+  gradeExams.forEach(e => {
+    const c = e.category || 'chapter';
+    counts[c] = (counts[c] || 0) + 1;
+  });
 
-  $('catalogList').innerHTML = filtered.map(exam => `
+  const tabsHtml = [
+    `<button class="cat-tab ${currentCategoryFilter === 'all' ? 'active' : ''}" onclick="filterCategory('all')">Tất cả dạng (${gradeExams.length})</button>`
+  ];
+  CATEGORY_ORDER.forEach(cat => {
+    if (counts[cat]) {
+      const meta = CATEGORY_META[cat];
+      tabsHtml.push(
+        `<button class="cat-tab ${currentCategoryFilter === cat ? 'active' : ''}" onclick="filterCategory('${cat}')">${meta.short} (${counts[cat]})</button>`
+      );
+    }
+  });
+  $('categoryTabs').innerHTML = tabsHtml.join('');
+}
+
+function renderExamCardHtml(exam) {
+  const cat = exam.category || 'chapter';
+  const meta = CATEGORY_META[cat] || CATEGORY_META.chapter;
+  return `
     <div class="exam-catalog-card" onclick="openExamLogin('${exam.id}')">
       <div class="exam-meta-tags">
         <span class="badge-grade">🎓 ${esc(exam.gradeName || 'Khối ' + exam.grade)}</span>
+        <span class="badge-cat" style="background:${meta.bg}; color:${meta.color}; border:1px solid ${meta.border};">${meta.short}</span>
         <span class="badge-count">📝 ${exam.count} câu hỏi</span>
       </div>
       <div>
@@ -1501,7 +1632,56 @@ function renderCatalog() {
         </button>
       </div>
     </div>
-  `).join('');
+  `;
+}
+
+function renderCatalog() {
+  let filtered = allExams;
+  if (currentGradeFilter !== 'all') {
+    filtered = filtered.filter(e => String(e.grade) === String(currentGradeFilter));
+  }
+  if (currentCategoryFilter !== 'all') {
+    filtered = filtered.filter(e => (e.category || 'chapter') === currentCategoryFilter);
+  }
+  if (currentSearchQuery.trim()) {
+    const q = normSearch(currentSearchQuery);
+    filtered = filtered.filter(e => normSearch(`${e.title} ${e.description || ''} ${e.gradeName || ''}`).includes(q));
+  }
+
+  $('catalogCount').textContent = `${filtered.length} bài thi`;
+  if (currentGradeFilter === 'all') {
+    $('catalogHeader').textContent = '📚 Tất Cả Các Bài Kiểm Tra:';
+  } else {
+    $('catalogHeader').textContent = `📚 Các Bài Kiểm Tra Khối ${currentGradeFilter}:`;
+  }
+
+  if (filtered.length === 0) {
+    $('catalogList').innerHTML = `
+      <div class="card" style="text-align:center; padding:36px 20px; color:#64748b;">
+        <div style="font-size:2.4rem; margin-bottom:8px;">🔍</div>
+        <p style="font-weight:700; font-size:1.1rem; color:#334155;">Không tìm thấy bài thi phù hợp</p>
+        <p style="font-size:0.92rem; margin-top:4px;">Em hãy thử xóa từ khóa tìm kiếm hoặc chọn mục "Tất cả dạng" / khối lớp khác nhé!</p>
+      </div>
+    `;
+    return;
+  }
+
+  const presentCats = CATEGORY_ORDER.filter(c => filtered.some(e => (e.category || 'chapter') === c));
+  if (currentCategoryFilter === 'all' && presentCats.length > 1) {
+    $('catalogList').innerHTML = presentCats.map(cat => {
+      const group = filtered.filter(e => (e.category || 'chapter') === cat);
+      const meta = CATEGORY_META[cat];
+      return `
+        <div class="catalog-section-header">
+          <span>${meta.label}</span>
+          <span style="font-size:0.82rem; color:#64748b;">${group.length} đề</span>
+        </div>
+        ${group.map(renderExamCardHtml).join('')}
+      `;
+    }).join('');
+  } else {
+    $('catalogList').innerHTML = filtered.map(renderExamCardHtml).join('');
+  }
 }
 
 function openExamLogin(examId) {
