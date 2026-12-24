@@ -796,6 +796,7 @@ input:focus {
 .badge-mc { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
 .badge-tf { background: #faf5ff; color: #7c3aed; border: 1px solid #e9d5ff; }
 .badge-sa { background: #fffbeb; color: #b45309; border: 1px solid #fde68a; }
+.badge-essay { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
 
 /* KaTeX mathematical typography tweaks */
 .katex {
@@ -1547,8 +1548,9 @@ function startTimer() {
 
 function updateProgress() {
   if (!currentExamData || !currentExamData.questions) return;
-  const answeredCount = currentExamData.questions.filter(q => document.querySelector(`input[name=q${q.n}]:checked`)).length;
-  const total = currentExamData.questions.length;
+  const gradable = currentExamData.questions.filter(q => q.type !== 'essay');
+  const answeredCount = gradable.filter(isQuestionAnswered).length;
+  const total = gradable.length || currentExamData.questions.length;
   const percent = Math.round((answeredCount / total) * 100);
   
   $('progressBar').style.width = percent + '%';
@@ -1578,7 +1580,7 @@ function updateProgress() {
 }
 
 function isQuestionAnswered(q) {
-  if (!q) return false;
+  if (!q || q.type === 'essay') return false;
   if (q.type === 'tf') {
     const items = q.items || [];
     if (!items.length) return false;
@@ -1613,6 +1615,7 @@ function renderQuestionHtml(q, total) {
   let typeBadge = '<span class="badge-type badge-mc">🔘 Trắc nghiệm 4 lựa chọn</span>';
   if (q.type === 'tf') typeBadge = '<span class="badge-type badge-tf">⚖️ Đúng / Sai</span>';
   else if (q.type === 'sa') typeBadge = '<span class="badge-type badge-sa">✍️ Trả lời ngắn</span>';
+  else if (q.type === 'essay') typeBadge = '<span class="badge-type badge-essay">📝 Tự luận (Xem lời giải sau khi nộp)</span>';
 
   let bodyHtml = '';
   if (q.type === 'tf') {
@@ -1652,6 +1655,10 @@ function renderQuestionHtml(q, total) {
         </div>
         <div class="sa-hint">💡 Em có thể nhập số nguyên, số thập phân (dùng dấu chấm hoặc phẩy) hoặc phân số.</div>
       </div>
+    `;
+  } else if (q.type === 'essay') {
+    bodyHtml = `
+      <div class="sa-hint" style="margin-top:8px;">📝 Câu hỏi tự luận: Em làm bài ra giấy, sau khi bấm <b>Nộp bài</b> hệ thống sẽ hiển thị hướng dẫn giải chi tiết để em đối chiếu (không tính vào điểm trắc nghiệm).</div>
     `;
   } else {
     bodyHtml = `
@@ -1750,6 +1757,7 @@ async function submitQuiz(ev) {
   ev.preventDefault();
   const answers = {};
   currentExamData.questions.forEach(q => {
+    if (q.type === 'essay') return;
     if (q.type === 'tf') {
       const tfAns = {};
       (q.items || []).forEach(it => {
@@ -1766,8 +1774,9 @@ async function submitQuiz(ev) {
     }
   });
   
-  const answeredCount = currentExamData.questions.filter(isQuestionAnswered).length;
-  const left = currentExamData.questions.length - answeredCount;
+  const gradable = currentExamData.questions.filter(q => q.type !== 'essay');
+  const answeredCount = gradable.filter(isQuestionAnswered).length;
+  const left = gradable.length - answeredCount;
   if (left > 0 && !confirm(`Em còn ${left} câu chưa hoàn thành đầy đủ. Em có chắc chắn muốn nộp bài luôn không?`)) {
     return false;
   }
@@ -1826,6 +1835,17 @@ async function submitQuiz(ev) {
             ${item.isCorrect ? '✔ Đáp số chính xác!' : '✘ Đáp số chưa chính xác!'} (Đáp số của em: <b>${esc(item.userChoice || 'Chưa nhập')}</b> | Đáp số chuẩn: <b>${esc(item.a)}</b>)
           </div>
           ${item.why ? `<div><b>💡 Hướng dẫn giải chi tiết:</b> ${esc(item.why)}</div>` : ''}
+        `;
+        qCard.appendChild(whyDiv);
+
+      } else if (item.type === 'essay') {
+        const whyDiv = document.createElement('div');
+        whyDiv.className = 'why-box';
+        whyDiv.innerHTML = `
+          <div style="font-weight: 700; margin-bottom: 6px; color: #047857">
+            📝 Câu tự luận (Không tính vào điểm trắc nghiệm)
+          </div>
+          ${item.why ? `<div><b>💡 Hướng dẫn giải chi tiết:</b> ${esc(item.why)}</div>` : '<div><i>Chưa có hướng dẫn giải chi tiết cho câu này.</i></div>'}
         `;
         qCard.appendChild(whyDiv);
 
