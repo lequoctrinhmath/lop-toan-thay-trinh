@@ -1,0 +1,898 @@
+{
+ "id": "toan-9-goc-noi-tiep-trac-nghiem",
+ "grade": 9,
+ "gradeName": "Khối 9",
+ "title": "Trắc nghiệm góc nội tiếp – Toán 9 (Kết nối tri thức)",
+ "description": "30 câu trắc nghiệm nhiều lựa chọn, 10 câu đúng sai, 20 câu trả lời ngắn & lời giải chi tiết",
+ "questions": [
+  {
+   "n": 1,
+   "type": "mc",
+   "q": "Góc nội tiếp nhỏ hơn hoặc bằng $90^\\circ$ có số đo",
+   "opts": [
+    "Bằng nửa số đo góc ở tâm cùng chắn một cung.",
+    "Bằng số đo của góc ở tâm cùng chắn một cung.",
+    "Bằng số đo cung bị chắn.",
+    "Bằng nửa số đo cung lớn."
+   ],
+   "a": "A",
+   "why": "Góc nội tiếp (nhỏ hơn hoặc bằng $90^\\circ$) bằng nửa góc ở tâm cùng chắn một cung."
+  },
+  {
+   "n": 2,
+   "type": "mc",
+   "q": "Góc nội tiếp chắn nửa đường tròn bằng bao nhiêu độ?",
+   "opts": [
+    "$45^\\circ$.",
+    "$90^\\circ$.",
+    "$60^\\circ$.",
+    "$120^\\circ$."
+   ],
+   "a": "B",
+   "why": "Góc nội tiếp chắn nửa đường tròn là góc vuông."
+  },
+  {
+   "n": 3,
+   "type": "mc",
+   "q": "Khẳng định nào sau đây là sai?",
+   "opts": [
+    "Trong một đường tròn, góc nội tiếp chắn nửa đường tròn là góc vuông.",
+    "Trong một đường tròn, hai góc nội tiếp bằng nhau chắn hai cung bằng nhau.",
+    "Trong một đường tròn, hai góc nội tiếp cùng chắn một cung thì bằng nhau.",
+    "Trong một đường tròn, hai góc nội tiếp bằng nhau thì cùng chắn một cung."
+   ],
+   "a": "D",
+   "why": "Hai góc nội tiếp bằng nhau có thể chắn hai cung khác nhau nhưng bằng nhau."
+  },
+  {
+   "n": 4,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ và góc $\\alpha=\\widehat{ACB}$ như hình vẽ.\nNhận định nào sau đây đúng?",
+   "opts": [
+    "$\\alpha=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{AB}$.",
+    "$\\alpha$ là góc nội tiếp của đường tròn $(O)$.",
+    "$\\alpha$ không phải là góc nội tiếp của đường tròn $(O)$.",
+    "Tất cả đều sai."
+   ],
+   "a": "C",
+   "why": "Đỉnh $C$ nằm bên trong đường tròn nên $\\alpha$ không phải là góc nội tiếp.",
+   "svg": "<svg viewBox=\"6.6 29.6 320.9 320.9\" width=\"190\" height=\"190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"167\" cy=\"190\" r=\"152\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"58.5\" y1=\"296.5\" x2=\"167\" y2=\"108\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"167\" y1=\"108\" x2=\"276.0\" y2=\"296.0\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"58.5\" y1=\"296.5\" x2=\"276.0\" y2=\"296.0\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><circle cx=\"58.5\" cy=\"296.5\" r=\"3.88\" fill=\"#0f172a\"/><text x=\"35\" y=\"320.3\" text-anchor=\"middle\" font-size=\"23.6\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"276.0\" cy=\"296.0\" r=\"3.88\" fill=\"#0f172a\"/><text x=\"293\" y=\"318.3\" text-anchor=\"middle\" font-size=\"23.6\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"167\" cy=\"108\" r=\"3.88\" fill=\"#0f172a\"/><text x=\"167\" y=\"93.3\" text-anchor=\"middle\" font-size=\"23.6\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"167\" cy=\"190\" r=\"3.88\" fill=\"#0f172a\"/><text x=\"163\" y=\"223.3\" text-anchor=\"middle\" font-size=\"23.6\" fill=\"#0f172a\" font-style=\"italic\">O</text><text x=\"166\" y=\"155.3\" text-anchor=\"middle\" font-size=\"23.6\" fill=\"#0f172a\" font-style=\"italic\">α</text></svg>"
+  },
+  {
+   "n": 5,
+   "type": "mc",
+   "q": "Hình nào dưới đây biểu diễn góc nội tiếp của đường tròn $(O)$?",
+   "opts": [
+    "Hình 1.",
+    "Hình 2.",
+    "Hình 3.",
+    "Hình 4."
+   ],
+   "a": "B",
+   "why": "Góc nội tiếp có đỉnh trên đường tròn và hai cạnh chứa hai dây cung: chỉ Hình 2 thỏa mãn.\nHình 1 là góc ở tâm; Hình 3 có một cạnh không chứa dây; Hình 4 có đỉnh không nằm trên đường tròn.",
+   "svg": "<svg viewBox=\"0 0 1030 272\" width=\"600\" height=\"158\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"105\" cy=\"115\" r=\"92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><circle cx=\"387\" cy=\"115\" r=\"92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><circle cx=\"642\" cy=\"125\" r=\"89\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><circle cx=\"902\" cy=\"112\" r=\"92\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"105\" y1=\"115\" x2=\"157\" y2=\"39\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"105\" y1=\"115\" x2=\"196\" y2=\"132\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"304\" y1=\"155\" x2=\"417\" y2=\"26\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"304\" y1=\"155\" x2=\"479\" y2=\"122\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"599\" y1=\"13\" x2=\"744\" y2=\"70\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"674\" y1=\"42\" x2=\"731\" y2=\"123\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"880\" y1=\"79\" x2=\"993\" y2=\"115\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"880\" y1=\"79\" x2=\"951\" y2=\"189\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"642\" y1=\"125\" x2=\"674\" y2=\"42\" stroke=\"#0f172a\" stroke-width=\"2.2\" stroke-dasharray=\"9 7\"/><path d=\"M 116 98 A 20 20 0 0 1 125 119\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 317 140 A 20 20 0 0 1 324 151\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 693 49 A 20 20 0 0 1 686 58\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><path d=\"M 899 85 A 20 20 0 0 1 891 96\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2\"/><circle cx=\"105\" cy=\"115\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"157\" cy=\"39\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"196\" cy=\"132\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"304\" cy=\"155\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"417\" cy=\"26\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"479\" cy=\"122\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"387\" cy=\"114\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"642\" cy=\"125\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"674\" cy=\"42\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"731\" cy=\"123\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"902\" cy=\"112\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"880\" cy=\"79\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"993\" cy=\"115\" r=\"4\" fill=\"#0f172a\"/><circle cx=\"951\" cy=\"189\" r=\"4\" fill=\"#0f172a\"/><text x=\"90\" y=\"136\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">O</text><text x=\"163\" y=\"36\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"209\" y=\"149\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">B</text><text x=\"290\" y=\"178\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">C</text><text x=\"425\" y=\"26\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"492\" y=\"140\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">B</text><text x=\"401\" y=\"116\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">O</text><text x=\"680\" y=\"40\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"744\" y=\"140\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">B</text><text x=\"635\" y=\"150\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">O</text><text x=\"865\" y=\"79\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">C</text><text x=\"1008\" y=\"130\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"950\" y=\"220\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">B</text><text x=\"890\" y=\"136\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\" font-style=\"italic\">O</text><text x=\"108\" y=\"258\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\">Hình 1</text><text x=\"386\" y=\"258\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\">Hình 2</text><text x=\"648\" y=\"258\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\">Hình 3</text><text x=\"918\" y=\"258\" text-anchor=\"middle\" font-size=\"24\" fill=\"#0f172a\">Hình 4</text></svg>"
+  },
+  {
+   "n": 6,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ và ba điểm $M, N, P$ nằm trên đường tròn $(O)$ như hình vẽ.\nNhận định nào sau đây đúng?",
+   "opts": [
+    "$\\widehat{MPN}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{MN}$.",
+    "$\\widehat{MPN}=\\text{sđ}\\overset{\\frown}{MN}$.",
+    "$\\widehat{MPN}=2\\text{sđ}\\overset{\\frown}{MN}$.",
+    "Tất cả đều sai."
+   ],
+   "a": "A",
+   "why": "$\\widehat{MPN}$ là góc nội tiếp chắn cung $MN$.",
+   "svg": "<svg viewBox=\"22.8 25.8 307.4 305.5\" width=\"214\" height=\"213\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"159\" cy=\"171\" r=\"129\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"114.3\" y1=\"292.0\" x2=\"236.7\" y2=\"68.0\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"236\" y1=\"69\" x2=\"322\" y2=\"276\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><circle cx=\"114.3\" cy=\"292.0\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"92\" y=\"317.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"236.7\" cy=\"68.0\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"244\" y=\"54.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">P</text><circle cx=\"286.3\" cy=\"191.9\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"309\" y=\"187.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">N</text><circle cx=\"159\" cy=\"171\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"141\" y=\"167.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 7,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ đi qua ba đỉnh của tam giác $DEF$ như hình vẽ.\nNhận định nào sau đây sai?",
+   "opts": [
+    "$\\widehat{DEF}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{DF}$.",
+    "$\\widehat{EDF}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{EF}$.",
+    "$\\widehat{DFE}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{DE}$.",
+    "$\\widehat{DEF}=\\widehat{EDF}$."
+   ],
+   "a": "D",
+   "why": "Ba ý đầu đúng theo định lí góc nội tiếp. Không có cơ sở để $\\widehat{DEF}=\\widehat{EDF}$ (hai cung $DF$ và $EF$ không bằng nhau).",
+   "svg": "<svg viewBox=\"47.1 27.6 280.4 262.8\" width=\"203\" height=\"190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"178.5\" cy=\"159\" r=\"124.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"84.4\" y1=\"240.5\" x2=\"83.9\" y2=\"78.1\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"83.9\" y1=\"78.1\" x2=\"291.3\" y2=\"106.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"84.4\" y1=\"240.5\" x2=\"291.3\" y2=\"106.4\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"84.4\" cy=\"240.5\" r=\"3.18\" fill=\"#0f172a\"/><text x=\"70\" y=\"263.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"83.9\" cy=\"78.1\" r=\"3.18\" fill=\"#0f172a\"/><text x=\"71\" y=\"67.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"291.3\" cy=\"106.4\" r=\"3.18\" fill=\"#0f172a\"/><text x=\"307\" y=\"98.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">F</text><circle cx=\"178\" cy=\"159\" r=\"3.18\" fill=\"#0f172a\"/><text x=\"160\" y=\"155.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 8,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ đi qua ba đỉnh của tam giác $ABC$ như hình vẽ.\nNhận định nào sau đây sai?",
+   "opts": [
+    "$\\widehat{ABC}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{AC}$.",
+    "$\\widehat{ACB}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{AB}$.",
+    "$\\widehat{BAC}$ không phải là góc nội tiếp của đường tròn $(O)$.",
+    "$\\text{sđ}\\overset{\\frown}{BC}=180^\\circ$."
+   ],
+   "a": "C",
+   "why": "$A$ nằm trên $(O)$, hai cạnh chứa hai dây $AB, AC$ nên $\\widehat{BAC}$ là góc nội tiếp.",
+   "svg": "<svg viewBox=\"13.3 15.3 330.4 293.7\" width=\"236\" height=\"210\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"179\" cy=\"176\" r=\"126\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.82\"/><line x1=\"138.0\" y1=\"56.9\" x2=\"53.0\" y2=\"176.0\" stroke=\"#0f172a\" stroke-width=\"1.82\"/><line x1=\"138.0\" y1=\"56.9\" x2=\"305.0\" y2=\"176.0\" stroke=\"#0f172a\" stroke-width=\"1.82\"/><line x1=\"53.0\" y1=\"176.0\" x2=\"305.0\" y2=\"176.0\" stroke=\"#0f172a\" stroke-width=\"1.82\"/><polyline points=\"130.7,67.2 140.9,74.5 148.3,64.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.82\"/><circle cx=\"138.0\" cy=\"56.9\" r=\"3.22\" fill=\"#0f172a\"/><text x=\"135\" y=\"42.9\" text-anchor=\"middle\" font-size=\"19.6\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"53.0\" cy=\"176.0\" r=\"3.22\" fill=\"#0f172a\"/><text x=\"34\" y=\"182.9\" text-anchor=\"middle\" font-size=\"19.6\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"305.0\" cy=\"176.0\" r=\"3.22\" fill=\"#0f172a\"/><text x=\"323\" y=\"186.9\" text-anchor=\"middle\" font-size=\"19.6\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"179\" cy=\"176\" r=\"3.22\" fill=\"#0f172a\"/><text x=\"178\" y=\"204.9\" text-anchor=\"middle\" font-size=\"19.6\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 9,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ đi qua ba đỉnh của tam giác $ABC$ như hình vẽ.\nNhận định nào sau đây sai?",
+   "opts": [
+    "$\\widehat{BAC}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{BC}$.",
+    "$\\widehat{BAC}=\\widehat{BOC}$.",
+    "$\\widehat{BAC}=\\dfrac{1}{2}\\widehat{BOC}$.",
+    "$\\widehat{BOC}=\\text{sđ}\\overset{\\frown}{BC}$."
+   ],
+   "a": "B",
+   "why": "Góc nội tiếp bằng nửa góc ở tâm cùng chắn một cung: $\\widehat{BAC}=\\dfrac{1}{2}\\widehat{BOC}$.",
+   "svg": "<svg viewBox=\"34.2 29.0 322.8 323.1\" width=\"208\" height=\"208\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"182\" cy=\"184\" r=\"140\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"97.5\" y1=\"72.4\" x2=\"123.1\" y2=\"311.0\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"97.5\" y1=\"72.4\" x2=\"316.1\" y2=\"224.3\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"123.1\" y1=\"311.0\" x2=\"316.1\" y2=\"224.3\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"182\" y1=\"184\" x2=\"123.1\" y2=\"311.0\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"182\" y1=\"184\" x2=\"316.1\" y2=\"224.3\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><circle cx=\"97.5\" cy=\"72.4\" r=\"3.58\" fill=\"#0f172a\"/><text x=\"84\" y=\"59.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"123.1\" cy=\"311.0\" r=\"3.58\" fill=\"#0f172a\"/><text x=\"106\" y=\"336.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"316.1\" cy=\"224.3\" r=\"3.58\" fill=\"#0f172a\"/><text x=\"334\" y=\"238.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"182\" cy=\"184\" r=\"3.58\" fill=\"#0f172a\"/><text x=\"173\" y=\"170.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 10,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ như hình vẽ.\nNhận định nào sau đây đúng?",
+   "opts": [
+    "$\\widehat{MAN}=\\text{sđ}\\overset{\\frown}{MN}$.",
+    "$\\widehat{MAN}=\\widehat{MBN}$.",
+    "$\\widehat{MBN}=\\text{sđ}\\overset{\\frown}{MN}$.",
+    "Tất cả đều sai."
+   ],
+   "a": "B",
+   "why": "Hai góc nội tiếp $\\widehat{MAN}, \\widehat{MBN}$ cùng chắn cung $MN$.",
+   "svg": "<svg viewBox=\"27.8 37.8 291.5 302.4\" width=\"203\" height=\"211\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"182\" cy=\"204\" r=\"129\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"66.0\" y1=\"147.5\" x2=\"83.1\" y2=\"286.8\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"66.0\" y1=\"147.5\" x2=\"281.8\" y2=\"285.8\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"205.3\" y1=\"77.1\" x2=\"83.1\" y2=\"286.8\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"205.3\" y1=\"77.1\" x2=\"281.8\" y2=\"285.8\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"83.1\" y1=\"286.8\" x2=\"281.8\" y2=\"285.8\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><circle cx=\"66.0\" cy=\"147.5\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"49\" y=\"139.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"205.3\" cy=\"77.1\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"212\" y=\"66.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"83.1\" cy=\"286.8\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"65\" y=\"309.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"281.8\" cy=\"285.8\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"298\" y=\"304.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">N</text><circle cx=\"182\" cy=\"204\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"183\" y=\"193.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 11,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ và $\\text{sđ}\\overset{\\frown}{BM}=\\text{sđ}\\overset{\\frown}{CM}$ như hình vẽ.\nNhận định nào sau đây đúng?",
+   "opts": [
+    "$\\widehat{A_1}=2\\text{sđ}\\overset{\\frown}{BM}$.",
+    "$\\widehat{A_1}=\\widehat{A_2}$.",
+    "$\\widehat{A_2}=2\\text{sđ}\\overset{\\frown}{CM}$.",
+    "Tất cả đều sai."
+   ],
+   "a": "B",
+   "why": "Hai góc nội tiếp chắn hai cung bằng nhau thì bằng nhau.",
+   "svg": "<svg viewBox=\"-4.0 44.2 328.1 295.6\" width=\"211\" height=\"190\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"174.5\" cy=\"192\" r=\"140\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"40.4\" y1=\"151.8\" x2=\"285.5\" y2=\"106.6\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"40.4\" y1=\"151.8\" x2=\"269.1\" y2=\"295.2\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"40.4\" y1=\"151.8\" x2=\"78.8\" y2=\"294.2\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"78.8\" y1=\"294.2\" x2=\"269.1\" y2=\"295.2\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"285.5\" y1=\"106.6\" x2=\"269.1\" y2=\"295.2\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"305\" y1=\"200\" x2=\"323\" y2=\"199\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><line x1=\"173\" y1=\"324\" x2=\"173\" y2=\"341\" stroke=\"#0f172a\" stroke-width=\"2.02\"/><circle cx=\"40.4\" cy=\"151.8\" r=\"3.58\" fill=\"#0f172a\"/><text x=\"19\" y=\"147.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"285.5\" cy=\"106.6\" r=\"3.58\" fill=\"#0f172a\"/><text x=\"301\" y=\"100.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"78.8\" cy=\"294.2\" r=\"3.58\" fill=\"#0f172a\"/><text x=\"60\" y=\"318.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"269.1\" cy=\"295.2\" r=\"3.58\" fill=\"#0f172a\"/><text x=\"290\" y=\"317.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"174\" cy=\"192\" r=\"3.58\" fill=\"#0f172a\"/><text x=\"193\" y=\"203.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">O</text><text x=\"62\" y=\"193.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">1</text><text x=\"81\" y=\"169.6\" text-anchor=\"middle\" font-size=\"21.8\" fill=\"#0f172a\" font-style=\"italic\">2</text></svg>"
+  },
+  {
+   "n": 12,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ như hình vẽ.\nNhận định nào sau đây sai?",
+   "opts": [
+    "$\\widehat{BAC}=\\widehat{BDC}$.",
+    "$\\widehat{ABD}=\\widehat{ACD}$.",
+    "$\\widehat{BAC}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{BC}$.",
+    "Tất cả đều sai."
+   ],
+   "a": "D",
+   "why": "A, B đúng (góc nội tiếp cùng chắn một cung), C đúng (định lí góc nội tiếp). Vậy khẳng định sai là D.",
+   "svg": "<svg viewBox=\"70.8 22.8 290.5 260.7\" width=\"223\" height=\"201\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"210\" cy=\"160\" r=\"117\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.69\"/><line x1=\"152.5\" y1=\"58.1\" x2=\"264.7\" y2=\"56.6\" stroke=\"#0f172a\" stroke-width=\"1.69\"/><line x1=\"152.5\" y1=\"58.1\" x2=\"326.9\" y2=\"165.0\" stroke=\"#0f172a\" stroke-width=\"1.69\"/><line x1=\"264.7\" y1=\"56.6\" x2=\"107.7\" y2=\"216.7\" stroke=\"#0f172a\" stroke-width=\"1.69\"/><line x1=\"107.7\" y1=\"216.7\" x2=\"326.9\" y2=\"165.0\" stroke=\"#0f172a\" stroke-width=\"1.69\"/><circle cx=\"152.5\" cy=\"58.1\" r=\"2.99\" fill=\"#0f172a\"/><text x=\"140\" y=\"48.4\" text-anchor=\"middle\" font-size=\"18.2\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"264.7\" cy=\"56.6\" r=\"2.99\" fill=\"#0f172a\"/><text x=\"280\" y=\"48.4\" text-anchor=\"middle\" font-size=\"18.2\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"326.9\" cy=\"165.0\" r=\"2.99\" fill=\"#0f172a\"/><text x=\"342\" y=\"162.4\" text-anchor=\"middle\" font-size=\"18.2\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"107.7\" cy=\"216.7\" r=\"2.99\" fill=\"#0f172a\"/><text x=\"90\" y=\"233.4\" text-anchor=\"middle\" font-size=\"18.2\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"221\" cy=\"101\" r=\"2.99\" fill=\"#0f172a\"/><text x=\"245\" y=\"99.4\" text-anchor=\"middle\" font-size=\"18.2\" fill=\"#0f172a\" font-style=\"italic\">I</text><circle cx=\"210\" cy=\"160\" r=\"2.99\" fill=\"#0f172a\"/><text x=\"229\" y=\"166.4\" text-anchor=\"middle\" font-size=\"18.2\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 13,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ như hình vẽ.\nNhận định nào sau đây sai?",
+   "opts": [
+    "$\\widehat{MAN}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{MN}$.",
+    "$\\widehat{MBN}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{MN}$.",
+    "$\\widehat{AMB}=\\widehat{ANB}$.",
+    "Tất cả đều sai."
+   ],
+   "a": "D",
+   "why": "A, B đúng (góc nội tiếp chắn cung $MN$), C đúng (cùng chắn cung $AB$). Vậy khẳng định sai là D.",
+   "svg": "<svg viewBox=\"27.8 37.8 291.5 302.4\" width=\"203\" height=\"211\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"182\" cy=\"204\" r=\"129\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"66.0\" y1=\"147.5\" x2=\"83.1\" y2=\"286.8\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"66.0\" y1=\"147.5\" x2=\"281.8\" y2=\"285.8\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"205.3\" y1=\"77.1\" x2=\"83.1\" y2=\"286.8\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"205.3\" y1=\"77.1\" x2=\"281.8\" y2=\"285.8\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><line x1=\"83.1\" y1=\"286.8\" x2=\"281.8\" y2=\"285.8\" stroke=\"#0f172a\" stroke-width=\"1.86\"/><circle cx=\"66.0\" cy=\"147.5\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"49\" y=\"139.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"205.3\" cy=\"77.1\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"212\" y=\"66.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"83.1\" cy=\"286.8\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"65\" y=\"309.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"281.8\" cy=\"285.8\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"298\" y=\"304.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">N</text><circle cx=\"182\" cy=\"204\" r=\"3.3\" fill=\"#0f172a\"/><text x=\"183\" y=\"193.0\" text-anchor=\"middle\" font-size=\"20.1\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 14,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết $AB$ là đường kính của $(O)$.\nSố đo góc $\\widehat{AKB}$ là:",
+   "opts": [
+    "$80^\\circ$.",
+    "$110^\\circ$.",
+    "$90^\\circ$.",
+    "$45^\\circ$."
+   ],
+   "a": "C",
+   "why": "Góc nội tiếp chắn nửa đường tròn.",
+   "svg": "<svg viewBox=\"4.8 27.8 308.4 262.0\" width=\"226\" height=\"192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"161\" cy=\"160\" r=\"123\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.78\"/><line x1=\"46.9\" y1=\"114.0\" x2=\"232.4\" y2=\"59.8\" stroke=\"#0f172a\" stroke-width=\"1.78\"/><line x1=\"232.4\" y1=\"59.8\" x2=\"275.4\" y2=\"205.2\" stroke=\"#0f172a\" stroke-width=\"1.78\"/><line x1=\"46.9\" y1=\"114.0\" x2=\"275.4\" y2=\"205.2\" stroke=\"#0f172a\" stroke-width=\"1.78\"/><circle cx=\"46.9\" cy=\"114.0\" r=\"3.14\" fill=\"#0f172a\"/><text x=\"25\" y=\"126.7\" text-anchor=\"middle\" font-size=\"19.1\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"232.4\" cy=\"59.8\" r=\"3.14\" fill=\"#0f172a\"/><text x=\"251\" y=\"54.7\" text-anchor=\"middle\" font-size=\"19.1\" fill=\"#0f172a\" font-style=\"italic\">K</text><circle cx=\"275.4\" cy=\"205.2\" r=\"3.14\" fill=\"#0f172a\"/><text x=\"293\" y=\"220.7\" text-anchor=\"middle\" font-size=\"19.1\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"161\" cy=\"160\" r=\"3.14\" fill=\"#0f172a\"/><text x=\"165\" y=\"153.7\" text-anchor=\"middle\" font-size=\"19.1\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 15,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết $AK$ là đường kính của $(O)$ và tam giác $BOK$ đều.\nSố đo góc $\\widehat{AOB}$ là:",
+   "opts": [
+    "$120^\\circ$.",
+    "$140^\\circ$.",
+    "$90^\\circ$.",
+    "$130^\\circ$."
+   ],
+   "a": "A",
+   "why": "$\\widehat{BOK}=60^\\circ$ (tam giác đều), mà $A, O, K$ thẳng hàng nên $\\widehat{AOB}=180^\\circ-60^\\circ=120^\\circ$.",
+   "svg": "<svg viewBox=\"9.4 25.7 288.2 273.9\" width=\"230\" height=\"218\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"155.5\" cy=\"145\" r=\"113\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.63\"/><line x1=\"50.7\" y1=\"102.9\" x2=\"260.7\" y2=\"186.3\" stroke=\"#0f172a\" stroke-width=\"1.63\"/><line x1=\"155.5\" y1=\"145\" x2=\"142.0\" y2=\"257.2\" stroke=\"#0f172a\" stroke-width=\"1.63\"/><line x1=\"142.0\" y1=\"257.2\" x2=\"260.7\" y2=\"186.3\" stroke=\"#0f172a\" stroke-width=\"1.63\"/><circle cx=\"50.7\" cy=\"102.9\" r=\"2.89\" fill=\"#0f172a\"/><text x=\"28\" y=\"110.2\" text-anchor=\"middle\" font-size=\"17.6\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"260.7\" cy=\"186.3\" r=\"2.89\" fill=\"#0f172a\"/><text x=\"279\" y=\"198.2\" text-anchor=\"middle\" font-size=\"17.6\" fill=\"#0f172a\" font-style=\"italic\">K</text><circle cx=\"142.0\" cy=\"257.2\" r=\"2.89\" fill=\"#0f172a\"/><text x=\"134\" y=\"287.2\" text-anchor=\"middle\" font-size=\"17.6\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"155.5\" cy=\"145\" r=\"2.89\" fill=\"#0f172a\"/><text x=\"154\" y=\"132.2\" text-anchor=\"middle\" font-size=\"17.6\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 16,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết số đo $\\widehat{AOB}=80^\\circ$.\nSố đo góc $\\widehat{AKB}$ là:",
+   "opts": [
+    "$30^\\circ$.",
+    "$40^\\circ$.",
+    "$50^\\circ$.",
+    "$35^\\circ$."
+   ],
+   "a": "B",
+   "why": "$\\widehat{AKB}=\\dfrac{1}{2}\\widehat{AOB}=40^\\circ$.",
+   "svg": "<svg viewBox=\"10.3 26.0 291.3 261.6\" width=\"244\" height=\"219\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"158.5\" cy=\"139.5\" r=\"107.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.55\"/><line x1=\"51.1\" y1=\"135.0\" x2=\"265.9\" y2=\"144.0\" stroke=\"#0f172a\" stroke-width=\"1.55\"/><line x1=\"158.5\" y1=\"139.5\" x2=\"144.9\" y2=\"246.1\" stroke=\"#0f172a\" stroke-width=\"1.55\"/><line x1=\"144.9\" y1=\"246.1\" x2=\"265.9\" y2=\"144.0\" stroke=\"#0f172a\" stroke-width=\"1.55\"/><circle cx=\"51.1\" cy=\"135.0\" r=\"2.75\" fill=\"#0f172a\"/><text x=\"28\" y=\"144.8\" text-anchor=\"middle\" font-size=\"16.7\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"265.9\" cy=\"144.0\" r=\"2.75\" fill=\"#0f172a\"/><text x=\"284\" y=\"155.8\" text-anchor=\"middle\" font-size=\"16.7\" fill=\"#0f172a\" font-style=\"italic\">K</text><circle cx=\"144.9\" cy=\"246.1\" r=\"2.75\" fill=\"#0f172a\"/><text x=\"137\" y=\"275.8\" text-anchor=\"middle\" font-size=\"16.7\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"158.5\" cy=\"139.5\" r=\"2.75\" fill=\"#0f172a\"/><text x=\"176\" y=\"168.8\" text-anchor=\"middle\" font-size=\"16.7\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 17,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết số đo $\\widehat{AOB}=150^\\circ$.\nSố đo góc $\\widehat{AKB}$ là:",
+   "opts": [
+    "$50^\\circ$.",
+    "$75^\\circ$.",
+    "$80^\\circ$.",
+    "$120^\\circ$."
+   ],
+   "a": "B",
+   "why": "$\\widehat{AKB}=\\dfrac{1}{2}\\widehat{AOB}=75^\\circ$.",
+   "svg": "<svg viewBox=\"13.0 26.9 283.9 270.0\" width=\"234\" height=\"223\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"163.5\" cy=\"142\" r=\"109\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.57\"/><line x1=\"56.9\" y1=\"119.2\" x2=\"258.1\" y2=\"87.9\" stroke=\"#0f172a\" stroke-width=\"1.57\"/><line x1=\"164\" y1=\"142\" x2=\"56.9\" y2=\"119.2\" stroke=\"#0f172a\" stroke-width=\"1.57\"/><line x1=\"164\" y1=\"142\" x2=\"170.0\" y2=\"250.8\" stroke=\"#0f172a\" stroke-width=\"1.57\"/><line x1=\"170.0\" y1=\"250.8\" x2=\"258.1\" y2=\"87.9\" stroke=\"#0f172a\" stroke-width=\"1.57\"/><circle cx=\"56.9\" cy=\"119.2\" r=\"2.79\" fill=\"#0f172a\"/><text x=\"31\" y=\"124.0\" text-anchor=\"middle\" font-size=\"17.0\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"258.1\" cy=\"87.9\" r=\"2.79\" fill=\"#0f172a\"/><text x=\"279\" y=\"85.0\" text-anchor=\"middle\" font-size=\"17.0\" fill=\"#0f172a\" font-style=\"italic\">K</text><circle cx=\"170.0\" cy=\"250.8\" r=\"2.79\" fill=\"#0f172a\"/><text x=\"167\" y=\"284.9\" text-anchor=\"middle\" font-size=\"17.0\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"164\" cy=\"142\" r=\"2.79\" fill=\"#0f172a\"/><text x=\"186\" y=\"155.9\" text-anchor=\"middle\" font-size=\"17.0\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 18,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết số đo $\\text{sđ}\\overset{\\frown}{AmB}=70^\\circ$.\nSố đo góc nội tiếp $\\widehat{AEB}$ là:",
+   "opts": [
+    "$40^\\circ$.",
+    "$80^\\circ$.",
+    "$70^\\circ$.",
+    "$35^\\circ$."
+   ],
+   "a": "D",
+   "why": "$\\widehat{AEB}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{AmB}=35^\\circ$.",
+   "svg": "<svg viewBox=\"16.3 29.5 252.1 260.1\" width=\"211\" height=\"218\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"155\" cy=\"143\" r=\"107.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.55\"/><line x1=\"65.1\" y1=\"84.1\" x2=\"64.2\" y2=\"200.5\" stroke=\"#0f172a\" stroke-width=\"1.55\"/><line x1=\"64.2\" y1=\"200.5\" x2=\"196.1\" y2=\"242.3\" stroke=\"#0f172a\" stroke-width=\"1.55\"/><line x1=\"65.1\" y1=\"84.1\" x2=\"196.1\" y2=\"242.3\" stroke=\"#0f172a\" stroke-width=\"1.55\"/><circle cx=\"65.1\" cy=\"84.1\" r=\"2.75\" fill=\"#0f172a\"/><text x=\"35\" y=\"78.8\" text-anchor=\"middle\" font-size=\"16.7\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"64.2\" cy=\"200.5\" r=\"2.75\" fill=\"#0f172a\"/><text x=\"34\" y=\"225.8\" text-anchor=\"middle\" font-size=\"16.7\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"196.1\" cy=\"242.3\" r=\"2.75\" fill=\"#0f172a\"/><text x=\"204\" y=\"277.8\" text-anchor=\"middle\" font-size=\"16.7\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"155\" cy=\"143\" r=\"2.75\" fill=\"#0f172a\"/><text x=\"182\" y=\"181.8\" text-anchor=\"middle\" font-size=\"16.7\" fill=\"#0f172a\" font-style=\"italic\">O</text><text x=\"110\" y=\"273.8\" text-anchor=\"middle\" font-size=\"16.7\" fill=\"#0f172a\" font-style=\"italic\">m</text></svg>"
+  },
+  {
+   "n": 19,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết $AB$ là đường kính của $(O)$ và $\\widehat{ABK}=50^\\circ$.\nSố đo cung nhỏ $KB$ là:",
+   "opts": [
+    "$80^\\circ$.",
+    "$40^\\circ$.",
+    "$50^\\circ$.",
+    "$100^\\circ$."
+   ],
+   "a": "A",
+   "why": "$\\widehat{AKB}=90^\\circ$ nên $\\widehat{BAK}=40^\\circ$. Do đó $\\text{sđ}\\overset{\\frown}{KB}=2\\widehat{BAK}=80^\\circ$.",
+   "svg": "<svg viewBox=\"4.8 27.8 308.4 262.0\" width=\"226\" height=\"192\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"161\" cy=\"160\" r=\"123\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.78\"/><line x1=\"46.9\" y1=\"114.0\" x2=\"232.4\" y2=\"59.8\" stroke=\"#0f172a\" stroke-width=\"1.78\"/><line x1=\"232.4\" y1=\"59.8\" x2=\"275.4\" y2=\"205.2\" stroke=\"#0f172a\" stroke-width=\"1.78\"/><line x1=\"46.9\" y1=\"114.0\" x2=\"275.4\" y2=\"205.2\" stroke=\"#0f172a\" stroke-width=\"1.78\"/><circle cx=\"46.9\" cy=\"114.0\" r=\"3.14\" fill=\"#0f172a\"/><text x=\"25\" y=\"126.7\" text-anchor=\"middle\" font-size=\"19.1\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"232.4\" cy=\"59.8\" r=\"3.14\" fill=\"#0f172a\"/><text x=\"251\" y=\"54.7\" text-anchor=\"middle\" font-size=\"19.1\" fill=\"#0f172a\" font-style=\"italic\">K</text><circle cx=\"275.4\" cy=\"205.2\" r=\"3.14\" fill=\"#0f172a\"/><text x=\"293\" y=\"220.7\" text-anchor=\"middle\" font-size=\"19.1\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"161\" cy=\"160\" r=\"3.14\" fill=\"#0f172a\"/><text x=\"165\" y=\"153.7\" text-anchor=\"middle\" font-size=\"19.1\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 20,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết số đo góc ở tâm $\\widehat{BOC}=110^\\circ$.\nSố đo góc nội tiếp $\\widehat{BAC}$ bằng",
+   "opts": [
+    "$40^\\circ$.",
+    "$60^\\circ$.",
+    "$45^\\circ$.",
+    "$55^\\circ$."
+   ],
+   "a": "D",
+   "why": "$\\widehat{BAC}=\\dfrac{1}{2}\\widehat{BOC}=55^\\circ$.",
+   "svg": "<svg viewBox=\"17.8 44.8 251.1 252.5\" width=\"215\" height=\"216\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"158\" cy=\"182\" r=\"105\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"176.1\" y1=\"78.6\" x2=\"57.7\" y2=\"150.9\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"57.7\" y1=\"150.9\" x2=\"146.0\" y2=\"286.3\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"176.1\" y1=\"78.6\" x2=\"146.0\" y2=\"286.3\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"57.7\" y1=\"150.9\" x2=\"161\" y2=\"182.5\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><circle cx=\"176.1\" cy=\"78.6\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"162\" y=\"67.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"57.7\" cy=\"150.9\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"35\" y=\"158.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"146.0\" cy=\"286.3\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"169\" y=\"285.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"161\" cy=\"182.5\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"142\" y=\"165.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 21,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết số đo góc ở tâm $\\widehat{AOC}=75^\\circ$.\nSố đo góc nội tiếp $\\widehat{BAC}$ bằng",
+   "opts": [
+    "$105^\\circ$.",
+    "$52{,}5^\\circ$.",
+    "$55^\\circ$.",
+    "$75^\\circ$."
+   ],
+   "a": "B",
+   "why": "$\\widehat{BOC}=180^\\circ-75^\\circ=105^\\circ$ nên $\\widehat{BAC}=\\dfrac{1}{2}\\widehat{BOC}=52{,}5^\\circ$.",
+   "svg": "<svg viewBox=\"17.8 44.8 251.1 252.5\" width=\"215\" height=\"216\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"158\" cy=\"182\" r=\"105\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"176.1\" y1=\"78.6\" x2=\"57.7\" y2=\"150.9\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"57.7\" y1=\"150.9\" x2=\"146.0\" y2=\"286.3\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"176.1\" y1=\"78.6\" x2=\"146.0\" y2=\"286.3\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"57.7\" y1=\"150.9\" x2=\"161\" y2=\"182.5\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><circle cx=\"176.1\" cy=\"78.6\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"162\" y=\"67.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"57.7\" cy=\"150.9\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"35\" y=\"158.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"146.0\" cy=\"286.3\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"169\" y=\"285.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"161\" cy=\"182.5\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"142\" y=\"165.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 22,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết $CD$ là đường kính của $(O)$, $A, B$ thuộc đường tròn $(O)$ có $\\widehat{ADC}=50^\\circ$. Tính số đo của $\\widehat{ABC}$.",
+   "opts": [
+    "$50^\\circ$.",
+    "$100^\\circ$.",
+    "$60^\\circ$.",
+    "$120^\\circ$."
+   ],
+   "a": "A",
+   "why": "$\\widehat{ABC}=\\widehat{ADC}=50^\\circ$ (cùng chắn cung $AC$).",
+   "svg": "<svg viewBox=\"13.3 43.2 246.5 255.6\" width=\"217\" height=\"226\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"121\" cy=\"180\" r=\"102\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><line x1=\"57.3\" y1=\"259.6\" x2=\"96.5\" y2=\"81.0\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><line x1=\"96.5\" y1=\"81.0\" x2=\"181.4\" y2=\"97.8\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><line x1=\"57.3\" y1=\"259.6\" x2=\"181.4\" y2=\"97.8\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><line x1=\"96.5\" y1=\"81.0\" x2=\"220.4\" y2=\"157.1\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><line x1=\"57.3\" y1=\"259.6\" x2=\"220.4\" y2=\"157.1\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><circle cx=\"96.5\" cy=\"81.0\" r=\"2.61\" fill=\"#0f172a\"/><text x=\"86\" y=\"65.6\" text-anchor=\"middle\" font-size=\"15.9\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"181.4\" cy=\"97.8\" r=\"2.61\" fill=\"#0f172a\"/><text x=\"195\" y=\"90.6\" text-anchor=\"middle\" font-size=\"15.9\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"220.4\" cy=\"157.1\" r=\"2.61\" fill=\"#0f172a\"/><text x=\"243\" y=\"164.6\" text-anchor=\"middle\" font-size=\"15.9\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"57.3\" cy=\"259.6\" r=\"2.61\" fill=\"#0f172a\"/><text x=\"39\" y=\"287.6\" text-anchor=\"middle\" font-size=\"15.9\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"120\" cy=\"180\" r=\"2.61\" fill=\"#0f172a\"/><text x=\"99\" y=\"183.6\" text-anchor=\"middle\" font-size=\"15.9\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 23,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết $CD$ là đường kính của $(O)$, $A, B$ thuộc đường tròn $(O)$ có số đo cung nhỏ $AD$ bằng $70^\\circ$. Tính số đo của $\\widehat{ABC}$.",
+   "opts": [
+    "$50^\\circ$.",
+    "$55^\\circ$.",
+    "$60^\\circ$.",
+    "$70^\\circ$."
+   ],
+   "a": "B",
+   "why": "$\\text{sđ}\\overset{\\frown}{AC}=180^\\circ-70^\\circ=110^\\circ$ nên $\\widehat{ABC}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{AC}=55^\\circ$.",
+   "svg": "<svg viewBox=\"13.3 43.2 246.5 255.6\" width=\"217\" height=\"226\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"121\" cy=\"180\" r=\"102\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><line x1=\"57.3\" y1=\"259.6\" x2=\"96.5\" y2=\"81.0\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><line x1=\"96.5\" y1=\"81.0\" x2=\"181.4\" y2=\"97.8\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><line x1=\"57.3\" y1=\"259.6\" x2=\"181.4\" y2=\"97.8\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><line x1=\"96.5\" y1=\"81.0\" x2=\"220.4\" y2=\"157.1\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><line x1=\"57.3\" y1=\"259.6\" x2=\"220.4\" y2=\"157.1\" stroke=\"#0f172a\" stroke-width=\"1.47\"/><circle cx=\"96.5\" cy=\"81.0\" r=\"2.61\" fill=\"#0f172a\"/><text x=\"86\" y=\"65.6\" text-anchor=\"middle\" font-size=\"15.9\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"181.4\" cy=\"97.8\" r=\"2.61\" fill=\"#0f172a\"/><text x=\"195\" y=\"90.6\" text-anchor=\"middle\" font-size=\"15.9\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"220.4\" cy=\"157.1\" r=\"2.61\" fill=\"#0f172a\"/><text x=\"243\" y=\"164.6\" text-anchor=\"middle\" font-size=\"15.9\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"57.3\" cy=\"259.6\" r=\"2.61\" fill=\"#0f172a\"/><text x=\"39\" y=\"287.6\" text-anchor=\"middle\" font-size=\"15.9\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"120\" cy=\"180\" r=\"2.61\" fill=\"#0f172a\"/><text x=\"99\" y=\"183.6\" text-anchor=\"middle\" font-size=\"15.9\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 24,
+   "type": "mc",
+   "q": "Cho hình vẽ, biết $CD$ là đường kính của $(O)$, $A, B$ thuộc đường tròn $(O)$ và $\\widehat{ADC}=55^\\circ$.\nSố đo $\\widehat{ABC}$ bằng",
+   "opts": [
+    "$55^\\circ$.",
+    "$125^\\circ$.",
+    "$110^\\circ$.",
+    "$130^\\circ$."
+   ],
+   "a": "B",
+   "why": "Cung nhỏ $AC$ bằng $2\\cdot 55^\\circ=110^\\circ$, cung lớn $AC$ bằng $250^\\circ$. $\\widehat{ABC}$ chắn cung lớn nên $\\widehat{ABC}=125^\\circ$.",
+   "svg": "<svg viewBox=\"14.1 42.6 223.8 256.9\" width=\"190\" height=\"218\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"126\" cy=\"179\" r=\"106\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"98.4\" y1=\"76.7\" x2=\"20.0\" y2=\"182.0\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"20.0\" y1=\"182.0\" x2=\"57.9\" y2=\"260.3\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"98.4\" y1=\"76.7\" x2=\"57.9\" y2=\"260.3\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"98.4\" y1=\"76.7\" x2=\"191.2\" y2=\"95.4\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"57.9\" y1=\"260.3\" x2=\"191.2\" y2=\"95.4\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><circle cx=\"98.4\" cy=\"76.7\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"92\" y=\"65.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"191.2\" cy=\"95.4\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"203\" y=\"90.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"20.0\" cy=\"182.0\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"45\" y=\"189.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"57.9\" cy=\"260.3\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"43\" y=\"287.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"124\" cy=\"179\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"105\" y=\"181.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 25,
+   "type": "mc",
+   "q": "Vẽ đường tròn $(O)$ đi qua ba đỉnh của tam giác $ABC$. Tia phân giác của góc $B$ cắt đường tròn $(O)$ tại $N$. Hãy chọn câu đúng:",
+   "opts": [
+    "$AB=NC$.",
+    "$\\text{sđ}\\overset{\\frown}{AN}=\\text{sđ}\\overset{\\frown}{CN}$.",
+    "$\\text{sđ}\\overset{\\frown}{AN}=\\text{sđ}\\overset{\\frown}{AB}$.",
+    "$AB=AN$."
+   ],
+   "a": "B",
+   "why": "$\\widehat{ABN}=\\widehat{CBN}$ nên hai cung bị chắn bằng nhau: $\\text{sđ}\\overset{\\frown}{AN}=\\text{sđ}\\overset{\\frown}{CN}$.",
+   "svg": "<svg viewBox=\"10.9 40.9 290.2 239.2\" width=\"237\" height=\"196\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"161\" cy=\"164\" r=\"110\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.59\"/><line x1=\"93.9\" y1=\"76.8\" x2=\"57.5\" y2=\"201.2\" stroke=\"#0f172a\" stroke-width=\"1.59\"/><line x1=\"93.9\" y1=\"76.8\" x2=\"262.0\" y2=\"207.6\" stroke=\"#0f172a\" stroke-width=\"1.59\"/><line x1=\"57.5\" y1=\"201.2\" x2=\"240.7\" y2=\"88.2\" stroke=\"#0f172a\" stroke-width=\"1.59\"/><line x1=\"57.5\" y1=\"201.2\" x2=\"262.0\" y2=\"207.6\" stroke=\"#0f172a\" stroke-width=\"1.59\"/><circle cx=\"93.9\" cy=\"76.8\" r=\"2.81\" fill=\"#0f172a\"/><text x=\"69\" y=\"65.0\" text-anchor=\"middle\" font-size=\"17.1\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"240.7\" cy=\"88.2\" r=\"2.81\" fill=\"#0f172a\"/><text x=\"257\" y=\"77.0\" text-anchor=\"middle\" font-size=\"17.1\" fill=\"#0f172a\" font-style=\"italic\">N</text><circle cx=\"57.5\" cy=\"201.2\" r=\"2.81\" fill=\"#0f172a\"/><text x=\"29\" y=\"218.0\" text-anchor=\"middle\" font-size=\"17.1\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"262.0\" cy=\"207.6\" r=\"2.81\" fill=\"#0f172a\"/><text x=\"283\" y=\"228.0\" text-anchor=\"middle\" font-size=\"17.1\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"161\" cy=\"164\" r=\"2.81\" fill=\"#0f172a\"/><text x=\"171\" y=\"191.0\" text-anchor=\"middle\" font-size=\"17.1\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 26,
+   "type": "mc",
+   "q": "Vẽ đường tròn $(O)$ đi qua ba đỉnh của tam giác $ABC$. Tia phân giác góc $A$ cắt đường tròn ở $M$. Hãy chọn câu sai:",
+   "opts": [
+    "$\\text{sđ}\\overset{\\frown}{AB}=\\text{sđ}\\overset{\\frown}{AC}$.",
+    "$\\widehat{BAC}=\\text{sđ}\\overset{\\frown}{MC}$.",
+    "$BM=CM$.",
+    "$\\text{sđ}\\overset{\\frown}{MB}=\\text{sđ}\\overset{\\frown}{MC}$."
+   ],
+   "a": "A",
+   "why": "$\\widehat{BAM}=\\widehat{CAM}$ nên $\\text{sđ}\\overset{\\frown}{MB}=\\text{sđ}\\overset{\\frown}{MC}$, $BM=CM$ và $\\widehat{BAC}=2\\widehat{MAC}=\\text{sđ}\\overset{\\frown}{MC}$. Còn $\\text{sđ}\\overset{\\frown}{AB}=\\text{sđ}\\overset{\\frown}{AC}$ chỉ đúng khi $AB=AC$.",
+   "svg": "<svg viewBox=\"2.6 34.6 270.9 281.9\" width=\"230\" height=\"239\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"141\" cy=\"176\" r=\"106\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"119.3\" y1=\"72.3\" x2=\"43.0\" y2=\"216.4\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"119.3\" y1=\"72.3\" x2=\"236.8\" y2=\"221.4\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"119.3\" y1=\"72.3\" x2=\"138.0\" y2=\"282.0\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"43.0\" y1=\"216.4\" x2=\"236.8\" y2=\"221.4\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"138.0\" y1=\"282.0\" x2=\"236.8\" y2=\"221.4\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><circle cx=\"119.3\" cy=\"72.3\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"103\" y=\"57.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"43.0\" cy=\"216.4\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"20\" y=\"228.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"236.8\" cy=\"221.4\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"256\" y=\"237.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"138.0\" cy=\"282.0\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"113\" y=\"304.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"141\" cy=\"176\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"161\" y=\"204.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 27,
+   "type": "mc",
+   "q": "Cho $\\Delta ABC$ cân tại $A$, vẽ đường tròn $(O)$ đi qua ba đỉnh của tam giác. Các tia phân giác góc $A$ và góc $B$ cắt đường tròn $(O)$ lần lượt ở $M, N$. Hãy chọn câu sai:",
+   "opts": [
+    "$\\text{sđ}\\overset{\\frown}{AC}=\\text{sđ}\\overset{\\frown}{AB}$.",
+    "$\\text{sđ}\\overset{\\frown}{BM}=\\text{sđ}\\overset{\\frown}{CM}$.",
+    "$\\text{sđ}\\overset{\\frown}{AN}=\\text{sđ}\\overset{\\frown}{CN}$.",
+    "$\\text{sđ}\\overset{\\frown}{BM}=\\text{sđ}\\overset{\\frown}{AB}$."
+   ],
+   "a": "D",
+   "why": "$AB=AC$ nên $\\text{sđ}\\overset{\\frown}{AB}=\\text{sđ}\\overset{\\frown}{AC}$. Các tia phân giác cho $\\text{sđ}\\overset{\\frown}{BM}=\\text{sđ}\\overset{\\frown}{CM}$ và $\\text{sđ}\\overset{\\frown}{AN}=\\text{sđ}\\overset{\\frown}{CN}$. Đẳng thức $\\text{sđ}\\overset{\\frown}{BM}=\\text{sđ}\\overset{\\frown}{AB}$ không đúng trong trường hợp tổng quát.",
+   "svg": "<svg viewBox=\"2.6 34.6 270.9 281.9\" width=\"230\" height=\"239\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"141\" cy=\"176\" r=\"106\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"119.3\" y1=\"72.3\" x2=\"43.0\" y2=\"216.4\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"119.3\" y1=\"72.3\" x2=\"236.8\" y2=\"221.4\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"119.3\" y1=\"72.3\" x2=\"138.0\" y2=\"282.0\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"43.0\" y1=\"216.4\" x2=\"222.6\" y2=\"108.3\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><line x1=\"43.0\" y1=\"216.4\" x2=\"236.8\" y2=\"221.4\" stroke=\"#0f172a\" stroke-width=\"1.53\"/><circle cx=\"119.3\" cy=\"72.3\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"103\" y=\"57.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"43.0\" cy=\"216.4\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"20\" y=\"228.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"236.8\" cy=\"221.4\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"256\" y=\"237.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"138.0\" cy=\"282.0\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"113\" y=\"304.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"141\" cy=\"176\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"161\" y=\"204.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"222.6\" cy=\"108.3\" r=\"2.71\" fill=\"#0f172a\"/><text x=\"220\" y=\"93.8\" text-anchor=\"middle\" font-size=\"16.5\" fill=\"#0f172a\" font-style=\"italic\">N</text></svg>"
+  },
+  {
+   "n": 28,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ và hai dây cung $AB, AC$ bằng nhau. Qua $A$ vẽ một cát tuyến cắt dây $BC$ ở $D$ và cắt $(O)$ ở $E$.\nKhi đó $AB^2$ bằng:",
+   "opts": [
+    "$AD.AC$.",
+    "$AD.AE$.",
+    "$AD.BD$.",
+    "$AE.BE$."
+   ],
+   "a": "B",
+   "why": "$AB=AC$ nên $\\widehat{AEB}=\\widehat{ABC}$. Do đó $\\Delta ABD\\backsim\\Delta AEB$ (g.g), suy ra $AB^2=AD\\cdot AE$.",
+   "svg": "<svg viewBox=\"342.2 460.8 224.1 261.5\" width=\"192\" height=\"224\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"453\" cy=\"597\" r=\"105\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"446.0\" y1=\"492.2\" x2=\"381.3\" y2=\"673.7\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"446.0\" y1=\"492.2\" x2=\"536.5\" y2=\"660.6\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"381.3\" y1=\"673.7\" x2=\"536.5\" y2=\"660.6\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"446.0\" y1=\"492.2\" x2=\"499.2\" y2=\"691.3\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"381.3\" y1=\"673.7\" x2=\"499.2\" y2=\"691.3\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><circle cx=\"446.0\" cy=\"492.2\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"446\" y=\"483.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"381.3\" cy=\"673.7\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"372\" y=\"688.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"536.5\" cy=\"660.6\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"549\" y=\"673.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"492\" cy=\"664\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"500\" y=\"655.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"499.2\" cy=\"691.3\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"501\" y=\"710.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"453\" cy=\"596\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"440\" y=\"611.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 29,
+   "type": "mc",
+   "q": "Cho đường tròn $(O)$ và hai dây cung $AB, AC$ bằng nhau. Qua $A$ vẽ một cát tuyến cắt dây $BC$ ở $D$ và cắt $(O)$ ở $E$.\nKhi đó $DA.DE$ bằng:",
+   "opts": [
+    "$DB^2$.",
+    "$DC^2$.",
+    "$AB.AC$.",
+    "$DB.DC$."
+   ],
+   "a": "D",
+   "why": "$\\Delta ADC\\backsim\\Delta BDE$ (g.g) nên $\\dfrac{AD}{BD}=\\dfrac{DC}{DE}$, suy ra $DA\\cdot DE=DB\\cdot DC$.",
+   "svg": "<svg viewBox=\"342.2 460.8 224.1 261.5\" width=\"192\" height=\"224\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"453\" cy=\"597\" r=\"105\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"446.0\" y1=\"492.2\" x2=\"381.3\" y2=\"673.7\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"446.0\" y1=\"492.2\" x2=\"536.5\" y2=\"660.6\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"381.3\" y1=\"673.7\" x2=\"536.5\" y2=\"660.6\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"446.0\" y1=\"492.2\" x2=\"499.2\" y2=\"691.3\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><line x1=\"381.3\" y1=\"673.7\" x2=\"499.2\" y2=\"691.3\" stroke=\"#0f172a\" stroke-width=\"1.52\"/><circle cx=\"446.0\" cy=\"492.2\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"446\" y=\"483.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"381.3\" cy=\"673.7\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"372\" y=\"688.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"536.5\" cy=\"660.6\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"549\" y=\"673.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"492\" cy=\"664\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"500\" y=\"655.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"499.2\" cy=\"691.3\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"501\" y=\"710.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"453\" cy=\"596\" r=\"2.68\" fill=\"#0f172a\"/><text x=\"440\" y=\"611.7\" text-anchor=\"middle\" font-size=\"16.3\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 30,
+   "type": "mc",
+   "q": "Cho tam giác $ABC$ có đường cao $AH$. Vẽ đường tròn tâm $(O)$, đường kính $AD$ đi qua $3$ đỉnh của tam giác $ABC$.\nKhi đó tích $AB.AC$ bằng:",
+   "opts": [
+    "$AH^2$.",
+    "$AH.AD$.",
+    "$AH.HD$.",
+    "$AH.HB$."
+   ],
+   "a": "B",
+   "why": "$\\widehat{ACB}=\\widehat{ADB}$ và $\\widehat{AHC}=\\widehat{ABD}=90^\\circ$ nên $\\Delta ACH\\backsim\\Delta ADB$ (g.g). Suy ra $AB\\cdot AC=AH\\cdot AD$.",
+   "svg": "<svg viewBox=\"93.2 33.2 386.7 394.7\" width=\"213\" height=\"218\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"287\" cy=\"232\" r=\"163\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.35\"/><line x1=\"219.8\" y1=\"83.5\" x2=\"140.8\" y2=\"304.1\" stroke=\"#0f172a\" stroke-width=\"2.35\"/><line x1=\"219.8\" y1=\"83.5\" x2=\"433.2\" y2=\"304.1\" stroke=\"#0f172a\" stroke-width=\"2.35\"/><line x1=\"140.8\" y1=\"304.1\" x2=\"433.2\" y2=\"304.1\" stroke=\"#0f172a\" stroke-width=\"2.35\"/><line x1=\"219.8\" y1=\"83.5\" x2=\"220\" y2=\"304\" stroke=\"#0f172a\" stroke-width=\"2.35\"/><line x1=\"219.8\" y1=\"83.5\" x2=\"354.2\" y2=\"380.5\" stroke=\"#0f172a\" stroke-width=\"2.35\"/><line x1=\"433.2\" y1=\"304.1\" x2=\"354.2\" y2=\"380.5\" stroke=\"#0f172a\" stroke-width=\"2.35\"/><polyline points=\"220.0,287.7 236.3,287.7 236.3,304.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.35\"/><circle cx=\"219.8\" cy=\"83.5\" r=\"4.17\" fill=\"#0f172a\"/><text x=\"218\" y=\"68.9\" text-anchor=\"middle\" font-size=\"25.4\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"140.8\" cy=\"304.1\" r=\"4.17\" fill=\"#0f172a\"/><text x=\"120\" y=\"320.9\" text-anchor=\"middle\" font-size=\"25.4\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"433.2\" cy=\"304.1\" r=\"4.17\" fill=\"#0f172a\"/><text x=\"453\" y=\"320.9\" text-anchor=\"middle\" font-size=\"25.4\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"220\" cy=\"304\" r=\"4.17\" fill=\"#0f172a\"/><text x=\"216\" y=\"334.9\" text-anchor=\"middle\" font-size=\"25.4\" fill=\"#0f172a\" font-style=\"italic\">H</text><circle cx=\"354.2\" cy=\"380.5\" r=\"4.17\" fill=\"#0f172a\"/><text x=\"354\" y=\"409.9\" text-anchor=\"middle\" font-size=\"25.4\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"287\" cy=\"232\" r=\"4.17\" fill=\"#0f172a\"/><text x=\"266\" y=\"236.9\" text-anchor=\"middle\" font-size=\"25.4\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 31,
+   "type": "tf",
+   "q": "Cho nửa đường tròn $(O)$ đường kính $MN$, tiếp tuyến $Nx$. Qua $A$ trên nửa đường tròn ($A$ không trùng với $M, N$) kẻ tiếp tuyến với nửa đường tròn cắt $Nx$ ở $B$. Tia $MA$ cắt $Nx$ ở $C$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\widehat{AMN}=\\dfrac{2}{3}\\widehat{AON}$",
+     "a": "S",
+     "why": "Góc nội tiếp và góc ở tâm cùng chắn cung $AN$ nên $\\widehat{AMN}=\\dfrac{1}{2}\\widehat{AON}$."
+    },
+    {
+     "id": "b",
+     "text": "$\\widehat{AMN}=\\widehat{AOB}$",
+     "a": "Đ",
+     "why": "$OB$ là phân giác $\\widehat{AON}$ (hai tiếp tuyến cắt nhau) nên $\\widehat{AOB}=\\dfrac{1}{2}\\widehat{AON}=\\widehat{AMN}$."
+    },
+    {
+     "id": "c",
+     "text": "$OB\\perp AN$",
+     "a": "Đ",
+     "why": "$BA=BN$, $OA=ON$ nên $OB$ là trung trực của $AN$."
+    },
+    {
+     "id": "d",
+     "text": "Giả sử $AB=3$ (cm), khi đó $NC=7$ (cm).",
+     "a": "S",
+     "why": "$OB\\parallel MC$ (cùng vuông góc $AN$), $O$ là trung điểm $MN$ nên $B$ là trung điểm $NC$. $NC=2NB=2AB=6$ cm."
+    }
+   ],
+   "svg": "<svg viewBox=\"582.5 -0.5 326.0 273.0\" width=\"236\" height=\"197\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><path d=\"M 622.5 234 A 124.5 124.5 0 0 1 871.5 234\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"622.5\" y1=\"234.0\" x2=\"871.5\" y2=\"234.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"747\" y1=\"234\" x2=\"789.1\" y2=\"116.8\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"789.1\" y1=\"116.8\" x2=\"871.5\" y2=\"234.0\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"747\" y1=\"234\" x2=\"871.5\" y2=\"147\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"871.5\" y1=\"234\" x2=\"871.5\" y2=\"20\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"727\" y1=\"95\" x2=\"896\" y2=\"156\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><line x1=\"622.5\" y1=\"234\" x2=\"896\" y2=\"43\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"784.9,128.5 796.6,132.8 800.8,121.1\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><polyline points=\"859.0,234.0 859.0,221.6 871.5,221.6\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.8\"/><circle cx=\"622.5\" cy=\"234.0\" r=\"3.18\" fill=\"#0f172a\"/><text x=\"603\" y=\"241.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"871.5\" cy=\"234.0\" r=\"3.18\" fill=\"#0f172a\"/><text x=\"888\" y=\"241.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">N</text><circle cx=\"747\" cy=\"234\" r=\"3.18\" fill=\"#0f172a\"/><text x=\"744\" y=\"258.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"789.1\" cy=\"116.8\" r=\"3.18\" fill=\"#0f172a\"/><text x=\"786\" y=\"105.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"871.5\" cy=\"147\" r=\"3.18\" fill=\"#0f172a\"/><text x=\"886\" y=\"144.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"871.5\" cy=\"60\" r=\"3.18\" fill=\"#0f172a\"/><text x=\"886\" y=\"75.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">C</text><text x=\"858\" y=\"26.8\" text-anchor=\"middle\" font-size=\"19.4\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 32,
+   "type": "tf",
+   "q": "Cho $\\Delta ABC$ là tam giác nhọn cân tại $A$. Kẻ hai đường cao $BH$ và $CK$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Đường tròn tâm $O$ đường kính $BC$ đi qua $K$ và $H$.",
+     "a": "Đ",
+     "why": "Tam giác $KBC$ vuông tại $K$, tam giác $HBC$ vuông tại $H$."
+    },
+    {
+     "id": "b",
+     "text": "Số đo cung nhỏ $BK$ bằng số đo cung nhỏ $HC$.",
+     "a": "Đ",
+     "why": "$\\widehat{KBC}=\\widehat{HCB}$ nên $\\widehat{BOK}=\\widehat{COH}$."
+    },
+    {
+     "id": "c",
+     "text": "Số đo cung nhỏ $BH$ lớn hơn số đo cung nhỏ $CK$.",
+     "a": "S",
+     "why": "$\\text{sđ}\\overset{\\frown}{BH}=\\text{sđ}\\overset{\\frown}{BK}+\\text{sđ}\\overset{\\frown}{KH}=\\text{sđ}\\overset{\\frown}{CH}+\\text{sđ}\\overset{\\frown}{KH}=\\text{sđ}\\overset{\\frown}{CK}$."
+    },
+    {
+     "id": "d",
+     "text": "Giả sử $\\widehat{BAC}=40^\\circ$, khi đó số đo của cung nhỏ $KH$ bằng $100^\\circ$.",
+     "a": "Đ",
+     "why": "$\\widehat{ABC}=70^\\circ$ nên $\\widehat{BOK}=40^\\circ$, tương tự $\\widehat{COH}=40^\\circ$. Vậy $\\text{sđ}\\overset{\\frown}{KH}=\\widehat{KOH}=180^\\circ-40^\\circ-40^\\circ=100^\\circ$."
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "type": "tf",
+   "q": "Cho tam giác $ABC$ có ba góc nhọn, đường cao $AH$. Vẽ đường tròn $(O)$, đường kính $AM$ đi qua ba đỉnh của tam giác $ABC$. Gọi $N$ là giao điểm của $AH$ với đường tròn $(O)$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\widehat{ACM}=90^\\circ$",
+     "a": "Đ",
+     "why": "Góc nội tiếp chắn nửa đường tròn."
+    },
+    {
+     "id": "b",
+     "text": "$\\widehat{OAC}>\\widehat{BAH}$",
+     "a": "S",
+     "why": "$\\widehat{ABC}=\\widehat{AMC}$ nên $\\widehat{BAH}=90^\\circ-\\widehat{ABC}=90^\\circ-\\widehat{AMC}=\\widehat{OAC}$."
+    },
+    {
+     "id": "c",
+     "text": "Tứ giác $BCMN$ là hình thang cân.",
+     "a": "Đ",
+     "why": "$\\widehat{ANM}=90^\\circ$ nên $MN\\parallel BC$. Hình thang nội tiếp đường tròn là hình thang cân."
+    },
+    {
+     "id": "d",
+     "text": "$\\widehat{BAH}=\\widehat{OCA}$",
+     "a": "Đ",
+     "why": "$\\widehat{BAH}=\\widehat{OAC}$ và $\\widehat{OAC}=\\widehat{OCA}$ ($\\Delta OAC$ cân tại $O$)."
+    }
+   ],
+   "svg": "<svg viewBox=\"946.3 45.3 271.4 280.4\" width=\"214\" height=\"221\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"1083\" cy=\"185\" r=\"114\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><line x1=\"1036.1\" y1=\"81.1\" x2=\"980.6\" y2=\"235.2\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><line x1=\"1036.1\" y1=\"81.1\" x2=\"1185.4\" y2=\"235.2\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><line x1=\"980.6\" y1=\"235.2\" x2=\"1185.4\" y2=\"235.2\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><line x1=\"1036.1\" y1=\"81.1\" x2=\"1035.7\" y2=\"288.7\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><line x1=\"1036.1\" y1=\"81.1\" x2=\"1130.3\" y2=\"288.7\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><line x1=\"1083\" y1=\"185\" x2=\"1185.4\" y2=\"235.2\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><line x1=\"980.6\" y1=\"235.2\" x2=\"1035.7\" y2=\"288.7\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><line x1=\"1035.7\" y1=\"288.7\" x2=\"1130.3\" y2=\"288.7\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><line x1=\"1130.3\" y1=\"288.7\" x2=\"1185.4\" y2=\"235.2\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><polyline points=\"1036.0,223.6 1047.4,223.6 1047.4,235.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.65\"/><circle cx=\"1036.1\" cy=\"81.1\" r=\"2.91\" fill=\"#0f172a\"/><text x=\"1035\" y=\"70.2\" text-anchor=\"middle\" font-size=\"17.7\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"980.6\" cy=\"235.2\" r=\"2.91\" fill=\"#0f172a\"/><text x=\"965\" y=\"248.2\" text-anchor=\"middle\" font-size=\"17.7\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"1185.4\" cy=\"235.2\" r=\"2.91\" fill=\"#0f172a\"/><text x=\"1199\" y=\"246.2\" text-anchor=\"middle\" font-size=\"17.7\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"1036\" cy=\"235\" r=\"2.91\" fill=\"#0f172a\"/><text x=\"1023\" y=\"230.2\" text-anchor=\"middle\" font-size=\"17.7\" fill=\"#0f172a\" font-style=\"italic\">H</text><circle cx=\"1035.7\" cy=\"288.7\" r=\"2.91\" fill=\"#0f172a\"/><text x=\"1035\" y=\"313.2\" text-anchor=\"middle\" font-size=\"17.7\" fill=\"#0f172a\" font-style=\"italic\">N</text><circle cx=\"1130.3\" cy=\"288.7\" r=\"2.91\" fill=\"#0f172a\"/><text x=\"1132\" y=\"310.2\" text-anchor=\"middle\" font-size=\"17.7\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"1083\" cy=\"185\" r=\"2.91\" fill=\"#0f172a\"/><text x=\"1069\" y=\"187.2\" text-anchor=\"middle\" font-size=\"17.7\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 34,
+   "type": "tf",
+   "q": "Vẽ đường tròn $(O)$ đi qua ba đỉnh của tam giác nhọn $ABC$. Hai đường cao $BD$ và $CE$ cắt nhau tại $H$. Vẽ đường kính $AF$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\widehat{ACF}>90^\\circ$",
+     "a": "S",
+     "why": "$\\widehat{ACF}=90^\\circ$ (góc nội tiếp chắn nửa đường tròn)."
+    },
+    {
+     "id": "b",
+     "text": "$BD\\parallel CF$ và $CE\\parallel BF$.",
+     "a": "Đ",
+     "why": "$CF, BD$ cùng vuông góc $AC$; $BF, CE$ cùng vuông góc $AB$."
+    },
+    {
+     "id": "c",
+     "text": "$BF<CH$",
+     "a": "S",
+     "why": "$BHCF$ là hình bình hành nên $BF=CH$."
+    },
+    {
+     "id": "d",
+     "text": "$EB.EA=EC.EH$",
+     "a": "Đ",
+     "why": "$\\Delta EBH\\backsim\\Delta ECA$ (g.g) vì $\\widehat{EBH}=\\widehat{ECA}$, suy ra $EB\\cdot EA=EC\\cdot EH$."
+    }
+   ],
+   "svg": "<svg viewBox=\"599.7 -10.3 358.2 411.6\" width=\"201\" height=\"232\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"789\" cy=\"193\" r=\"160\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><line x1=\"758.8\" y1=\"35.9\" x2=\"641.9\" y2=\"256.0\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><line x1=\"758.8\" y1=\"35.9\" x2=\"905.1\" y2=\"303.1\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><line x1=\"641.9\" y1=\"256.0\" x2=\"824\" y2=\"156\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><line x1=\"905.1\" y1=\"303.1\" x2=\"680\" y2=\"184\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><line x1=\"641.9\" y1=\"256.0\" x2=\"905.1\" y2=\"303.1\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><line x1=\"641.9\" y1=\"256.0\" x2=\"819.0\" y2=\"350.2\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><line x1=\"905.1\" y1=\"303.1\" x2=\"819.0\" y2=\"350.2\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><line x1=\"758.8\" y1=\"35.9\" x2=\"819.0\" y2=\"350.2\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><polyline points=\"672.5,198.1 686.7,205.6 694.1,191.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><polyline points=\"810.0,163.7 817.7,177.7 831.7,170.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.31\"/><circle cx=\"758.8\" cy=\"35.9\" r=\"4.09\" fill=\"#0f172a\"/><text x=\"757\" y=\"24.7\" text-anchor=\"middle\" font-size=\"24.9\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"641.9\" cy=\"256.0\" r=\"4.09\" fill=\"#0f172a\"/><text x=\"626\" y=\"277.7\" text-anchor=\"middle\" font-size=\"24.9\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"905.1\" cy=\"303.1\" r=\"4.09\" fill=\"#0f172a\"/><text x=\"921\" y=\"323.7\" text-anchor=\"middle\" font-size=\"24.9\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"824\" cy=\"156\" r=\"4.09\" fill=\"#0f172a\"/><text x=\"846\" y=\"162.7\" text-anchor=\"middle\" font-size=\"24.9\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"680\" cy=\"184\" r=\"4.09\" fill=\"#0f172a\"/><text x=\"662\" y=\"179.7\" text-anchor=\"middle\" font-size=\"24.9\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"819.0\" cy=\"350.2\" r=\"4.09\" fill=\"#0f172a\"/><text x=\"815\" y=\"383.7\" text-anchor=\"middle\" font-size=\"24.9\" fill=\"#0f172a\" font-style=\"italic\">F</text><circle cx=\"728\" cy=\"209\" r=\"4.09\" fill=\"#0f172a\"/><text x=\"716\" y=\"244.7\" text-anchor=\"middle\" font-size=\"24.9\" fill=\"#0f172a\" font-style=\"italic\">H</text><circle cx=\"789\" cy=\"193\" r=\"4.09\" fill=\"#0f172a\"/><text x=\"769\" y=\"216.7\" text-anchor=\"middle\" font-size=\"24.9\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 35,
+   "type": "tf",
+   "q": "Cho đường tròn $(O)$, đường kính $AB$, điểm $D$ thuộc đường tròn. Gọi $E$ là điểm đối xứng với $A$ qua $D$. Gọi $K$ là giao điểm của $EB$ với $(O)$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\widehat{BDE}<90^\\circ$",
+     "a": "S",
+     "why": "$\\widehat{ADB}=90^\\circ$ nên $\\widehat{BDE}=90^\\circ$."
+    },
+    {
+     "id": "b",
+     "text": "$\\widehat{DBE}>\\widehat{KAE}$",
+     "a": "S",
+     "why": "$\\widehat{DBK}=\\widehat{KAD}$ (cùng chắn cung $KD$)."
+    },
+    {
+     "id": "c",
+     "text": "Tam giác $ABE$ là tam giác đều.",
+     "a": "S",
+     "why": "$BD$ vừa là đường cao vừa là trung tuyến nên tam giác chỉ cân tại $B$."
+    },
+    {
+     "id": "d",
+     "text": "$OD\\perp AK$.",
+     "a": "Đ",
+     "why": "$OD$ là đường trung bình nên $OD\\parallel BE$; mà $AK\\perp BE$ ($\\widehat{AKB}=90^\\circ$)."
+    }
+   ],
+   "svg": "<svg viewBox=\"1103.6 10.6 355.8 438.5\" width=\"235\" height=\"289\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"1280\" cy=\"305\" r=\"136.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.97\"/><line x1=\"1416.5\" y1=\"305.0\" x2=\"1143.5\" y2=\"305.0\" stroke=\"#0f172a\" stroke-width=\"1.97\"/><line x1=\"1416.5\" y1=\"305.0\" x2=\"1254\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"1.97\"/><line x1=\"1143.5\" y1=\"305.0\" x2=\"1254\" y2=\"56\" stroke=\"#0f172a\" stroke-width=\"1.97\"/><line x1=\"1143.5\" y1=\"305.0\" x2=\"1335.8\" y2=\"180.4\" stroke=\"#0f172a\" stroke-width=\"1.97\"/><line x1=\"1280\" y1=\"305\" x2=\"1335.8\" y2=\"180.4\" stroke=\"#0f172a\" stroke-width=\"1.97\"/><line x1=\"1416.5\" y1=\"305.0\" x2=\"1188.1\" y2=\"204.1\" stroke=\"#0f172a\" stroke-width=\"1.97\"/><circle cx=\"1143.5\" cy=\"305.0\" r=\"3.49\" fill=\"#0f172a\"/><text x=\"1126\" y=\"316.4\" text-anchor=\"middle\" font-size=\"21.2\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"1416.5\" cy=\"305.0\" r=\"3.49\" fill=\"#0f172a\"/><text x=\"1437\" y=\"316.4\" text-anchor=\"middle\" font-size=\"21.2\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"1335.8\" cy=\"180.4\" r=\"3.49\" fill=\"#0f172a\"/><text x=\"1356\" y=\"174.4\" text-anchor=\"middle\" font-size=\"21.2\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"1254\" cy=\"56\" r=\"3.49\" fill=\"#0f172a\"/><text x=\"1254\" y=\"40.4\" text-anchor=\"middle\" font-size=\"21.2\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"1188.1\" cy=\"204.1\" r=\"3.49\" fill=\"#0f172a\"/><text x=\"1165\" y=\"201.4\" text-anchor=\"middle\" font-size=\"21.2\" fill=\"#0f172a\" font-style=\"italic\">K</text><circle cx=\"1280\" cy=\"305\" r=\"3.49\" fill=\"#0f172a\"/><text x=\"1279\" y=\"332.4\" text-anchor=\"middle\" font-size=\"21.2\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 36,
+   "type": "tf",
+   "q": "Cho đường tròn $(O)$ và các điểm $A, B, C, D$ nằm trên đường tròn như hình vẽ. Biết $\\widehat{ACD}=25^\\circ$ và $\\widehat{BAC}=60^\\circ$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\widehat{ABD}=50^\\circ$",
+     "a": "S",
+     "why": "$\\widehat{ABD}=\\widehat{ACD}=25^\\circ$ (cùng chắn cung $AD$)."
+    },
+    {
+     "id": "b",
+     "text": "số đo cung nhỏ $BC$ bằng $60^\\circ$.",
+     "a": "S",
+     "why": "$\\text{sđ}\\overset{\\frown}{BC}=2\\widehat{BAC}=120^\\circ$."
+    },
+    {
+     "id": "c",
+     "text": "$\\Delta MAB\\backsim\\Delta MDC$",
+     "a": "Đ",
+     "why": "$\\widehat{AMB}=\\widehat{DMC}$ (đối đỉnh), $\\widehat{MAB}=\\widehat{MDC}$ (cùng chắn cung $BC$)."
+    },
+    {
+     "id": "d",
+     "text": "$\\widehat{AMD}=95^\\circ$",
+     "a": "S",
+     "why": "$\\widehat{AMD}$ là góc ngoài tam giác $MAB$: $60^\\circ+25^\\circ=85^\\circ$."
+    }
+   ],
+   "svg": "<svg viewBox=\"30.3 21.3 363.4 335.2\" width=\"227\" height=\"209\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"211\" cy=\"204.5\" r=\"144\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.08\"/><line x1=\"82.8\" y1=\"270.1\" x2=\"350.8\" y2=\"239.2\" stroke=\"#0f172a\" stroke-width=\"2.08\"/><line x1=\"82.8\" y1=\"270.1\" x2=\"170.8\" y2=\"66.2\" stroke=\"#0f172a\" stroke-width=\"2.08\"/><line x1=\"350.8\" y1=\"239.2\" x2=\"78.3\" y2=\"148.7\" stroke=\"#0f172a\" stroke-width=\"2.08\"/><line x1=\"78.3\" y1=\"148.7\" x2=\"170.8\" y2=\"66.2\" stroke=\"#0f172a\" stroke-width=\"2.08\"/><path d=\"M 152.9 82.2 A 24.0 24.0 0 0 0 161.3 88.2\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.08\"/><circle cx=\"82.8\" cy=\"270.1\" r=\"3.68\" fill=\"#0f172a\"/><text x=\"59\" y=\"297.8\" text-anchor=\"middle\" font-size=\"22.4\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"350.8\" cy=\"239.2\" r=\"3.68\" fill=\"#0f172a\"/><text x=\"370\" y=\"255.8\" text-anchor=\"middle\" font-size=\"22.4\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"170.8\" cy=\"66.2\" r=\"3.68\" fill=\"#0f172a\"/><text x=\"173\" y=\"52.8\" text-anchor=\"middle\" font-size=\"22.4\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"78.3\" cy=\"148.7\" r=\"3.68\" fill=\"#0f172a\"/><text x=\"54\" y=\"155.8\" text-anchor=\"middle\" font-size=\"22.4\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"128\" cy=\"165\" r=\"3.68\" fill=\"#0f172a\"/><text x=\"159\" y=\"160.8\" text-anchor=\"middle\" font-size=\"22.4\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"211\" cy=\"204\" r=\"3.68\" fill=\"#0f172a\"/><text x=\"210\" y=\"236.8\" text-anchor=\"middle\" font-size=\"22.4\" fill=\"#0f172a\" font-style=\"italic\">O</text><text x=\"119\" y=\"260.8\" text-anchor=\"middle\" font-size=\"22.4\" fill=\"#0f172a\">60°</text></svg>"
+  },
+  {
+   "n": 37,
+   "type": "tf",
+   "q": "Cho đường tròn $(O)$, đường kính $AB$. Gọi $C, D$ thuộc nửa đường tròn ($C$ thuộc cung $AD$). $AD$ cắt $BC$ tại $H$, $AC$ cắt $BD$ tại $E$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\widehat{ACB}=90^\\circ$",
+     "a": "Đ",
+     "why": "Góc nội tiếp chắn nửa đường tròn."
+    },
+    {
+     "id": "b",
+     "text": "$\\widehat{CAD}=\\widehat{CBD}$",
+     "a": "Đ",
+     "why": "Cùng chắn cung $CD$."
+    },
+    {
+     "id": "c",
+     "text": "$EH\\perp AB$",
+     "a": "Đ",
+     "why": "$BC\\perp AE$, $AD\\perp BE$ nên $H$ là trực tâm tam giác $ABE$."
+    },
+    {
+     "id": "d",
+     "text": "$\\widehat{CHD}=\\dfrac{1}{2}\\left(\\text{sđ}\\overset{\\frown}{CD}+\\text{sđ}\\overset{\\frown}{AB}\\right)$",
+     "a": "Đ",
+     "why": "$\\widehat{CHD}=\\widehat{CAD}+\\widehat{ACB}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{CD}+\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{AB}$."
+    }
+   ],
+   "svg": "<svg viewBox=\"32.1 38.1 315.8 366.1\" width=\"235\" height=\"272\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"191\" cy=\"276.5\" r=\"121\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.75\"/><line x1=\"70.0\" y1=\"276.0\" x2=\"312.0\" y2=\"276.0\" stroke=\"#0f172a\" stroke-width=\"1.75\"/><line x1=\"70.0\" y1=\"276.0\" x2=\"144\" y2=\"76\" stroke=\"#0f172a\" stroke-width=\"1.75\"/><line x1=\"312.0\" y1=\"276.0\" x2=\"144\" y2=\"76\" stroke=\"#0f172a\" stroke-width=\"1.75\"/><line x1=\"312.0\" y1=\"276.0\" x2=\"99.4\" y2=\"197.4\" stroke=\"#0f172a\" stroke-width=\"1.75\"/><line x1=\"70.0\" y1=\"276.0\" x2=\"211.9\" y2=\"157.3\" stroke=\"#0f172a\" stroke-width=\"1.75\"/><line x1=\"144\" y1=\"76\" x2=\"144\" y2=\"214\" stroke=\"#0f172a\" stroke-width=\"1.75\"/><circle cx=\"70.0\" cy=\"276.0\" r=\"3.09\" fill=\"#0f172a\"/><text x=\"52\" y=\"285.6\" text-anchor=\"middle\" font-size=\"18.8\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"312.0\" cy=\"276.0\" r=\"3.09\" fill=\"#0f172a\"/><text x=\"328\" y=\"285.6\" text-anchor=\"middle\" font-size=\"18.8\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"99.4\" cy=\"197.4\" r=\"3.09\" fill=\"#0f172a\"/><text x=\"84\" y=\"196.6\" text-anchor=\"middle\" font-size=\"18.8\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"211.9\" cy=\"157.3\" r=\"3.09\" fill=\"#0f172a\"/><text x=\"224\" y=\"149.6\" text-anchor=\"middle\" font-size=\"18.8\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"144\" cy=\"76\" r=\"3.09\" fill=\"#0f172a\"/><text x=\"144\" y=\"64.6\" text-anchor=\"middle\" font-size=\"18.8\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"144\" cy=\"214\" r=\"3.09\" fill=\"#0f172a\"/><text x=\"147\" y=\"246.6\" text-anchor=\"middle\" font-size=\"18.8\" fill=\"#0f172a\" font-style=\"italic\">H</text><circle cx=\"191\" cy=\"276\" r=\"3.09\" fill=\"#0f172a\"/><text x=\"189\" y=\"306.6\" text-anchor=\"middle\" font-size=\"18.8\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 38,
+   "type": "tf",
+   "q": "Cho đường tròn $(O)$ đường kính $AB$. Dây $CD$ vuông góc với $AB$ tại $H$. Lấy $M$ là một điểm trên đoạn thẳng $CD$. Tia $AM$ cắt đường tròn tại điểm thứ hai $N$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Bốn điểm $M, N, B, H$ cùng thuộc một đường tròn.",
+     "a": "Đ",
+     "why": "$\\widehat{MNB}=\\widehat{MHB}=90^\\circ$ nên bốn điểm thuộc đường tròn đường kính $MB$."
+    },
+    {
+     "id": "b",
+     "text": "$\\Delta MDA\\backsim\\Delta MNC$",
+     "a": "Đ",
+     "why": "$\\widehat{AMD}=\\widehat{CMN}$ (đối đỉnh), $\\widehat{ADC}=\\widehat{ANC}$ (cùng chắn cung $AC$)."
+    },
+    {
+     "id": "c",
+     "text": "$MC.MD=MA.MN$",
+     "a": "Đ",
+     "why": "Suy ra từ hai tam giác đồng dạng ở ý b."
+    },
+    {
+     "id": "d",
+     "text": "$AC^2=AM.AN$",
+     "a": "Đ",
+     "why": "$AB$ là trung trực của $CD$ nên $\\widehat{ACD}=\\widehat{ADC}=\\widehat{ANC}$. Vậy $\\Delta ACM\\backsim\\Delta ANC$ (g.g)."
+    }
+   ],
+   "svg": "<svg viewBox=\"18.2 16.2 384.7 374.7\" width=\"229\" height=\"223\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"211\" cy=\"204.5\" r=\"151\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.18\"/><line x1=\"60.0\" y1=\"204.0\" x2=\"362.0\" y2=\"204.0\" stroke=\"#0f172a\" stroke-width=\"2.18\"/><line x1=\"250.3\" y1=\"58.7\" x2=\"250.6\" y2=\"350.2\" stroke=\"#0f172a\" stroke-width=\"2.18\"/><line x1=\"60.0\" y1=\"204.0\" x2=\"250.3\" y2=\"58.7\" stroke=\"#0f172a\" stroke-width=\"2.18\"/><line x1=\"60.0\" y1=\"204.0\" x2=\"250.6\" y2=\"350.2\" stroke=\"#0f172a\" stroke-width=\"2.18\"/><line x1=\"60.0\" y1=\"204.0\" x2=\"318.0\" y2=\"98.0\" stroke=\"#0f172a\" stroke-width=\"2.18\"/><line x1=\"250.3\" y1=\"58.7\" x2=\"318.0\" y2=\"98.0\" stroke=\"#0f172a\" stroke-width=\"2.18\"/><line x1=\"318.0\" y1=\"98.0\" x2=\"362.0\" y2=\"204.0\" stroke=\"#0f172a\" stroke-width=\"2.18\"/><polyline points=\"250.0,188.9 265.1,188.9 265.1,204.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.18\"/><circle cx=\"60.0\" cy=\"204.0\" r=\"3.86\" fill=\"#0f172a\"/><text x=\"43\" y=\"213.2\" text-anchor=\"middle\" font-size=\"23.5\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"362.0\" cy=\"204.0\" r=\"3.86\" fill=\"#0f172a\"/><text x=\"378\" y=\"214.2\" text-anchor=\"middle\" font-size=\"23.5\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"250.3\" cy=\"58.7\" r=\"3.86\" fill=\"#0f172a\"/><text x=\"257\" y=\"49.2\" text-anchor=\"middle\" font-size=\"23.5\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"250.6\" cy=\"350.2\" r=\"3.86\" fill=\"#0f172a\"/><text x=\"260\" y=\"374.2\" text-anchor=\"middle\" font-size=\"23.5\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"250\" cy=\"204\" r=\"3.86\" fill=\"#0f172a\"/><text x=\"264\" y=\"232.2\" text-anchor=\"middle\" font-size=\"23.5\" fill=\"#0f172a\" font-style=\"italic\">H</text><circle cx=\"250\" cy=\"126.4\" r=\"3.86\" fill=\"#0f172a\"/><text x=\"230\" y=\"121.2\" text-anchor=\"middle\" font-size=\"23.5\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"318.0\" cy=\"98.0\" r=\"3.86\" fill=\"#0f172a\"/><text x=\"331\" y=\"94.2\" text-anchor=\"middle\" font-size=\"23.5\" fill=\"#0f172a\" font-style=\"italic\">N</text><circle cx=\"211\" cy=\"204\" r=\"3.86\" fill=\"#0f172a\"/><text x=\"203\" y=\"232.2\" text-anchor=\"middle\" font-size=\"23.5\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 39,
+   "type": "tf",
+   "q": "Cho đường tròn $(O)$ và ba điểm $A, B, C$ nằm trên đường tròn sao cho $\\Delta ABC$ nhọn. Các đường cao $AD, BE, CF$ cắt nhau tại $H$. Kẻ $AD$ cắt cung $BC$ tại $M$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\widehat{ACB}=\\text{sđ}\\overset{\\frown}{AB}$",
+     "a": "S",
+     "why": "$\\widehat{ACB}=\\dfrac{1}{2}\\text{sđ}\\overset{\\frown}{AB}$."
+    },
+    {
+     "id": "b",
+     "text": "$\\Delta BDH\\backsim\\Delta BEC$",
+     "a": "Đ",
+     "why": "$\\widehat{BDH}=\\widehat{BEC}=90^\\circ$, góc $B$ chung."
+    },
+    {
+     "id": "c",
+     "text": "$BD.BC=BH.BE$",
+     "a": "Đ",
+     "why": "Suy ra từ $\\dfrac{BD}{BE}=\\dfrac{BH}{BC}$."
+    },
+    {
+     "id": "d",
+     "text": "$\\Delta BMH$ cân tại $M$.",
+     "a": "S",
+     "why": "$\\widehat{BMH}=\\widehat{ACB}=\\widehat{BHM}$ nên tam giác $BMH$ cân tại $B$."
+    }
+   ],
+   "svg": "<svg viewBox=\"36.4 24.4 343.3 369.3\" width=\"206\" height=\"222\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"210.5\" cy=\"210.5\" r=\"150\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><line x1=\"158.9\" y1=\"69.7\" x2=\"80.9\" y2=\"286.0\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><line x1=\"158.9\" y1=\"69.7\" x2=\"339.8\" y2=\"286.5\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><line x1=\"80.9\" y1=\"286.0\" x2=\"339.8\" y2=\"286.5\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><line x1=\"158.9\" y1=\"69.7\" x2=\"158.9\" y2=\"351.3\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><line x1=\"80.9\" y1=\"286.0\" x2=\"233\" y2=\"159\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><line x1=\"339.8\" y1=\"286.5\" x2=\"110\" y2=\"204\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><line x1=\"80.9\" y1=\"286.0\" x2=\"158.9\" y2=\"351.3\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><polyline points=\"221.5,168.6 211.9,157.1 223.4,147.5\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><polyline points=\"124.1,209.1 129.2,195.0 115.1,189.9\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><polyline points=\"159.0,271.0 174.0,271.0 174.0,286.0\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"2.17\"/><circle cx=\"158.9\" cy=\"69.7\" r=\"3.83\" fill=\"#0f172a\"/><text x=\"153\" y=\"57.2\" text-anchor=\"middle\" font-size=\"23.3\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"80.9\" cy=\"286.0\" r=\"3.83\" fill=\"#0f172a\"/><text x=\"61\" y=\"302.2\" text-anchor=\"middle\" font-size=\"23.3\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"339.8\" cy=\"286.5\" r=\"3.83\" fill=\"#0f172a\"/><text x=\"355\" y=\"302.2\" text-anchor=\"middle\" font-size=\"23.3\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"159\" cy=\"286\" r=\"3.83\" fill=\"#0f172a\"/><text x=\"173\" y=\"312.2\" text-anchor=\"middle\" font-size=\"23.3\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"233\" cy=\"159\" r=\"3.83\" fill=\"#0f172a\"/><text x=\"248\" y=\"151.2\" text-anchor=\"middle\" font-size=\"23.3\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"110\" cy=\"204\" r=\"3.83\" fill=\"#0f172a\"/><text x=\"93\" y=\"204.2\" text-anchor=\"middle\" font-size=\"23.3\" fill=\"#0f172a\" font-style=\"italic\">F</text><circle cx=\"159\" cy=\"221\" r=\"3.83\" fill=\"#0f172a\"/><text x=\"173\" y=\"252.2\" text-anchor=\"middle\" font-size=\"23.3\" fill=\"#0f172a\" font-style=\"italic\">H</text><circle cx=\"158.9\" cy=\"351.3\" r=\"3.83\" fill=\"#0f172a\"/><text x=\"143\" y=\"377.2\" text-anchor=\"middle\" font-size=\"23.3\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"210\" cy=\"210\" r=\"3.83\" fill=\"#0f172a\"/><text x=\"228\" y=\"218.2\" text-anchor=\"middle\" font-size=\"23.3\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  },
+  {
+   "n": 40,
+   "type": "tf",
+   "q": "Cho đường tròn $(O)$ có dây cung $CD$ cố định. Gọi $M$ là điểm chính giữa cung nhỏ $CD$. Đường kính $MN$ của đường tròn cắt dây $CD$ tại $I$. Lấy điểm $E$ bất kỳ trên cung lớn $CD$ ($E$ khác $C, D, N$). $ME$ cắt $CD$ tại $K$. Các đường thẳng $NE$ và $CD$ cắt nhau tại $P$. Đường thẳng $PM$ cắt đường tròn tại điểm thứ hai $Q$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$OM\\perp CD$",
+     "a": "Đ",
+     "why": "$\\text{sđ}\\overset{\\frown}{CM}=\\text{sđ}\\overset{\\frown}{DM}$ nên $OM$ là trung trực của $CD$."
+    },
+    {
+     "id": "b",
+     "text": "Bốn điểm $I, K, N, E$ cùng thuộc một đường tròn.",
+     "a": "Đ",
+     "why": "$\\widehat{NEK}=\\widehat{NIK}=90^\\circ$ nên bốn điểm thuộc đường tròn đường kính $NK$."
+    },
+    {
+     "id": "c",
+     "text": "$\\widehat{KIE}=\\widehat{QME}$",
+     "a": "Đ",
+     "why": "$K$ là trực tâm $\\Delta PMN$ nên $N, K, Q$ thẳng hàng. $\\widehat{KIE}=\\widehat{KNE}=\\widehat{QME}$."
+    },
+    {
+     "id": "d",
+     "text": "$IK$ là phân giác $\\widehat{EIQ}$.",
+     "a": "Đ",
+     "why": "$K, Q, M, I$ cùng thuộc đường tròn đường kính $KM$ nên $\\widehat{KIQ}=\\widehat{KMQ}=\\widehat{KIE}$."
+    }
+   ],
+   "svg": "<svg viewBox=\"6.4 22.4 392.1 312.1\" width=\"297\" height=\"236\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"256\" cy=\"178\" r=\"119\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.72\"/><line x1=\"256.0\" y1=\"59.0\" x2=\"256.0\" y2=\"297.0\" stroke=\"#0f172a\" stroke-width=\"1.72\"/><line x1=\"41\" y1=\"225\" x2=\"365.3\" y2=\"225.0\" stroke=\"#0f172a\" stroke-width=\"1.72\"/><line x1=\"41\" y1=\"225\" x2=\"256.0\" y2=\"59.0\" stroke=\"#0f172a\" stroke-width=\"1.72\"/><line x1=\"41\" y1=\"225\" x2=\"256.0\" y2=\"297.0\" stroke=\"#0f172a\" stroke-width=\"1.72\"/><line x1=\"256.0\" y1=\"297.0\" x2=\"140.6\" y2=\"149.1\" stroke=\"#0f172a\" stroke-width=\"1.72\"/><line x1=\"256.0\" y1=\"59.0\" x2=\"183.6\" y2=\"272.5\" stroke=\"#0f172a\" stroke-width=\"1.72\"/><line x1=\"140.6\" y1=\"149.1\" x2=\"256\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.72\"/><line x1=\"183.6\" y1=\"272.5\" x2=\"256\" y2=\"225\" stroke=\"#0f172a\" stroke-width=\"1.72\"/><circle cx=\"256.0\" cy=\"59.0\" r=\"3.04\" fill=\"#0f172a\"/><text x=\"258\" y=\"48.5\" text-anchor=\"middle\" font-size=\"18.5\" fill=\"#0f172a\" font-style=\"italic\">N</text><circle cx=\"256.0\" cy=\"297.0\" r=\"3.04\" fill=\"#0f172a\"/><text x=\"256\" y=\"321.5\" text-anchor=\"middle\" font-size=\"18.5\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"256\" cy=\"178\" r=\"3.04\" fill=\"#0f172a\"/><text x=\"269\" y=\"184.5\" text-anchor=\"middle\" font-size=\"18.5\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"41\" cy=\"225\" r=\"3.04\" fill=\"#0f172a\"/><text x=\"26\" y=\"232.5\" text-anchor=\"middle\" font-size=\"18.5\" fill=\"#0f172a\" font-style=\"italic\">P</text><circle cx=\"146.7\" cy=\"225.0\" r=\"3.04\" fill=\"#0f172a\"/><text x=\"133\" y=\"245.5\" text-anchor=\"middle\" font-size=\"18.5\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"365.3\" cy=\"225.0\" r=\"3.04\" fill=\"#0f172a\"/><text x=\"379\" y=\"236.5\" text-anchor=\"middle\" font-size=\"18.5\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"256\" cy=\"225\" r=\"3.04\" fill=\"#0f172a\"/><text x=\"265\" y=\"245.5\" text-anchor=\"middle\" font-size=\"18.5\" fill=\"#0f172a\" font-style=\"italic\">I</text><circle cx=\"200\" cy=\"225\" r=\"3.04\" fill=\"#0f172a\"/><text x=\"180\" y=\"245.5\" text-anchor=\"middle\" font-size=\"18.5\" fill=\"#0f172a\" font-style=\"italic\">K</text><circle cx=\"140.6\" cy=\"149.1\" r=\"3.04\" fill=\"#0f172a\"/><text x=\"128\" y=\"145.5\" text-anchor=\"middle\" font-size=\"18.5\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"183.6\" cy=\"272.5\" r=\"3.04\" fill=\"#0f172a\"/><text x=\"171\" y=\"294.5\" text-anchor=\"middle\" font-size=\"18.5\" fill=\"#0f172a\" font-style=\"italic\">Q</text></svg>"
+  },
+  {
+   "n": 41,
+   "type": "sa",
+   "q": "Cho đường tròn $(O)$ đi qua ba đỉnh của tam giác đều $ABC$. Số đo cung $BC$ nhỏ bằng bao nhiêu độ?",
+   "a": "120",
+   "why": "$\\text{sđ}\\overset{\\frown}{BC}=2\\widehat{BAC}=120^\\circ$."
+  },
+  {
+   "n": 42,
+   "type": "sa",
+   "q": "Cho đường tròn $(O)$ đi qua ba đỉnh của tam giác đều $ABC$. Số đo cung $AC$ lớn bằng bao nhiêu độ?",
+   "a": "240",
+   "why": "Cung nhỏ $AC$ bằng $120^\\circ$ nên cung lớn bằng $360^\\circ-120^\\circ=240^\\circ$."
+  },
+  {
+   "n": 43,
+   "type": "sa",
+   "q": "Cho đường tròn $(O)$ và điểm $I$ nằm ngoài $(O)$. Từ điểm $I$ kẻ hai dây cung $AB$ và $CD$ ($A$ nằm giữa $I$ và $B$, $C$ nằm giữa $I$ và $D$) sao cho $\\widehat{CAB}=120^\\circ$. Tổng hai góc $\\widehat{IAC}$ và $\\widehat{IDB}$ bằng bao nhiêu độ?",
+   "a": "120",
+   "why": "$\\widehat{IAC}=180^\\circ-120^\\circ=60^\\circ$. Góc $CAB$ và $CDB$ chắn hai cung có tổng $360^\\circ$ nên $\\widehat{CDB}=60^\\circ$. Tổng bằng $120^\\circ$."
+  },
+  {
+   "n": 44,
+   "type": "sa",
+   "q": "Cho đường tròn $(O;R)$ đi qua ba đỉnh của tam giác $ABC$ có $\\widehat{C}=45^\\circ$ và $AB=10\\sqrt{2}$ (cm). Bán kính đường tròn $(O)$ bằng bao nhiêu centimet?",
+   "a": "10",
+   "why": "$\\widehat{AOB}=2\\widehat{C}=90^\\circ$ nên $2R^2=AB^2=200$, suy ra $R=10$ cm."
+  },
+  {
+   "n": 45,
+   "type": "sa",
+   "q": "Cho tam giác $ABC$ có $AB=5$cm; $AC=3$cm đường cao $AH$. Vẽ đường tròn $(O)$ đường kính $AD$ đi qua ba đỉnh của tam giác $ABC$. Khi đó tích $AH.AD$ bằng bao nhiêu centimet vuông?",
+   "a": "15",
+   "why": "$\\Delta ACH\\backsim\\Delta ADB$ (g.g) nên $AH\\cdot AD=AB\\cdot AC=15$."
+  },
+  {
+   "n": 46,
+   "type": "sa",
+   "q": "Cho đường tròn $(O;R)$ đi qua ba đỉnh của tam giác $ABC$. Kẻ đường cao $AH$ của tam giác $ABC$ $(H\\in BC)$. Biết $R=5$cm và $AH=8$cm, khi đó $AB.AC$ bằng bao nhiêu centimét vuông?",
+   "a": "80",
+   "why": "Kẻ đường kính $AD$. $\\Delta HBA\\backsim\\Delta CDA$ nên $AB\\cdot AC=AD\\cdot AH=10\\cdot 8=80$."
+  },
+  {
+   "n": 47,
+   "type": "sa",
+   "q": "Cho đường tròn $(O;R)$ đi qua ba đỉnh của tam giác $ABC$ có $\\widehat{BAC}=30^\\circ$. Biết $R=2026$mm, khi đó độ dài $BC$ bằng bao nhiêu milimét?",
+   "a": "2026",
+   "why": "$\\widehat{BOC}=2\\widehat{BAC}=60^\\circ$ và $OB=OC$ nên $\\Delta OBC$ đều. Vậy $BC=R=2026$ mm."
+  },
+  {
+   "n": 48,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, số đo $\\widehat{AEB}=40^\\circ$. Số đo $\\widehat{BAx}$ bằng bao nhiêu độ?",
+   "a": "40",
+   "why": "$\\widehat{AOB}=80^\\circ$ nên $\\widehat{OAB}=50^\\circ$. Vì $OA\\perp Ax$ nên $\\widehat{BAx}=90^\\circ-50^\\circ=40^\\circ$.",
+   "svg": "<svg viewBox=\"7.9 24.0 262.1 223.0\" width=\"259\" height=\"221\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"104\" cy=\"123\" r=\"91\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"104\" y1=\"124\" x2=\"120.9\" y2=\"212.4\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"120.9\" y1=\"212.4\" x2=\"52.2\" y2=\"48.2\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"52.2\" y1=\"48.2\" x2=\"194.5\" y2=\"132.1\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"120.9\" y1=\"212.4\" x2=\"194.5\" y2=\"132.1\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"29\" y1=\"228\" x2=\"258\" y2=\"191\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><circle cx=\"104\" cy=\"124\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"119\" y=\"123.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"52.2\" cy=\"48.2\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"39\" y=\"44.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"194.5\" cy=\"132.1\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"210\" y=\"136.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"120.9\" cy=\"212.4\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"122\" y=\"237.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"255\" y=\"213.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 49,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, số đo $\\widehat{CAx}=25^\\circ$. Số đo $\\widehat{ADC}$ bằng bao nhiêu độ?",
+   "a": "25",
+   "why": "$\\widehat{OAC}=65^\\circ$ nên $\\widehat{AOC}=50^\\circ$, suy ra $\\widehat{ADC}=25^\\circ$.",
+   "svg": "<svg viewBox=\"0.8 21.2 270.3 208.9\" width=\"283\" height=\"219\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"114.5\" cy=\"112\" r=\"86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"114\" y1=\"112\" x2=\"129.9\" y2=\"196.6\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"129.9\" y1=\"196.6\" x2=\"29.7\" y2=\"97.9\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"29.7\" y1=\"97.9\" x2=\"193.8\" y2=\"145.3\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"129.9\" y1=\"196.6\" x2=\"193.8\" y2=\"145.3\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"45\" y1=\"211\" x2=\"259\" y2=\"176\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><circle cx=\"114\" cy=\"112\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"130\" y=\"110.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"29.7\" cy=\"97.9\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"15\" y=\"88.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"193.8\" cy=\"145.3\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"209\" y=\"155.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"129.9\" cy=\"196.6\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"131\" y=\"220.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"257\" y=\"197.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 50,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, số đo $\\widehat{BAx}=75^\\circ$. Số đo $\\widehat{BEA}$ bằng bao nhiêu độ?",
+   "a": "75",
+   "why": "$\\widehat{OAB}=15^\\circ$ nên $\\widehat{AOB}=150^\\circ$, suy ra $\\widehat{BEA}=75^\\circ$.",
+   "svg": "<svg viewBox=\"8.2 23.2 261.6 226.6\" width=\"262\" height=\"227\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"105\" cy=\"128\" r=\"90\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"105\" y1=\"128\" x2=\"121.9\" y2=\"216.4\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"121.9\" y1=\"216.4\" x2=\"41.9\" y2=\"192.1\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"41.9\" y1=\"192.1\" x2=\"149.5\" y2=\"49.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"121.9\" y1=\"216.4\" x2=\"149.5\" y2=\"49.8\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><line x1=\"31\" y1=\"232\" x2=\"257\" y2=\"195\" stroke=\"#0f172a\" stroke-width=\"1.3\"/><circle cx=\"105\" cy=\"128\" r=\"2.3\" fill=\"#0f172a\"/><text x=\"119\" y=\"126.9\" text-anchor=\"middle\" font-size=\"14.0\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"149.5\" cy=\"49.8\" r=\"2.3\" fill=\"#0f172a\"/><text x=\"167\" y=\"42.9\" text-anchor=\"middle\" font-size=\"14.0\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"41.9\" cy=\"192.1\" r=\"2.3\" fill=\"#0f172a\"/><text x=\"23\" y=\"202.9\" text-anchor=\"middle\" font-size=\"14.0\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"121.9\" cy=\"216.4\" r=\"2.3\" fill=\"#0f172a\"/><text x=\"122\" y=\"239.9\" text-anchor=\"middle\" font-size=\"14.0\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"255\" y=\"215.9\" text-anchor=\"middle\" font-size=\"14.0\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 51,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, số đo cung nhỏ $\\text{sđ}\\overset{\\frown}{AB}=90^\\circ$. Số đo $\\widehat{BAx}$ bằng bao nhiêu độ?",
+   "a": "45",
+   "why": "$\\widehat{AOB}=90^\\circ$ nên $\\widehat{OAB}=45^\\circ$, suy ra $\\widehat{BAx}=90^\\circ-45^\\circ=45^\\circ$.",
+   "svg": "<svg viewBox=\"9.4 22.1 262.2 216.5\" width=\"265\" height=\"219\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"108\" cy=\"116\" r=\"89\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><line x1=\"108\" y1=\"116\" x2=\"123.9\" y2=\"203.6\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><line x1=\"123.9\" y1=\"203.6\" x2=\"45.1\" y2=\"178.9\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><line x1=\"45.1\" y1=\"178.9\" x2=\"191.2\" y2=\"84.3\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><line x1=\"123.9\" y1=\"203.6\" x2=\"191.2\" y2=\"84.3\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><line x1=\"34\" y1=\"218\" x2=\"259\" y2=\"182\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><circle cx=\"108\" cy=\"116\" r=\"2.27\" fill=\"#0f172a\"/><text x=\"125\" y=\"113.8\" text-anchor=\"middle\" font-size=\"13.8\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"191.2\" cy=\"84.3\" r=\"2.27\" fill=\"#0f172a\"/><text x=\"210\" y=\"87.8\" text-anchor=\"middle\" font-size=\"13.8\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"45.1\" cy=\"178.9\" r=\"2.27\" fill=\"#0f172a\"/><text x=\"24\" y=\"191.8\" text-anchor=\"middle\" font-size=\"13.8\" fill=\"#0f172a\" font-style=\"italic\">E</text><circle cx=\"123.9\" cy=\"203.6\" r=\"2.27\" fill=\"#0f172a\"/><text x=\"124\" y=\"228.8\" text-anchor=\"middle\" font-size=\"13.8\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"257\" y=\"205.8\" text-anchor=\"middle\" font-size=\"13.8\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 52,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, số đo cung nhỏ $\\text{sđ}\\overset{\\frown}{AB}=120^\\circ$, số đo $\\widehat{CAB}=75^\\circ$. Số đo $\\widehat{CAy}$ bằng bao nhiêu độ?",
+   "a": "45",
+   "why": "$\\widehat{AOB}=120^\\circ$ nên $\\widehat{OAB}=30^\\circ$, suy ra $\\widehat{BAx}=60^\\circ$. Do đó $\\widehat{CAy}=180^\\circ-75^\\circ-60^\\circ=45^\\circ$.",
+   "svg": "<svg viewBox=\"7.7 20.2 262.6 226.1\" width=\"272\" height=\"234\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"111.5\" cy=\"112\" r=\"87\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><line x1=\"111\" y1=\"112\" x2=\"127.9\" y2=\"197.4\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><line x1=\"127.9\" y1=\"197.4\" x2=\"36.6\" y2=\"67.8\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><line x1=\"127.9\" y1=\"197.4\" x2=\"193.5\" y2=\"82.8\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><line x1=\"41\" y1=\"212\" x2=\"258\" y2=\"177\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><circle cx=\"111\" cy=\"112\" r=\"2.22\" fill=\"#0f172a\"/><text x=\"128\" y=\"109.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"36.6\" cy=\"67.8\" r=\"2.22\" fill=\"#0f172a\"/><text x=\"22\" y=\"62.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"193.5\" cy=\"82.8\" r=\"2.22\" fill=\"#0f172a\"/><text x=\"210\" y=\"84.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"127.9\" cy=\"197.4\" r=\"2.22\" fill=\"#0f172a\"/><text x=\"128\" y=\"218.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"256\" y=\"196.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">x</text><text x=\"39\" y=\"236.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">y</text></svg>"
+  },
+  {
+   "n": 53,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, số đo $\\widehat{CDA}=50^\\circ$. Số đo $\\widehat{CAx}$ bằng bao nhiêu độ?",
+   "a": "50",
+   "why": "$\\widehat{AOC}=2\\widehat{CDA}=100^\\circ$ nên $\\widehat{OAC}=40^\\circ$, suy ra $\\widehat{CAx}=50^\\circ$.",
+   "svg": "<svg viewBox=\"7.7 20.2 264.6 209.1\" width=\"274\" height=\"216\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"112.5\" cy=\"112\" r=\"87\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><line x1=\"112\" y1=\"112\" x2=\"128.1\" y2=\"197.6\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><line x1=\"128.1\" y1=\"197.6\" x2=\"37.6\" y2=\"67.8\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><line x1=\"128.1\" y1=\"197.6\" x2=\"194.5\" y2=\"82.8\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><line x1=\"37.6\" y1=\"67.8\" x2=\"194.5\" y2=\"82.8\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><line x1=\"41\" y1=\"211\" x2=\"259\" y2=\"176\" stroke=\"#0f172a\" stroke-width=\"1.26\"/><circle cx=\"112\" cy=\"112\" r=\"2.22\" fill=\"#0f172a\"/><text x=\"129\" y=\"109.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"37.6\" cy=\"67.8\" r=\"2.22\" fill=\"#0f172a\"/><text x=\"22\" y=\"67.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"194.5\" cy=\"82.8\" r=\"2.22\" fill=\"#0f172a\"/><text x=\"206\" y=\"78.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"128.1\" cy=\"197.6\" r=\"2.22\" fill=\"#0f172a\"/><text x=\"129\" y=\"219.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"258\" y=\"196.7\" text-anchor=\"middle\" font-size=\"13.5\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 54,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, số đo $\\widehat{CAx}=25^\\circ$. Số đo $\\widehat{ADC}$ bằng bao nhiêu độ?",
+   "a": "25",
+   "why": "$\\widehat{OAC}=65^\\circ$ nên $\\widehat{AOC}=50^\\circ$, suy ra $\\widehat{ADC}=25^\\circ$.",
+   "svg": "<svg viewBox=\"7.9 18.0 263.1 238.0\" width=\"260\" height=\"235\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"104\" cy=\"132\" r=\"91\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"104\" y1=\"132\" x2=\"119.9\" y2=\"221.6\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"119.9\" y1=\"221.6\" x2=\"137.8\" y2=\"47.5\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"137.8\" y1=\"47.5\" x2=\"187.6\" y2=\"167.8\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"119.9\" y1=\"221.6\" x2=\"187.6\" y2=\"167.8\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"29\" y1=\"238\" x2=\"258\" y2=\"201\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><circle cx=\"104\" cy=\"132\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"119\" y=\"131.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"137.8\" cy=\"47.5\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"153\" y=\"38.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"187.6\" cy=\"167.8\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"204\" y=\"178.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"119.9\" cy=\"221.6\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"121\" y=\"246.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"256\" y=\"223.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 55,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, tam giác đều $ACD$ có các đỉnh nằm trên đường tròn $(O)$. Số đo $\\widehat{DAx}$ bằng bao nhiêu độ?",
+   "a": "120",
+   "why": "$\\widehat{AOD}=2\\widehat{ACD}=120^\\circ$ nên $\\widehat{OAD}=30^\\circ$. $AD$ và $Ax$ nằm hai phía của $AO$ nên $\\widehat{DAx}=90^\\circ+30^\\circ=120^\\circ$.",
+   "svg": "<svg viewBox=\"0.8 18.2 271.3 207.9\" width=\"284\" height=\"218\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"116\" cy=\"109\" r=\"86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"116\" y1=\"110\" x2=\"130.9\" y2=\"193.7\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"130.9\" y1=\"193.7\" x2=\"30.7\" y2=\"98.0\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"130.9\" y1=\"193.7\" x2=\"193.5\" y2=\"71.8\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"30.7\" y1=\"98.0\" x2=\"193.5\" y2=\"71.8\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"45\" y1=\"208\" x2=\"262\" y2=\"173\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><circle cx=\"116\" cy=\"110\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"131\" y=\"109.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"30.7\" cy=\"98.0\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"15\" y=\"87.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"193.5\" cy=\"71.8\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"207\" y=\"75.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"130.9\" cy=\"193.7\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"132\" y=\"216.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"258\" y=\"193.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 56,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, tam giác $ACD$ cân tại $C$ có các đỉnh nằm trên đường tròn $(O)$ và số đo $\\widehat{DCA}=36^\\circ$. Số đo $\\widehat{CAx}$ bằng bao nhiêu độ?",
+   "a": "72",
+   "why": "$\\widehat{ADC}=\\dfrac{180^\\circ-36^\\circ}{2}=72^\\circ$. $\\widehat{AOC}=144^\\circ$ nên $\\widehat{OAC}=18^\\circ$, suy ra $\\widehat{CAx}=72^\\circ$.",
+   "svg": "<svg viewBox=\"-0.2 20.2 270.3 209.9\" width=\"283\" height=\"220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"114.5\" cy=\"111\" r=\"86\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"115\" y1=\"112\" x2=\"129.8\" y2=\"195.6\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"32.9\" y1=\"138.0\" x2=\"169.3\" y2=\"44.7\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"129.8\" y1=\"195.6\" x2=\"169.3\" y2=\"44.7\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"129.8\" y1=\"195.6\" x2=\"32.9\" y2=\"138.0\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><line x1=\"45\" y1=\"211\" x2=\"260\" y2=\"176\" stroke=\"#0f172a\" stroke-width=\"1.24\"/><circle cx=\"115\" cy=\"112\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"128\" y=\"111.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"169.3\" cy=\"44.7\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"182\" y=\"44.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"32.9\" cy=\"138.0\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"14\" y=\"145.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"129.8\" cy=\"195.6\" r=\"2.2\" fill=\"#0f172a\"/><text x=\"130\" y=\"220.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"256\" y=\"197.7\" text-anchor=\"middle\" font-size=\"13.4\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 57,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, $CD$ là đường kính và số đo cung nhỏ $\\text{sđ}\\overset{\\frown}{AD}=50^\\circ$. Số đo $\\widehat{CAx}$ bằng bao nhiêu độ?",
+   "a": "65",
+   "why": "$\\text{sđ}\\overset{\\frown}{AC}=180^\\circ-50^\\circ=130^\\circ$ nên $\\widehat{OAC}=25^\\circ$, suy ra $\\widehat{CAx}=65^\\circ$.",
+   "svg": "<svg viewBox=\"7.0 20.4 263.0 218.6\" width=\"260\" height=\"216\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"104\" cy=\"116.5\" r=\"91\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"104\" y1=\"117\" x2=\"121.2\" y2=\"205.9\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"45.8\" y1=\"186.4\" x2=\"162.3\" y2=\"46.6\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"121.2\" y1=\"205.9\" x2=\"162.3\" y2=\"46.6\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"45.8\" y1=\"186.4\" x2=\"121.2\" y2=\"205.9\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><line x1=\"30\" y1=\"219\" x2=\"258\" y2=\"183\" stroke=\"#0f172a\" stroke-width=\"1.31\"/><circle cx=\"104\" cy=\"117\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"88\" y=\"115.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"162.3\" cy=\"46.6\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"177\" y=\"47.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"45.8\" cy=\"186.4\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"22\" y=\"199.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"121.2\" cy=\"205.9\" r=\"2.33\" fill=\"#0f172a\"/><text x=\"121\" y=\"229.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"255\" y=\"207.0\" text-anchor=\"middle\" font-size=\"14.2\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 58,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $Ax$ là tiếp tuyến của $(O)$, $CD$ là đường kính và số đo $\\widehat{DCA}=70^\\circ$. Số đo $\\widehat{CAx}$ bằng bao nhiêu độ?",
+   "a": "20",
+   "why": "$OA=OC$ nên $\\widehat{OAC}=\\widehat{DCA}=70^\\circ$, suy ra $\\widehat{CAx}=90^\\circ-70^\\circ=20^\\circ$.",
+   "svg": "<svg viewBox=\"7.4 21.1 262.2 213.5\" width=\"265\" height=\"216\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"109\" cy=\"115\" r=\"89\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><line x1=\"109\" y1=\"114\" x2=\"124.9\" y2=\"202.6\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><line x1=\"36.5\" y1=\"63.4\" x2=\"181.6\" y2=\"166.4\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><line x1=\"36.5\" y1=\"63.4\" x2=\"124.9\" y2=\"202.6\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><line x1=\"124.9\" y1=\"202.6\" x2=\"181.6\" y2=\"166.4\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><line x1=\"36\" y1=\"218\" x2=\"259\" y2=\"181\" stroke=\"#0f172a\" stroke-width=\"1.29\"/><circle cx=\"109\" cy=\"114\" r=\"2.27\" fill=\"#0f172a\"/><text x=\"118\" y=\"104.8\" text-anchor=\"middle\" font-size=\"13.8\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"36.5\" cy=\"63.4\" r=\"2.27\" fill=\"#0f172a\"/><text x=\"22\" y=\"53.8\" text-anchor=\"middle\" font-size=\"13.8\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"181.6\" cy=\"166.4\" r=\"2.27\" fill=\"#0f172a\"/><text x=\"198\" y=\"177.8\" text-anchor=\"middle\" font-size=\"13.8\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"124.9\" cy=\"202.6\" r=\"2.27\" fill=\"#0f172a\"/><text x=\"125\" y=\"224.8\" text-anchor=\"middle\" font-size=\"13.8\" fill=\"#0f172a\" font-style=\"italic\">A</text><text x=\"255\" y=\"204.8\" text-anchor=\"middle\" font-size=\"13.8\" fill=\"#0f172a\" font-style=\"italic\">x</text></svg>"
+  },
+  {
+   "n": 59,
+   "type": "sa",
+   "q": "Cho hình vẽ, biết $\\widehat{ADC}=25^\\circ, \\widehat{DAB}=20^\\circ$. Số đo của cung $\\overset{\\frown}{AmC}$ bằng bao nhiêu độ?",
+   "a": "90",
+   "why": "$\\widehat{ABC}=\\widehat{ADC}+\\widehat{DAB}=45^\\circ$ (góc ngoài tam giác $ABD$) nên $\\text{sđ}\\overset{\\frown}{AmC}=90^\\circ$.",
+   "svg": "<svg viewBox=\"9.0 25.0 258.1 148.9\" width=\"381\" height=\"220\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"88\" cy=\"109.5\" r=\"61\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"0.88\"/><line x1=\"72.2\" y1=\"50.6\" x2=\"30.5\" y2=\"129.8\" stroke=\"#0f172a\" stroke-width=\"0.88\"/><line x1=\"72.2\" y1=\"50.6\" x2=\"145.5\" y2=\"129.8\" stroke=\"#0f172a\" stroke-width=\"0.88\"/><line x1=\"72.2\" y1=\"50.6\" x2=\"243\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"0.88\"/><line x1=\"30.5\" y1=\"129.8\" x2=\"243\" y2=\"130\" stroke=\"#0f172a\" stroke-width=\"0.88\"/><circle cx=\"72.2\" cy=\"50.6\" r=\"1.56\" fill=\"#0f172a\"/><text x=\"68\" y=\"38.3\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"30.5\" cy=\"129.8\" r=\"1.56\" fill=\"#0f172a\"/><text x=\"19\" y=\"145.3\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"145.5\" cy=\"129.8\" r=\"1.56\" fill=\"#0f172a\"/><text x=\"158\" y=\"134.3\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"243\" cy=\"130\" r=\"1.56\" fill=\"#0f172a\"/><text x=\"257\" y=\"135.3\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"89\" cy=\"109\" r=\"1.56\" fill=\"#0f172a\"/><text x=\"76\" y=\"111.3\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#0f172a\" font-style=\"italic\">O</text><circle cx=\"143.3\" cy=\"83.8\" r=\"1.56\" fill=\"#0f172a\"/><text x=\"22\" y=\"71.3\" text-anchor=\"middle\" font-size=\"9.5\" fill=\"#0f172a\" font-style=\"italic\">m</text></svg>"
+  },
+  {
+   "n": 60,
+   "type": "sa",
+   "q": "Cho đường tròn $(O)$, đường kính $AB$ vuông góc với dây $CD$. Qua điểm $M$ thuộc cung $AD$, kẻ tiếp tuyến với đường tròn, cắt $CD$ ở $I$. Biết số đo $\\text{sđ}\\overset{\\frown}{AC}=120^\\circ, \\text{sđ}\\overset{\\frown}{AM}=30^\\circ$. Khi đó số đo $\\widehat{CIM}$ bằng bao nhiêu độ?",
+   "a": "30",
+   "why": "$CD\\perp AB$ và $IM\\perp OM$ nên góc giữa $CD$ và $IM$ bằng góc giữa $AB$ và $OM$: $\\widehat{CIM}=\\widehat{AOM}=30^\\circ$.",
+   "svg": "<svg viewBox=\"16.3 32.3 249.4 194.4\" width=\"345\" height=\"269\" xmlns=\"http://www.w3.org/2000/svg\" style=\"font-family:'Plus Jakarta Sans',sans-serif;\"><circle cx=\"95.5\" cy=\"129\" r=\"65\" fill=\"none\" stroke=\"#0f172a\" stroke-width=\"0.94\"/><line x1=\"95.5\" y1=\"194.0\" x2=\"95.5\" y2=\"64.0\" stroke=\"#0f172a\" stroke-width=\"0.94\"/><line x1=\"40.6\" y1=\"94.1\" x2=\"242\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"0.94\"/><line x1=\"95.5\" y1=\"129\" x2=\"139.1\" y2=\"177.2\" stroke=\"#0f172a\" stroke-width=\"0.94\"/><line x1=\"139.1\" y1=\"177.2\" x2=\"242\" y2=\"95\" stroke=\"#0f172a\" stroke-width=\"0.94\"/><circle cx=\"95.5\" cy=\"64.0\" r=\"1.66\" fill=\"#0f172a\"/><text x=\"90\" y=\"46.5\" text-anchor=\"middle\" font-size=\"10.1\" fill=\"#0f172a\" font-style=\"italic\">B</text><circle cx=\"95.5\" cy=\"194.0\" r=\"1.66\" fill=\"#0f172a\"/><text x=\"93\" y=\"219.5\" text-anchor=\"middle\" font-size=\"10.1\" fill=\"#0f172a\" font-style=\"italic\">A</text><circle cx=\"40.6\" cy=\"94.1\" r=\"1.66\" fill=\"#0f172a\"/><text x=\"27\" y=\"85.5\" text-anchor=\"middle\" font-size=\"10.1\" fill=\"#0f172a\" font-style=\"italic\">C</text><circle cx=\"150.4\" cy=\"94.1\" r=\"1.66\" fill=\"#0f172a\"/><text x=\"157\" y=\"78.5\" text-anchor=\"middle\" font-size=\"10.1\" fill=\"#0f172a\" font-style=\"italic\">D</text><circle cx=\"242\" cy=\"95\" r=\"1.66\" fill=\"#0f172a\"/><text x=\"255\" y=\"92.5\" text-anchor=\"middle\" font-size=\"10.1\" fill=\"#0f172a\" font-style=\"italic\">I</text><circle cx=\"139.1\" cy=\"177.2\" r=\"1.66\" fill=\"#0f172a\"/><text x=\"152\" y=\"195.5\" text-anchor=\"middle\" font-size=\"10.1\" fill=\"#0f172a\" font-style=\"italic\">M</text><circle cx=\"95.5\" cy=\"129\" r=\"1.66\" fill=\"#0f172a\"/><text x=\"73\" y=\"129.5\" text-anchor=\"middle\" font-size=\"10.1\" fill=\"#0f172a\" font-style=\"italic\">O</text></svg>"
+  }
+ ]
+}
