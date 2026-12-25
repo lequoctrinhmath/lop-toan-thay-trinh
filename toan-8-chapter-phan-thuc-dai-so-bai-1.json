@@ -1,0 +1,283 @@
+{
+ "id": "toan-8-chapter-phan-thuc-dai-so-bai-1",
+ "grade": 8,
+ "gradeName": "Khối 8",
+ "category": "chapter",
+ "title": "Toán 8 – Chương 2: Phân thức đại số – Bài 1: Phân thức đại số",
+ "description": "12 câu trắc nghiệm nhiều lựa chọn, 2 câu Đúng/Sai (8 ý), 4 câu Trả lời ngắn và 4 câu Tự luận (xem lời giải chi tiết sau khi nộp bài)",
+ "questions": [
+  {
+   "n": 1,
+   "type": "mc",
+   "q": "Phân thức $\\dfrac{A}{B}$ xác định khi:",
+   "opts": [
+    "$B \\le 0$.",
+    "$B \\ne 0$.",
+    "$B \\ge 0$.",
+    "$A = 0$."
+   ],
+   "a": "B",
+   "why": "Phân thức xác định khi mẫu thức khác $0$, tức là $B \\ne 0$."
+  },
+  {
+   "n": 2,
+   "type": "mc",
+   "q": "Với $B \\ne 0, D \\ne 0$, hai phân thức $\\dfrac{A}{B}$ và $\\dfrac{C}{D}$ bằng nhau khi?",
+   "opts": [
+    "$A \\cdot C < B \\cdot D$.",
+    "$A \\cdot B = C \\cdot D$.",
+    "$A \\cdot DC = B \\cdot D$.",
+    "$A \\cdot D = B \\cdot C$."
+   ],
+   "a": "D",
+   "why": "Theo định nghĩa, $\\dfrac{A}{B} = \\dfrac{C}{D}$ khi $A \\cdot D = B \\cdot C$."
+  },
+  {
+   "n": 3,
+   "type": "mc",
+   "q": "Với điều kiện nào của $x$ thì phân thức $\\dfrac{x-1}{x-2}$ có nghĩa?",
+   "opts": [
+    "$x \\ne 2$.",
+    "$x \\le 2$.",
+    "$x \\ne 1$.",
+    "$x = 2$."
+   ],
+   "a": "A",
+   "why": "Phân thức có nghĩa khi $x - 2 \\ne 0$, tức là $x \\ne 2$."
+  },
+  {
+   "n": 4,
+   "type": "mc",
+   "q": "Biểu thức nào sau đây không phải là phân thức?",
+   "opts": [
+    "$\\dfrac{x+1}{2x}$.",
+    "$\\dfrac{1}{x^2+1}$.",
+    "$\\dfrac{x^2-5}{0}$.",
+    "$\\dfrac{x^2+5}{-x}$."
+   ],
+   "a": "C",
+   "why": "Mẫu thức của phân thức phải là đa thức khác đa thức $0$. Biểu thức $\\dfrac{x^2-5}{0}$ có mẫu bằng $0$ nên không phải phân thức."
+  },
+  {
+   "n": 5,
+   "type": "mc",
+   "q": "Rút gọn phân thức sau: $A = \\dfrac{x^2+2x+1}{x+1}$",
+   "opts": [
+    "$A = 2x-1$.",
+    "$A = x-1$.",
+    "$A = 2x+1$.",
+    "$A = x+1$."
+   ],
+   "a": "D",
+   "why": "Với $x \\ne -1$ ta có $A = \\dfrac{(x+1)^2}{x+1} = x+1$."
+  },
+  {
+   "n": 6,
+   "type": "mc",
+   "q": "Cho phân thức $A = \\dfrac{3x^2+2x+6}{x}$. Tính giá trị của $A$ khi $x = 2$.",
+   "opts": [
+    "$8$.",
+    "$11$.",
+    "$22$.",
+    "$16$."
+   ],
+   "a": "B",
+   "why": "Thay $x = 2$: $A = \\dfrac{12+4+6}{2} = 11$."
+  },
+  {
+   "n": 7,
+   "type": "mc",
+   "q": "Cho hai phân thức $A = \\dfrac{x+1}{x-1}$, $B = \\dfrac{x-1}{x+1}$. Khi đó mẫu chung của hai phân thức là",
+   "opts": [
+    "$(x-1)^2$.",
+    "$(x+1)^2$.",
+    "$x^2-1$.",
+    "$x^3+1$."
+   ],
+   "a": "C",
+   "why": "Mẫu chung là $(x-1)(x+1) = x^2-1$."
+  },
+  {
+   "n": 8,
+   "type": "mc",
+   "q": "Với $y \\ne 0$. Chọn đáp án đúng?",
+   "opts": [
+    "$\\dfrac{x}{y} = \\dfrac{-x}{-y}$.",
+    "$\\dfrac{x}{y} = \\dfrac{-x}{y}$.",
+    "$\\dfrac{x}{y} = \\dfrac{x}{-y}$.",
+    "Cả ba đáp án trên đều đúng."
+   ],
+   "a": "A",
+   "why": "Đổi dấu cả tử và mẫu thì được phân thức bằng phân thức đã cho: $\\dfrac{x}{y} = \\dfrac{-x}{-y}$. Chỉ đổi dấu tử hoặc chỉ đổi dấu mẫu thì không còn bằng nhau."
+  },
+  {
+   "n": 9,
+   "type": "mc",
+   "q": "Phân thức nào dưới đây bằng với phân thức $\\dfrac{2x^3y^2}{5}$?",
+   "opts": [
+    "$\\dfrac{14x^4y^3}{35}$.",
+    "$\\dfrac{14x^3y^4}{35xy}$.",
+    "$\\dfrac{14x^4y^3}{5xy}$.",
+    "$\\dfrac{14x^4y^3}{35xy}$."
+   ],
+   "a": "D",
+   "why": "Nhân cả tử và mẫu với $7xy$ (với $xy \\ne 0$): $\\dfrac{2x^3y^2}{5} = \\dfrac{14x^4y^3}{35xy}$."
+  },
+  {
+   "n": 10,
+   "type": "mc",
+   "q": "Với điều kiện nào của $x$ thì phân thức $\\dfrac{x^3-1}{x^2+1}$ có nghĩa?",
+   "opts": [
+    "$x \\ne 1$.",
+    "Luôn có nghĩa với mọi giá trị của $x$.",
+    "$x \\ne -1$.",
+    "$x \\ne 1$ và $x \\ne -1$."
+   ],
+   "a": "B",
+   "why": "Vì $x^2+1 > 0$ với mọi $x$ nên phân thức luôn có nghĩa."
+  },
+  {
+   "n": 11,
+   "type": "mc",
+   "q": "Giá trị của phân thức $\\dfrac{x^2+xy-y^2}{(x-y) \\cdot (-2x+y)}$. Với $x = -2$, $y = \\dfrac{2}{5}$?",
+   "opts": [
+    "$\\dfrac{8}{27}$.",
+    "$\\dfrac{-31}{54}$.",
+    "$-\\dfrac{19}{66}$.",
+    "$\\dfrac{5}{18}$."
+   ],
+   "a": "C",
+   "why": "Thay $x = -2$, $y = \\dfrac{2}{5}$: tử bằng $4 - \\dfrac{4}{5} - \\dfrac{4}{25} = \\dfrac{76}{25}$, mẫu bằng $\\left(-\\dfrac{12}{5}\\right) \\cdot \\dfrac{22}{5} = -\\dfrac{264}{25}$. Giá trị phân thức là $-\\dfrac{76}{264} = -\\dfrac{19}{66}$."
+  },
+  {
+   "n": 12,
+   "type": "mc",
+   "q": "Cho $\\dfrac{4x^2+3x-7}{A} = \\dfrac{4x+7}{x+3}$. Khi đó đa thức $A$ là?",
+   "opts": [
+    "$A = x^2+2x-3$.",
+    "$A = x^2+2x+3$.",
+    "$A = x^2-2x-3$.",
+    "$A = x^2+2x$."
+   ],
+   "a": "A",
+   "why": "Ta có $4x^2+3x-7 = (x-1)(4x+7)$. Suy ra $A = (x-1)(x+3) = x^2+2x-3$."
+  },
+  {
+   "n": 13,
+   "type": "tf",
+   "q": "Cho 2 phân thức $A = \\dfrac{x+1}{4x^2+6x+9}$, $B = \\dfrac{x^2-1}{2x-3}$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Điều kiện xác định của biểu thức $B$ là $x \\ne -\\dfrac{3}{2}$.",
+     "a": "S",
+     "why": "$2x-3 \\ne 0$ khi $x \\ne \\dfrac{3}{2}$."
+    },
+    {
+     "id": "b",
+     "text": "Với giá trị $x = 1$ thì $A = \\dfrac{2}{19}$.",
+     "a": "Đ",
+     "why": "$A = \\dfrac{1+1}{4+6+9} = \\dfrac{2}{19}$."
+    },
+    {
+     "id": "c",
+     "text": "Mẫu chung của phân thức $A$ và $B$ là $8x^3-27$.",
+     "a": "Đ",
+     "why": "$(2x-3)(4x^2+6x+9) = 8x^3-27$."
+    },
+    {
+     "id": "d",
+     "text": "Phân thức $B$ là dạng rút gọn của phân thức $C = \\dfrac{x^4-1}{2x^3-3x^2-2x+3}$.",
+     "a": "S",
+     "why": "$C = \\dfrac{(x^2-1)(x^2+1)}{(2x-3)(x^2-1)} = \\dfrac{x^2+1}{2x-3}$, khác $B$."
+    }
+   ],
+   "why": "Tìm điều kiện của mẫu, thay số và phân tích đa thức thành nhân tử."
+  },
+  {
+   "n": 14,
+   "type": "tf",
+   "q": "Các phát biểu dưới đây đúng hay sai?",
+   "items": [
+    {
+     "id": "a",
+     "text": "Biểu thức $A = x^2+2$ là một phân thức.",
+     "a": "Đ",
+     "why": "Mỗi đa thức là một phân thức có mẫu bằng $1$."
+    },
+    {
+     "id": "b",
+     "text": "Phân thức $\\dfrac{x^3-1}{x^2-1}$ và phân thức $\\dfrac{x^2+x+1}{x+1}$ là hai phân thức bằng nhau.",
+     "a": "Đ",
+     "why": "$\\dfrac{x^3-1}{x^2-1} = \\dfrac{(x-1)(x^2+x+1)}{(x-1)(x+1)} = \\dfrac{x^2+x+1}{x+1}$."
+    },
+    {
+     "id": "c",
+     "text": "Phân thức $\\dfrac{x+3}{x^2-4}$ có điều kiện là $x \\ne 2$.",
+     "a": "S",
+     "why": "Điều kiện đầy đủ là $x \\ne 2$ và $x \\ne -2$."
+    },
+    {
+     "id": "d",
+     "text": "Một người chạy xe với quãng đường là $x^2+1$ km trong $x-1$ giờ thì vận tốc trung bình của người đó là $v = \\dfrac{x-1}{x^2+1}$ km/h.",
+     "a": "S",
+     "why": "Vận tốc bằng quãng đường chia thời gian: $v = \\dfrac{x^2+1}{x-1}$ km/h."
+    }
+   ],
+   "why": "Dùng định nghĩa phân thức, hai phân thức bằng nhau và điều kiện xác định."
+  },
+  {
+   "n": 15,
+   "type": "sa",
+   "q": "Tìm giá trị của $A$ biết $A = \\dfrac{7x^2-4x}{2x+5}$ với $x$ bằng $3$. Kết quả làm tròn đến hàng phần trăm.",
+   "a": "4,64",
+   "why": "Thay $x = 3$: $A = \\dfrac{63-12}{11} = \\dfrac{51}{11} \\approx 4{,}64$."
+  },
+  {
+   "n": 16,
+   "type": "sa",
+   "q": "Rút gọn phân thức $\\dfrac{x^2+5x-6}{x^2-4x+3}$ được kết quả $\\dfrac{x-a}{x-b}$.\nTính $P = a^2+b^2$.",
+   "a": "45",
+   "why": "$\\dfrac{(x-1)(x+6)}{(x-1)(x-3)} = \\dfrac{x+6}{x-3}$, nên $a = -6$, $b = 3$. Vậy $P = 36+9 = 45$."
+  },
+  {
+   "n": 17,
+   "type": "sa",
+   "q": "Biết mẫu chung của $\\dfrac{x^3+5}{x^2+7x+8}$ và $\\dfrac{x^2+1}{x^2+5x+4}$ là $x^4+12x^3+mx^2+68x+n$. Tính $Q = m+n$.",
+   "a": "79",
+   "why": "$(x^2+7x+8)(x^2+5x+4) = x^4+12x^3+47x^2+68x+32$, nên $m = 47$, $n = 32$. Vậy $Q = 79$."
+  },
+  {
+   "n": 18,
+   "type": "sa",
+   "q": "Một đội công nhân cần làm $x^2+18$ sản phẩm trong $x$ ngày với năng suất là $x+3$. Hỏi thời gian hoàn thành toàn bộ sản phẩm là bao nhiêu ngày?",
+   "a": "6",
+   "why": "Số sản phẩm bằng năng suất nhân thời gian: $x^2+18 = x(x+3)$. Suy ra $3x = 18$, nên $x = 6$.",
+   "unit": "ngày"
+  },
+  {
+   "n": 19,
+   "type": "essay",
+   "q": "Phần IV - Câu 1 (0,5 điểm): Tìm điều kiện xác định của các phân thức sau:\na) $\\dfrac{4x-1}{2x-6}$\nb) $\\dfrac{x-10}{x+3y}$",
+   "why": "a) Điều kiện: $2x-6 \\ne 0$, tức là $x \\ne 3$.\nb) Điều kiện: $x+3y \\ne 0$, tức là $x \\ne -3y$."
+  },
+  {
+   "n": 20,
+   "type": "essay",
+   "q": "Phần IV - Câu 2 (1,0 điểm): Rút gọn các phân thức sau:\na) $\\dfrac{(1-x)(-x-2)}{x+2}$\nb) $\\dfrac{x^3+2x^2}{x^3+6x^2+12x+8}$",
+   "why": "a) Với $x \\ne -2$: $\\dfrac{(1-x)(-x-2)}{x+2} = \\dfrac{(x-1)(x+2)}{x+2} = x-1$.\nb) Với $x \\ne -2$: $\\dfrac{x^2(x+2)}{(x+2)^3} = \\dfrac{x^2}{(x+2)^2}$."
+  },
+  {
+   "n": 21,
+   "type": "essay",
+   "q": "Phần IV - Câu 3 (1,0 điểm): Một vườn cây có $x^2+2x-y^2-2y$ cây, trong đó có $x^2-y^2$ cây lấy gỗ còn lại cây ăn quả.\na) Viết biểu thức biểu thị tỉ số cây lấy gỗ và số cây ăn quả.\nb) Tính giá trị của phân thức đã cho tại $x = 100$, $y = 10$.",
+   "why": "a) Số cây ăn quả là $(x^2+2x-y^2-2y) - (x^2-y^2) = 2x-2y$. Tỉ số cần tìm là $\\dfrac{x^2-y^2}{2x-2y} = \\dfrac{(x-y)(x+y)}{2(x-y)} = \\dfrac{x+y}{2}$ (với $x \\ne y$).\nb) Tại $x = 100$, $y = 10$, giá trị là $\\dfrac{110}{2} = 55$."
+  },
+  {
+   "n": 22,
+   "type": "essay",
+   "q": "Phần IV - Câu 4 (0,5 điểm): Chứng minh đẳng thức $\\dfrac{x^3+x^2-x-1}{x^3+2x^2-x-2} = \\dfrac{x+1}{x+2}$.",
+   "why": "Điều kiện: $x \\ne 1$, $x \\ne -1$, $x \\ne -2$.\nTử thức: $x^2(x+1)-(x+1) = (x+1)(x^2-1)$.\nMẫu thức: $x^2(x+2)-(x+2) = (x+2)(x^2-1)$.\nChia cả tử và mẫu cho $x^2-1$ được vế trái bằng $\\dfrac{x+1}{x+2}$, bằng vế phải (đpcm)."
+  }
+ ]
+}
