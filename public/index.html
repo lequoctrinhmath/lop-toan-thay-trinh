@@ -1420,9 +1420,9 @@ th { background: #f8fafc; font-weight: 700; }
   <div id="adminBox" class="card hide">
     <h3 style="margin-bottom: 12px; color: #334155;">Khu Vực Quản Trị - Giáo Viên</h3>
     <input id="pass" type="password" placeholder="Mật khẩu giáo viên" onchange="loadGSheetStatus()">
-    <input id="etitle" placeholder="Tên đề thi mới (tuỳ chọn)">
-    <input id="file" type="file" accept="application/pdf">
-    <button class="btn btn-primary" onclick="upload()">Tải PDF tạo đề</button>
+    <input id="etitle" placeholder="Tên đề thi mới (tuỳ chọn, để trống sẽ lấy theo tên trong file JSON)">
+    <input id="file" type="file" accept=".json,application/json">
+    <button class="btn btn-primary" onclick="upload()">📥 Nạp file JSON tạo đề</button>
     <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;">
       <button class="btn btn-secondary" style="flex:1; min-width:140px; margin:0;" onclick="results()">📊 Xem Bảng Điểm</button>
       <button class="btn" style="flex:1; min-width:140px; margin:0; background:#16a34a; color:#fff;" onclick="exportCSV()">📥 Xuất Excel (.CSV)</button>
@@ -2401,14 +2401,20 @@ const H = () => ({ 'x-admin': $('pass').value });
 
 async function upload() {
   const f = $('file').files[0];
-  if (!f) return $('amsg').textContent = 'Vui lòng chọn file PDF!';
+  if (!f) return $('amsg').textContent = 'Vui lòng chọn file JSON!';
+  if (!f.name.toLowerCase().endsWith('.json')) {
+    return $('amsg').innerHTML = '<span style="color:#ef4444; font-weight:600;">✘ Vui lòng chọn đúng file định dạng .json!</span>';
+  }
   const fd = new FormData();
-  fd.append('pdf', f);
+  fd.append('file', f);
   fd.append('title', $('etitle').value);
-  $('amsg').textContent = 'Đang tải file lên...';
+  $('amsg').textContent = 'Đang nạp đề thi từ file JSON...';
   try {
-    const r = await api('/api/upload', { method: 'POST', headers: H(), body: fd });
-    $('amsg').innerHTML = `<span style="color:#10b981; font-weight:600;">✔ ${esc(r.message || 'Tải lên thành công!')}</span>`;
+    const r = await api('/api/upload-json', { method: 'POST', headers: H(), body: fd });
+    $('amsg').innerHTML = `<span style="color:#10b981; font-weight:600;">✔ ${esc(r.message || 'Nạp đề thành công!')}</span>`;
+    $('file').value = '';
+    $('etitle').value = '';
+    await initCatalog();
   } catch (e) {
     $('amsg').innerHTML = `<span style="color:#ef4444; font-weight:600;">✘ ${esc(e.message)}</span>`;
   }
