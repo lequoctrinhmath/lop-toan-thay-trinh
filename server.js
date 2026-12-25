@@ -462,7 +462,23 @@ app.post('/api/submit', (req, res) => {
   if (!e) return res.status(404).json({ error: 'Không tìm thấy đề thi' });
   if (!name || !cls) return res.status(400).json({ error: 'Thiếu họ tên / lớp' });
 
-  const norm = s => String(s || '').trim().replace(/,/g, '.').toLowerCase();
+  const norm = s => String(s || '').trim().replace(/,/g, '.').replace(/\s+/g, '').toLowerCase();
+  const parseNumericAnswer = s => {
+    const clean = norm(s);
+    if (!clean) return NaN;
+    const fracMatch = clean.match(/^([+-]?(?:\d+(?:\.\d+)?|\.\d+))\/([+-]?(?:\d+(?:\.\d+)?|\.\d+))$/);
+    if (fracMatch) {
+      const num = Number(fracMatch[1]);
+      const den = Number(fracMatch[2]);
+      if (!Number.isFinite(num) || !Number.isFinite(den) || den === 0) return NaN;
+      return num / den;
+    }
+    if (/^[+-]?(?:\d+(?:\.\d+)?|\.\d+)$/.test(clean)) {
+      const val = Number(clean);
+      return Number.isFinite(val) ? val : NaN;
+    }
+    return NaN;
+  };
 
   let earnedScore = 0;
   const review = (e.questions || []).map(q => {
@@ -512,8 +528,8 @@ app.post('/api/submit', (req, res) => {
         if (uNorm === cNorm) {
           isCorrect = true;
         } else {
-          const uNum = parseFloat(uNorm);
-          const cNum = parseFloat(cNorm);
+          const uNum = parseNumericAnswer(uNorm);
+          const cNum = parseNumericAnswer(cNorm);
           if (!isNaN(uNum) && !isNaN(cNum) && Math.abs(uNum - cNum) < 0.001) {
             isCorrect = true;
           }
