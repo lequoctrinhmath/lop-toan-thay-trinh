@@ -1340,7 +1340,39 @@ th { background: #f8fafc; font-weight: 700; }
     
     <label style="font-size: 0.9rem; font-weight: 600; color: #334155;">Lớp:</label>
     <input id="cls" placeholder="Ví dụ: 8A1" autocomplete="off" required>
+
+    <div style="background:#f8fafc; border:1.5px solid var(--border); border-radius:14px; padding:12px 14px; margin-bottom:14px;">
+      <div style="font-size:0.88rem; font-weight:700; color:#334155; margin-bottom:8px;">⚙️ Chế độ làm bài:</div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+        <label style="flex:1; min-width:140px; display:flex; align-items:center; gap:6px; padding:8px 10px; border:1.5px solid var(--border); border-radius:10px; background:#fff; cursor:pointer; font-size:0.88rem; font-weight:600;">
+          <input type="radio" name="quizMode" value="practice" checked onchange="onQuizModeChange()" style="width:auto; margin:0;">
+          <span>📖 Luyện tập (Tự do)</span>
+        </label>
+        <label style="flex:1; min-width:140px; display:flex; align-items:center; gap:6px; padding:8px 10px; border:1.5px solid var(--border); border-radius:10px; background:#fff; cursor:pointer; font-size:0.88rem; font-weight:600;">
+          <input type="radio" name="quizMode" value="exam" onchange="onQuizModeChange()" style="width:auto; margin:0;">
+          <span>⏱️ Thi thử (Đếm ngược)</span>
+        </label>
+      </div>
+      <div id="examDurationWrap" class="hide" style="display:flex; align-items:center; gap:8px; margin-bottom:10px; flex-wrap:wrap;">
+        <span style="font-size:0.86rem; font-weight:600; color:#475569;">Thời gian làm bài:</span>
+        <select id="examDurationSelect" style="padding:6px 10px; border:1.5px solid var(--border); border-radius:8px; font-family:inherit; font-size:0.86rem; font-weight:700; background:#fff;">
+          <option value="15">15 phút</option>
+          <option value="45">45 phút</option>
+          <option value="60">60 phút</option>
+          <option value="90" selected>90 phút</option>
+        </select>
+      </div>
+      <label style="display:flex; align-items:center; gap:8px; font-size:0.86rem; font-weight:600; color:#334155; cursor:pointer; user-select:none;">
+        <input type="checkbox" id="shuffleToggle" style="width:auto; margin:0;">
+        <span>🔀 Trộn thứ tự câu hỏi &amp; đáp án (A/B/C/D)</span>
+      </label>
+    </div>
     
+    <div id="draftNotice" class="hide" style="background:#eff6ff; border:1px solid #bfdbfe; color:#1e40af; padding:10px 14px; border-radius:12px; font-size:0.88rem; margin-bottom:12px; display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+      <span id="draftNoticeText"></span>
+      <button type="button" onclick="discardDraftFromLogin()" style="background:#fff; border:1px solid #93c5fd; color:#1d4ed8; font-weight:700; font-size:0.82rem; padding:4px 10px; border-radius:8px; cursor:pointer;">Xóa nháp</button>
+    </div>
+
     <button class="btn btn-primary" onclick="start()">
       <span>🚀 Bắt Đầu Làm Bài</span>
     </button>
@@ -1359,7 +1391,7 @@ th { background: #f8fafc; font-weight: 700; }
           <button class="sound-toggle-btn" onclick="toggleSound()">
             <span id="soundIcon">🔊</span> <span id="soundTxt">Âm thanh</span>
           </button>
-          <span class="timer-tag">⏱️ <span id="timerVal">00:00</span></span>
+          <span class="timer-tag" id="timerTag">⏱️ <span id="timerVal">00:00</span></span>
         </div>
       </div>
 
@@ -1490,6 +1522,10 @@ let selectedExamId = null;
 let currentExamData = null;
 let who = null;
 let timerInterval = null, secondsElapsed = 0;
+let quizMode = 'practice'; // 'practice' | 'exam'
+let quizDurationSec = 0;
+let quizQuestionOrder = null;
+let quizOptOrderMap = null;
 let soundEnabled = true;
 let currentGradeFilter = 'all';
 let currentCategoryFilter = 'all';
@@ -1561,12 +1597,170 @@ const api = async (url, opt) => {
 const esc = s => (s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const formatWhy = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 
+const DRAFT_PREFIX = 'quiz_draft_';
+const ACTIVE_EXAM_KEY = 'quiz_active_exam';
+const STUDENT_INFO_KEY = 'quiz_student_info';
+const DRAFT_MAX_AGE_MS = 12 * 60 * 60 * 1000;
+
+function readStorage(key) {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : null;
+  } catch { return null; }
+}
+function writeStorage(key, val) {
+  try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+}
+function removeStorage(key) {
+  try { localStorage.removeItem(key); } catch {}
+}
+
+function getValidDraft(examId) {
+  const d = readStorage(DRAFT_PREFIX + examId);
+  if (!d || !d.savedAt || (Date.now() - d.savedAt) > DRAFT_MAX_AGE_MS) {
+    if (d) removeStorage(DRAFT_PREFIX + examId);
+    return null;
+  }
+  return d;
+}
+
+function collectCurrentAnswers() {
+  const answers = {};
+  if (!currentExamData || !currentExamData.questions) return answers;
+  currentExamData.questions.forEach(q => {
+    if (q.type === 'essay') return;
+    if (q.type === 'tf') {
+      const tfAns = {};
+      (q.items || []).forEach(it => {
+        const c = document.querySelector(`input[name="q${q.n}_${it.id}"]:checked`);
+        if (c) tfAns[it.id] = c.value;
+      });
+      if (Object.keys(tfAns).length > 0) answers[q.n] = tfAns;
+    } else if (q.type === 'sa') {
+      const inp = document.querySelector(`input[name="q${q.n}"]`);
+      if (inp && inp.value.trim().length > 0) answers[q.n] = inp.value.trim();
+    } else {
+      const c = document.querySelector(`input[name="q${q.n}"]:checked`);
+      if (c) answers[q.n] = c.value;
+    }
+  });
+  return answers;
+}
+
+function saveDraft() {
+  if (!selectedExamId || !currentExamData || !who) return;
+  const payload = {
+    examId: selectedExamId,
+    who,
+    answers: collectCurrentAnswers(),
+    secondsElapsed,
+    mode: quizMode,
+    durationSec: quizDurationSec,
+    questionOrder: quizQuestionOrder,
+    optOrderMap: quizOptOrderMap,
+    savedAt: Date.now()
+  };
+  writeStorage(DRAFT_PREFIX + selectedExamId, payload);
+  writeStorage(ACTIVE_EXAM_KEY, { examId: selectedExamId, savedAt: Date.now() });
+}
+
+function shuffleArray(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function onQuizModeChange() {
+  const checked = document.querySelector('input[name="quizMode"]:checked');
+  const mode = checked ? checked.value : 'practice';
+  const wrap = $('examDurationWrap');
+  if (wrap) wrap.classList.toggle('hide', mode !== 'exam');
+}
+
+function formatClock(sec) {
+  const safe = Math.max(0, Math.floor(sec || 0));
+  const m = String(Math.floor(safe / 60)).padStart(2, '0');
+  const s = String(safe % 60).padStart(2, '0');
+  return `${m}:${s}`;
+}
+
+function clearDraft(examId) {
+  if (examId) removeStorage(DRAFT_PREFIX + examId);
+  const active = readStorage(ACTIVE_EXAM_KEY);
+  if (!active || active.examId === examId) removeStorage(ACTIVE_EXAM_KEY);
+}
+
+function restoreAnswersToUI(savedAnswers) {
+  if (!savedAnswers || !currentExamData || !currentExamData.questions) return;
+  currentExamData.questions.forEach(q => {
+    const val = savedAnswers[q.n];
+    if (val === undefined || val === null) return;
+    if (q.type === 'tf' && typeof val === 'object') {
+      Object.entries(val).forEach(([itId, choice]) => {
+        const inp = document.querySelector(`input[name="q${q.n}_${itId}"][value="${choice}"]`);
+        if (inp) {
+          inp.checked = true;
+          const lbl = inp.closest('.tf-btn');
+          if (lbl) lbl.classList.add(choice === 'Đ' ? 'selected-true' : 'selected-false');
+        }
+      });
+    } else if (q.type === 'sa') {
+      const inp = document.querySelector(`input[name="q${q.n}"]`);
+      if (inp) inp.value = String(val);
+    } else {
+      const inp = document.querySelector(`input[name="q${q.n}"][value="${val}"]`);
+      if (inp) {
+        inp.checked = true;
+        const lbl = inp.closest('.option-label');
+        if (lbl) lbl.classList.add('checked');
+      }
+    }
+  });
+}
+
+function updateDraftNotice(examId) {
+  const notice = $('draftNotice');
+  if (!notice) return;
+  const draft = getValidDraft(examId);
+  const count = draft && draft.answers ? Object.keys(draft.answers).length : 0;
+  if (draft && count > 0) {
+    $('draftNoticeText').textContent = `💾 Đã lưu nháp bài làm trước (${count} câu đã chọn). Bấm Bắt đầu để làm tiếp!`;
+    notice.classList.remove('hide');
+  } else {
+    notice.classList.add('hide');
+  }
+}
+
+function discardDraftFromLogin() {
+  if (!selectedExamId) return;
+  clearDraft(selectedExamId);
+  updateDraftNotice(selectedExamId);
+}
+
 // Load All Exams on startup
 async function initCatalog() {
   try {
     allExams = await api('/api/exams');
     renderCategoryTabs();
     renderCatalog();
+
+    // Auto-resume if student refreshed page (F5) mid-exam
+    const active = readStorage(ACTIVE_EXAM_KEY);
+    if (active && active.examId && (Date.now() - active.savedAt) <= DRAFT_MAX_AGE_MS) {
+      const draft = getValidDraft(active.examId);
+      const exists = allExams.some(e => e.id === active.examId);
+      if (draft && draft.who && exists) {
+        selectedExamId = active.examId;
+        $('name').value = draft.who.name || '';
+        $('cls').value = draft.who.cls || '';
+        await start(true);
+      } else {
+        removeStorage(ACTIVE_EXAM_KEY);
+      }
+    }
   } catch (e) {
     $('catalogList').innerHTML = `<p style="color:#ef4444; font-weight:600;">Lỗi tải danh mục đề thi: ${esc(e.message)}</p>`;
   }
@@ -1695,6 +1889,17 @@ function openExamLogin(examId) {
   const exam = allExams.find(e => e.id === examId);
   if (!exam) return;
 
+  const savedInfo = readStorage(STUDENT_INFO_KEY);
+  const draft = getValidDraft(examId);
+  if (draft && draft.who) {
+    $('name').value = draft.who.name || '';
+    $('cls').value = draft.who.cls || '';
+  } else if (savedInfo) {
+    if (!$('name').value.trim()) $('name').value = savedInfo.name || '';
+    if (!$('cls').value.trim()) $('cls').value = savedInfo.cls || '';
+  }
+  updateDraftNotice(examId);
+
   $('loginGradeBadge').textContent = `🎓 ${exam.gradeName || 'Khối ' + exam.grade}`;
   $('loginExamTitle').textContent = exam.title;
   $('loginExamDesc').textContent = exam.description || `Bài kiểm tra gồm ${exam.count} câu trắc nghiệm.`;
@@ -1707,6 +1912,7 @@ function openExamLogin(examId) {
 }
 
 function backToCatalog() {
+  removeStorage(ACTIVE_EXAM_KEY);
   $('login').classList.add('hide');
   $('quizContainer').classList.add('hide');
   $('result').classList.add('hide');
@@ -1717,18 +1923,42 @@ function backToCatalog() {
 function confirmExitQuiz() {
   if (confirm('Em có chắc chắn muốn thoát khỏi bài thi này để chọn bài khác không? Kết quả chưa nộp sẽ không được lưu.')) {
     clearInterval(timerInterval);
+    clearDraft(selectedExamId);
     backToCatalog();
   }
 }
 
-function startTimer() {
-  secondsElapsed = 0;
+function startTimer(initialSeconds = 0) {
+  secondsElapsed = initialSeconds || 0;
   clearInterval(timerInterval);
+  const tag = $('timerTag');
+  const renderClock = () => {
+    if (quizMode === 'exam' && quizDurationSec > 0) {
+      const left = Math.max(0, quizDurationSec - secondsElapsed);
+      $('timerVal').textContent = `Còn ${formatClock(left)}`;
+      if (tag) {
+        tag.style.background = left <= 300 ? '#fee2e2' : '#fef3c7';
+        tag.style.color = left <= 300 ? '#b91c1c' : '#92400e';
+      }
+    } else {
+      $('timerVal').textContent = formatClock(secondsElapsed);
+      if (tag) {
+        tag.style.background = '';
+        tag.style.color = '';
+      }
+    }
+  };
+  renderClock();
   timerInterval = setInterval(() => {
     secondsElapsed++;
-    const m = String(Math.floor(secondsElapsed / 60)).padStart(2, '0');
-    const s = String(secondsElapsed % 60).padStart(2, '0');
-    $('timerVal').textContent = `${m}:${s}`;
+    renderClock();
+    if (quizMode === 'exam' && quizDurationSec > 0 && secondsElapsed >= quizDurationSec) {
+      clearInterval(timerInterval);
+      alert('⏰ Đã hết thời gian làm bài! Hệ thống sẽ tự động nộp bài của em ngay bây giờ.');
+      submitQuiz(null, true);
+      return;
+    }
+    if (secondsElapsed % 5 === 0) saveDraft();
   }, 1000);
 }
 
@@ -1797,7 +2027,7 @@ function renderMath(el) {
   }
 }
 
-function renderQuestionHtml(q, total) {
+function renderQuestionHtml(q, displayIdx, total, optPerm) {
   let typeBadge = '<span class="badge-type badge-mc">🔘 Trắc nghiệm 4 lựa chọn</span>';
   if (q.type === 'tf') typeBadge = '<span class="badge-type badge-tf">⚖️ Đúng / Sai</span>';
   else if (q.type === 'sa') typeBadge = '<span class="badge-type badge-sa">✍️ Trả lời ngắn</span>';
@@ -1847,15 +2077,18 @@ function renderQuestionHtml(q, total) {
       <div class="sa-hint" style="margin-top:8px;">📝 Câu hỏi tự luận: Em làm bài ra giấy, sau khi bấm <b>Nộp bài</b> hệ thống sẽ hiển thị hướng dẫn giải chi tiết để em đối chiếu (không tính vào điểm trắc nghiệm).</div>
     `;
   } else {
+    const opts = q.opts || [];
+    const perm = (optPerm && optPerm.length === opts.length) ? optPerm : opts.map((_, idx) => idx);
     bodyHtml = `
       <div class="options-list">
-        ${(q.opts || []).map((o, i) => {
-          const letter = 'ABCD'[i];
+        ${perm.map((origIdx, dispIdx) => {
+          const origLetter = 'ABCD'[origIdx];
+          const dispLetter = 'ABCD'[dispIdx];
           return `
-            <label class="option-label" data-q="${q.n}" data-l="${letter}" onclick="selectOption(${q.n}, '${letter}', this)">
-              <input type="radio" name="q${q.n}" value="${letter}">
-              <div class="opt-circle">${letter}</div>
-              <div class="opt-content">${esc(o)}</div>
+            <label class="option-label" data-q="${q.n}" data-l="${origLetter}" data-disp-l="${dispLetter}" onclick="selectOption(${q.n}, '${origLetter}', this)">
+              <input type="radio" name="q${q.n}" value="${origLetter}">
+              <div class="opt-circle">${dispLetter}</div>
+              <div class="opt-content">${esc(opts[origIdx])}</div>
             </label>
           `;
         }).join('')}
@@ -1866,7 +2099,7 @@ function renderQuestionHtml(q, total) {
   return `
     <div class="q-card" id="card-q-${q.n}">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
-        <div class="q-badge">Câu ${q.n} / ${total}</div>
+        <div class="q-badge">Câu ${displayIdx} / ${total}</div>
         ${typeBadge}
       </div>
       <div class="q-title">${formatWhy(q.q)}</div>
@@ -1876,7 +2109,7 @@ function renderQuestionHtml(q, total) {
   `;
 }
 
-async function start() {
+async function start(isAutoResume = false) {
   const name = $('name').value.trim(), cls = $('cls').value.trim();
   if (!name || !cls) return $('err').textContent = 'Vui lòng nhập đầy đủ họ tên và lớp';
   $('err').textContent = '';
@@ -1888,30 +2121,73 @@ async function start() {
   }
   
   who = { name, cls };
+  writeStorage(STUDENT_INFO_KEY, who);
   $('tagStudent').textContent = `${name} (${cls})`;
   $('quizActiveTitle').textContent = `🎯 ${currentExamData.title}`;
   
+  $('catalogSection').classList.add('hide');
   $('login').classList.add('hide');
+
+  // Restore saved draft or apply selected mode & shuffle
+  const draft = getValidDraft(selectedExamId);
+  if (draft && (isAutoResume || (draft.answers && Object.keys(draft.answers).length > 0))) {
+    quizMode = draft.mode || 'practice';
+    quizDurationSec = draft.durationSec || 0;
+    quizQuestionOrder = draft.questionOrder || null;
+    quizOptOrderMap = draft.optOrderMap || null;
+  } else {
+    const modeRadio = document.querySelector('input[name="quizMode"]:checked');
+    quizMode = modeRadio ? modeRadio.value : 'practice';
+    const durMin = parseInt(($('examDurationSelect') && $('examDurationSelect').value) || '90', 10);
+    quizDurationSec = quizMode === 'exam' ? durMin * 60 : 0;
+    const doShuffle = !!($('shuffleToggle') && $('shuffleToggle').checked);
+    if (doShuffle) {
+      quizQuestionOrder = shuffleArray(currentExamData.questions.map(q => q.n));
+      quizOptOrderMap = {};
+      currentExamData.questions.forEach(q => {
+        if ((!q.type || q.type === 'mc') && q.opts && q.opts.length > 1) {
+          quizOptOrderMap[q.n] = shuffleArray(q.opts.map((_, i) => i));
+        }
+      });
+    } else {
+      quizQuestionOrder = null;
+      quizOptOrderMap = null;
+    }
+  }
+
+  let orderedQuestions = currentExamData.questions;
+  if (quizQuestionOrder && quizQuestionOrder.length === currentExamData.questions.length) {
+    const byN = new Map(currentExamData.questions.map(q => [q.n, q]));
+    const mapped = quizQuestionOrder.map(n => byN.get(n)).filter(Boolean);
+    if (mapped.length === currentExamData.questions.length) orderedQuestions = mapped;
+  }
   
   // Render Jump bubbles
-  $('jumpBubbles').innerHTML = currentExamData.questions.map(q => 
-    `<a href="#card-q-${q.n}" id="bubble-${q.n}" class="jump-bubble" title="Câu ${q.n}">${q.n}</a>`
+  $('jumpBubbles').innerHTML = orderedQuestions.map((q, idx) => 
+    `<a href="#card-q-${q.n}" id="bubble-${q.n}" class="jump-bubble" title="Câu ${idx + 1}">${idx + 1}</a>`
   ).join('');
 
   // Render Questions
-  $('quiz').innerHTML = currentExamData.questions.map(q => renderQuestionHtml(q, currentExamData.questions.length)).join('') + `
+  $('quiz').innerHTML = orderedQuestions.map((q, idx) => renderQuestionHtml(q, idx + 1, orderedQuestions.length, quizOptOrderMap ? quizOptOrderMap[q.n] : null)).join('') + `
     <button class="btn btn-primary" style="margin-top: 26px; padding: 18px; font-size: 1.2rem;">
       <span>📥 NỘP BÀI THI</span>
     </button>
   `;
 
+  if (draft && draft.answers) {
+    restoreAnswersToUI(draft.answers);
+  }
+
   // Render KaTeX Formulas
   renderMath($('quiz'));
 
   $('quizContainer').classList.remove('hide');
-  startTimer();
+  startTimer(draft && draft.secondsElapsed ? draft.secondsElapsed : 0);
   updateProgress();
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  saveDraft();
+  if (!isAutoResume) {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
 }
 
 function selectOption(qNum, letter, labelEl) {
@@ -1922,6 +2198,7 @@ function selectOption(qNum, letter, labelEl) {
   if (input) input.checked = true;
   playSound('select');
   updateProgress();
+  saveDraft();
 }
 
 function selectTF(qNum, itemId, val, labelEl) {
@@ -1933,37 +2210,22 @@ function selectTF(qNum, itemId, val, labelEl) {
   if (input) input.checked = true;
   playSound('select');
   updateProgress();
+  saveDraft();
 }
 
 function onInputSA(qNum, inputEl) {
   updateProgress();
+  saveDraft();
 }
 
-async function submitQuiz(ev) {
-  ev.preventDefault();
-  const answers = {};
-  currentExamData.questions.forEach(q => {
-    if (q.type === 'essay') return;
-    if (q.type === 'tf') {
-      const tfAns = {};
-      (q.items || []).forEach(it => {
-        const c = document.querySelector(`input[name="q${q.n}_${it.id}"]:checked`);
-        if (c) tfAns[it.id] = c.value;
-      });
-      if (Object.keys(tfAns).length > 0) answers[q.n] = tfAns;
-    } else if (q.type === 'sa') {
-      const inp = document.querySelector(`input[name="q${q.n}"]`);
-      if (inp && inp.value.trim().length > 0) answers[q.n] = inp.value.trim();
-    } else {
-      const c = document.querySelector(`input[name="q${q.n}"]:checked`);
-      if (c) answers[q.n] = c.value;
-    }
-  });
+async function submitQuiz(ev, isAutoSubmit = false) {
+  if (ev) ev.preventDefault();
+  const answers = collectCurrentAnswers();
   
   const gradable = currentExamData.questions.filter(q => q.type !== 'essay');
   const answeredCount = gradable.filter(isQuestionAnswered).length;
   const left = gradable.length - answeredCount;
-  if (left > 0 && !confirm(`Em còn ${left} câu chưa hoàn thành đầy đủ. Em có chắc chắn muốn nộp bài luôn không?`)) {
+  if (!isAutoSubmit && left > 0 && !confirm(`Em còn ${left} câu chưa hoàn thành đầy đủ. Em có chắc chắn muốn nộp bài luôn không?`)) {
     return false;
   }
   
@@ -1975,6 +2237,8 @@ async function submitQuiz(ev) {
       headers: { 'content-type': 'application/json' },
       body: JSON.stringify({ examId: selectedExamId, ...who, answers })
     });
+
+    clearDraft(selectedExamId);
 
     // Review questions
     r.review.forEach(item => {
@@ -2036,20 +2300,26 @@ async function submitQuiz(ev) {
         qCard.appendChild(whyDiv);
 
       } else {
+        let userDisp = 'Chưa chọn';
+        let ansDisp = item.a;
         document.querySelectorAll(`label[data-q="${item.n}"]`).forEach(l => {
           if (l.dataset.l === item.a) {
             l.classList.add('ok');
+            if (l.dataset.dispL) ansDisp = l.dataset.dispL;
           } else if (l.querySelector('input') && l.querySelector('input').checked) {
             l.classList.add('bad');
+            if (l.dataset.dispL) userDisp = l.dataset.dispL;
+          }
+          if (l.dataset.l === answers[item.n] && l.dataset.dispL) {
+            userDisp = l.dataset.dispL;
           }
         });
 
-        const userChoice = answers[item.n] || 'Chưa chọn';
         const whyDiv = document.createElement('div');
         whyDiv.className = 'why-box';
         whyDiv.innerHTML = `
           <div style="font-weight: 700; margin-bottom: 6px; color: ${item.isCorrect ? '#065f46' : '#991b1b'}">
-            ${item.isCorrect ? '✔ Làm đúng!' : '✘ Làm chưa đúng!'} (Đáp án của em: <b>${userChoice}</b> | Đáp án chuẩn: <b>${esc(item.a)}</b>)
+            ${item.isCorrect ? '✔ Làm đúng!' : '✘ Làm chưa đúng!'} (Đáp án của em: <b>${esc(userDisp)}</b> | Đáp án chuẩn: <b>${esc(ansDisp)}</b>)
           </div>
           ${item.why ? `<div class="why-content"><b>💡 Hướng dẫn giải chi tiết:</b>\n${formatWhy(item.why)}</div>` : ''}
         `;
@@ -2105,7 +2375,7 @@ async function submitQuiz(ev) {
       <p style="font-weight:700; color:#1d4ed8; margin-bottom:12px;">Đề: ${esc(currentExamData.title)}</p>
       <p class="feedback-text">${feedback}</p>
       <div style="font-size: 0.95rem; color: #475569; margin-bottom: 22px;">
-        ⏱️ Thời gian hoàn thành: <b>${$('timerVal').textContent}</b>
+        ⏱️ Thời gian hoàn thành: <b>${formatClock(secondsElapsed)}</b>
       </div>
       <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
         <a href="#card-q-1" class="btn btn-primary" style="text-decoration:none; display:inline-flex; width:auto; padding: 13px 26px;">
