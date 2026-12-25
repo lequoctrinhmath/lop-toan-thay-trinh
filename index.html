@@ -1527,6 +1527,7 @@ let quizDurationSec = 0;
 let quizQuestionOrder = null;
 let quizOptOrderMap = null;
 let soundEnabled = true;
+let isSubmitting = false;
 let currentGradeFilter = 'all';
 let currentCategoryFilter = 'all';
 let currentSearchQuery = '';
@@ -2121,6 +2122,7 @@ async function start(isAutoResume = false) {
   }
   
   who = { name, cls };
+  isSubmitting = false;
   writeStorage(STUDENT_INFO_KEY, who);
   $('tagStudent').textContent = `${name} (${cls})`;
   $('quizActiveTitle').textContent = `🎯 ${currentExamData.title}`;
@@ -2220,6 +2222,7 @@ function onInputSA(qNum, inputEl) {
 
 async function submitQuiz(ev, isAutoSubmit = false) {
   if (ev) ev.preventDefault();
+  if (isSubmitting) return false;
   const answers = collectCurrentAnswers();
   
   const gradable = currentExamData.questions.filter(q => q.type !== 'essay');
@@ -2229,7 +2232,13 @@ async function submitQuiz(ev, isAutoSubmit = false) {
     return false;
   }
   
+  isSubmitting = true;
   clearInterval(timerInterval);
+  const submitBtn = $('quiz').querySelector('button[type="submit"], button.btn-primary');
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '<span>⏳ Đang nộp bài...</span>';
+  }
 
   try {
     const r = await api('/api/submit', {
@@ -2391,6 +2400,11 @@ async function submitQuiz(ev, isAutoSubmit = false) {
     window.scrollTo({ top: $('result').offsetTop - 20, behavior: 'smooth' });
 
   } catch (e) {
+    isSubmitting = false;
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = '<span>📥 NỘP BÀI THI</span>';
+    }
     alert('Lỗi nộp bài: ' + e.message);
   }
   return false;

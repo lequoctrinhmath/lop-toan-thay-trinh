@@ -157,6 +157,53 @@ app.post('/api/upload', needAdmin, up.single('pdf'), async (req, res) => {
   } catch (e) { res.status(500).json({ error: 'Lỗi tải lên file: ' + e.message }); }
 });
 
+app.post('/api/upload-json', needAdmin, up.single('file'), (req, res) => {
+  try {
+    if (!req.file) return res.status(400).json({ error: 'Chưa chọn file JSON' });
+    let data;
+    try {
+      data = JSON.parse(req.file.buffer.toString('utf8'));
+    } catch {
+      return res.status(400).json({ error: 'File không đúng định dạng JSON hợp lệ' });
+    }
+    if (!data || typeof data !== 'object' || !Array.isArray(data.questions) || data.questions.length === 0) {
+      return res.status(400).json({ error: 'File JSON thiếu danh sách câu hỏi ("questions") hoặc danh sách rỗng' });
+    }
+
+    const customTitle = String((req.body && req.body.title) || '').trim();
+    const baseName = path.basename(req.file.originalname, path.extname(req.file.originalname));
+    if (customTitle) data.title = customTitle;
+    if (!data.title) data.title = baseName;
+
+    const rawId = String(data.id || baseName || ('exam-' + Date.now())).trim();
+    const safeId = rawId
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/đ/g, 'd').replace(/Đ/g, 'D')
+      .toLowerCase()
+      .replace(/[^a-z0-9_-]+/g, '-')
+      .replace(/^-+|-+$/g, '') || ('exam-' + Date.now());
+
+    const grade = Number(data.grade) || 8;
+    data.id = safeId;
+    data.grade = grade;
+    data.gradeName = data.gradeName || `Khối ${grade}`;
+
+    const targetPath = path.join(EXAMS_DIR, `${safeId}.json`);
+    fs.writeFileSync(targetPath, JSON.stringify(data, null, 2), 'utf8');
+
+    res.json({
+      ok: true,
+      id: safeId,
+      title: data.title,
+      grade,
+      count: data.questions.length,
+      message: `Đã nạp đề "${data.title}" (${data.gradeName}, ${data.questions.length} câu) lên web thành công!`
+    });
+  } catch (e) {
+    res.status(500).json({ error: 'Lỗi nạp file JSON: ' + e.message });
+  }
+});
+
 const EXAMS_DIR = path.join(__dirname, 'exams');
 if (!fs.existsSync(EXAMS_DIR)) fs.mkdirSync(EXAMS_DIR, { recursive: true });
 
@@ -621,13 +668,27 @@ app.post('/api/submit', (req, res) => {
   };
 
   const all = read(RESULTS, []);
-  all.push(record);
-  write(RESULTS, all);
+  const nowMs = Date.now();
+  const isDuplicate = all.some(item => {
+    if (!item || !item.at) return false;
+    const diff = nowMs - new Date(item.at).getTime();
+    return diff >= 0 && diff < 15000 &&
+      String(item.examId || '') === String(record.examId || '') &&
+      String(item.name || '').trim() === String(record.name || '').trim() &&
+      String(item.cls || '').trim() === String(record.cls || '').trim() &&
+      item.score === record.score &&
+      String(item.wrongText || '') === String(record.wrongText || '');
+  });
 
-  // Tự động đẩy kết quả sang Google Sheet theo từng Khối (không làm chậm phản hồi học sinh)
-  postToGoogleSheet({ action: 'append', record })
-    .then(r => { if (r && !r.ok && !r.skipped) console.error('[GSheet sync error]', r.error); })
-    .catch(err => console.error('[GSheet sync exception]', err.message));
+  if (!isDuplicate) {
+    all.push(record);
+    write(RESULTS, all);
+
+    // Tự động đẩy kết quả sang Google Sheet theo từng Khối (không làm chậm phản hồi học sinh)
+    postToGoogleSheet({ action: 'append', record })
+      .then(r => { if (r && !r.ok && !r.skipped) console.error('[GSheet sync error]', r.error); })
+      .catch(err => console.error('[GSheet sync exception]', err.message));
+  }
 
   res.json({
     score: finalScore,
