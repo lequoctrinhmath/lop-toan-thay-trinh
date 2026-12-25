@@ -4,6 +4,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ADMIN_PASS = process.env.ADMIN_PASS || 'admin123'; // đổi bằng: ADMIN_PASS=xxx node server.js
+const PDF_PASS = process.env.PDF_PASS || 't3'; // mật khẩu cho học sinh tải PDF kết quả (đổi bằng env PDF_PASS)
 const EXAM = 'exam.json', RESULTS = 'results.json', GSHEET_CONFIG = 'gsheet_config.json';
 const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f)); } catch { return d; } };
 const write = (f, v) => fs.writeFileSync(f, JSON.stringify(v, null, 1));
@@ -130,6 +131,14 @@ const up = multer({ limits: { fileSize: 20e6 } });
 
 const needAdmin = (req, res, next) =>
   req.get('x-admin') === ADMIN_PASS ? next() : res.status(401).json({ error: 'Sai mật khẩu giáo viên' });
+
+app.post('/api/verify-pdf-pass', (req, res) => {
+  const pass = String((req.body && req.body.password) || '').trim();
+  if (pass === PDF_PASS) {
+    return res.json({ ok: true });
+  }
+  return res.status(401).json({ error: 'Mật khẩu tải PDF không đúng! Em hãy liên hệ Thầy Trịnh để nhận mật khẩu nhé.' });
+});
 
 app.post('/api/upload', needAdmin, up.single('pdf'), async (req, res) => {
   try {
