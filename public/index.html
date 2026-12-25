@@ -783,6 +783,62 @@ input:focus {
   gap: 4px;
   color: #475569;
 }
+.quiz-topbar.collapsed .topbar-collapsible {
+  display: none !important;
+}
+.single-nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: #ffffff;
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+}
+.single-nav-btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  background: #f8fafc;
+  color: #1e293b;
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.single-nav-btn:hover:not(:disabled) {
+  background: #eff6ff;
+  border-color: #93c5fd;
+  color: var(--primary);
+}
+.single-nav-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.single-nav-btn.primary {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+.jump-bubble.current-focus {
+  outline: 2.5px solid var(--primary);
+  outline-offset: 1px;
+}
+@media (max-width: 640px) {
+  .container { padding: 10px; }
+  .brand-header { padding: 18px 14px 20px; border-radius: 16px; }
+  .quiz-topbar { top: 4px; padding: 8px 12px; margin-bottom: 12px; border-radius: 12px; }
+  .topbar-meta { margin-bottom: 6px; font-size: 0.84rem; gap: 5px; }
+  .q-card { padding: 15px 13px; margin: 12px 0; border-radius: 14px; }
+  .q-title { font-size: 1rem; margin-bottom: 12px; line-height: 1.55; }
+  .q-fig-wrap { padding: 8px 6px; margin: 8px 0 12px; }
+  .option-label { padding: 10px 12px; border-radius: 11px; }
+  .options-list { gap: 8px; }
+  .tf-row { padding: 10px 12px; }
+}
 
 /* Progress bar */
 .progress-wrap {
@@ -1210,6 +1266,17 @@ th, td { border-bottom: 1px solid var(--border); padding: 10px 8px; text-align: 
 th { background: #f8fafc; font-weight: 700; }
 
 .hide { display: none !important; }
+@media print {
+  body { background: #ffffff !important; color: #000000 !important; }
+  .brand-header, .quiz-topbar, .floating-zalo, .site-footer, #catalogSection, #login, #adminBox, #khoDeModal, .btn, button, .single-nav-bar {
+    display: none !important;
+  }
+  .container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+  .result-card { box-shadow: none !important; border: 1.5px solid #cbd5e1 !important; padding: 16px !important; margin-bottom: 14px !important; page-break-after: avoid; }
+  .score-circle { width: 88px !important; height: 88px !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .q-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; page-break-inside: avoid; break-inside: avoid; margin: 10px 0 !important; padding: 14px !important; }
+  .why-box, .option-label.ok, .option-label.bad { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
 </style>
 </head>
 <body>
@@ -1381,13 +1448,19 @@ th { background: #f8fafc; font-weight: 700; }
 
   <!-- 3. Quiz Interface -->
   <div id="quizContainer" class="hide">
-    <div class="quiz-topbar">
+    <div class="quiz-topbar" id="quizTopbar">
       <div class="topbar-meta">
         <button class="btn-back-catalog" onclick="confirmExitQuiz()">
           ← Đổi đề
         </button>
         <span class="student-tag">👤 <span id="tagStudent">Học sinh</span></span>
-        <div style="display:flex; align-items:center; gap:8px;">
+        <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+          <button type="button" class="sound-toggle-btn" id="viewModeBtn" onclick="toggleViewMode()" title="Chuyển giữa xem tất cả câu hoặc từng câu một">
+            <span id="viewModeIcon">🎯</span> <span id="viewModeTxt">Từng câu</span>
+          </button>
+          <button type="button" class="sound-toggle-btn" id="collapseTopbarBtn" onclick="toggleTopbarCollapse()" title="Thu gọn thanh trên để xem câu hỏi rộng hơn">
+            <span id="collapseTopbarTxt">🔼 Thu gọn</span>
+          </button>
           <button class="sound-toggle-btn" onclick="toggleSound()">
             <span id="soundIcon">🔊</span> <span id="soundTxt">Âm thanh</span>
           </button>
@@ -1396,7 +1469,7 @@ th { background: #f8fafc; font-weight: 700; }
       </div>
 
       <!-- Specific Exam Title inside Quiz -->
-      <div style="margin: 6px 0 8px;">
+      <div class="topbar-collapsible" style="margin: 6px 0 8px;">
         <h2 id="quizActiveTitle" style="font-size: 1.15rem; color:#1e3a8a; font-weight:800; line-height:1.4;"></h2>
       </div>
 
@@ -1405,9 +1478,9 @@ th { background: #f8fafc; font-weight: 700; }
       </div>
       <div style="display: flex; justify-content: space-between; align-items:center; font-size: 0.84rem; color: #64748b; margin-bottom: 6px; flex-wrap:wrap; gap:4px;">
         <span id="progressTxt" style="font-weight:700; color:#1e293b;">Đã làm: 0 câu (0%)</span>
-        <span id="motivateText" class="motivation-bar">🔥 Cố gắng lên nào! Hãy đọc kĩ từng câu nhé!</span>
+        <span id="motivateText" class="motivation-bar topbar-collapsible">🔥 Cố gắng lên nào! Hãy đọc kĩ từng câu nhé!</span>
       </div>
-      <div id="jumpBubbles" class="jump-bubbles"></div>
+      <div id="jumpBubbles" class="jump-bubbles topbar-collapsible"></div>
     </div>
 
     <form id="quiz" onsubmit="return submitQuiz(event)"></form>
@@ -1528,6 +1601,10 @@ let quizQuestionOrder = null;
 let quizOptOrderMap = null;
 let soundEnabled = true;
 let isSubmitting = false;
+let isQuizSubmitted = false;
+let singleQuestionMode = false;
+let activeQuestionIndex = 0;
+let currentOrderedQuestions = [];
 let currentGradeFilter = 'all';
 let currentCategoryFilter = 'all';
 let currentSearchQuery = '';
@@ -1739,6 +1816,74 @@ function discardDraftFromLogin() {
   if (!selectedExamId) return;
   clearDraft(selectedExamId);
   updateDraftNotice(selectedExamId);
+}
+
+function toggleTopbarCollapse() {
+  const bar = $('quizTopbar');
+  if (!bar) return;
+  const collapsed = bar.classList.toggle('collapsed');
+  const txt = $('collapseTopbarTxt');
+  if (txt) txt.textContent = collapsed ? '🔽 Mở rộng' : '🔼 Thu gọn';
+}
+
+function toggleViewMode() {
+  if (isQuizSubmitted) return;
+  singleQuestionMode = !singleQuestionMode;
+  applyViewMode();
+}
+
+function goToQuestionIndex(idx) {
+  if (!currentOrderedQuestions.length) return;
+  activeQuestionIndex = Math.max(0, Math.min(idx, currentOrderedQuestions.length - 1));
+  applyViewMode();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function onJumpBubbleClick(qN, idx) {
+  if (singleQuestionMode && !isQuizSubmitted) {
+    goToQuestionIndex(idx);
+    return false;
+  }
+  return true;
+}
+
+function applyViewMode() {
+  const btnIcon = $('viewModeIcon');
+  const btnTxt = $('viewModeTxt');
+  if (btnIcon) btnIcon.textContent = singleQuestionMode ? '📄' : '🎯';
+  if (btnTxt) btnTxt.textContent = singleQuestionMode ? 'Tất cả câu' : 'Từng câu';
+
+  const navBar = $('singleNavBar');
+  const submitBtn = $('quizSubmitBtn');
+
+  currentOrderedQuestions.forEach((q, idx) => {
+    const card = $(`card-q-${q.n}`);
+    const bubble = $(`bubble-${q.n}`);
+    if (card) {
+      if (singleQuestionMode && !isQuizSubmitted) {
+        card.classList.toggle('hide', idx !== activeQuestionIndex);
+      } else {
+        card.classList.remove('hide');
+      }
+    }
+    if (bubble) {
+      bubble.classList.toggle('current-focus', singleQuestionMode && !isQuizSubmitted && idx === activeQuestionIndex);
+    }
+  });
+
+  if (navBar) {
+    if (singleQuestionMode && !isQuizSubmitted && currentOrderedQuestions.length > 0) {
+      navBar.classList.remove('hide');
+      $('prevQBtn').disabled = activeQuestionIndex === 0;
+      $('nextQBtn').classList.toggle('hide', activeQuestionIndex >= currentOrderedQuestions.length - 1);
+      $('singlePosLabel').textContent = `Câu ${activeQuestionIndex + 1} / ${currentOrderedQuestions.length}`;
+    } else {
+      navBar.classList.add('hide');
+    }
+  }
+  if (submitBtn) {
+    submitBtn.style.marginTop = (singleQuestionMode && !isQuizSubmitted) ? '14px' : '26px';
+  }
 }
 
 // Load All Exams on startup
@@ -2123,6 +2268,8 @@ async function start(isAutoResume = false) {
   
   who = { name, cls };
   isSubmitting = false;
+  isQuizSubmitted = false;
+  activeQuestionIndex = 0;
   writeStorage(STUDENT_INFO_KEY, who);
   $('tagStudent').textContent = `${name} (${cls})`;
   $('quizActiveTitle').textContent = `🎯 ${currentExamData.title}`;
@@ -2164,14 +2311,21 @@ async function start(isAutoResume = false) {
     if (mapped.length === currentExamData.questions.length) orderedQuestions = mapped;
   }
   
+  currentOrderedQuestions = orderedQuestions;
+
   // Render Jump bubbles
   $('jumpBubbles').innerHTML = orderedQuestions.map((q, idx) => 
-    `<a href="#card-q-${q.n}" id="bubble-${q.n}" class="jump-bubble" title="Câu ${idx + 1}">${idx + 1}</a>`
+    `<a href="#card-q-${q.n}" id="bubble-${q.n}" class="jump-bubble" title="Câu ${idx + 1}" onclick="return onJumpBubbleClick(${q.n}, ${idx})">${idx + 1}</a>`
   ).join('');
 
   // Render Questions
   $('quiz').innerHTML = orderedQuestions.map((q, idx) => renderQuestionHtml(q, idx + 1, orderedQuestions.length, quizOptOrderMap ? quizOptOrderMap[q.n] : null)).join('') + `
-    <button class="btn btn-primary" style="margin-top: 26px; padding: 18px; font-size: 1.2rem;">
+    <div id="singleNavBar" class="single-nav-bar hide">
+      <button type="button" id="prevQBtn" class="single-nav-btn" onclick="goToQuestionIndex(activeQuestionIndex - 1)">⬅ Câu trước</button>
+      <span id="singlePosLabel" style="font-weight:800; color:#1e3a8a; font-size:0.95rem;"></span>
+      <button type="button" id="nextQBtn" class="single-nav-btn primary" onclick="goToQuestionIndex(activeQuestionIndex + 1)">Câu sau ➡</button>
+    </div>
+    <button id="quizSubmitBtn" class="btn btn-primary" style="margin-top: 26px; padding: 18px; font-size: 1.2rem;">
       <span>📥 NỘP BÀI THI</span>
     </button>
   `;
@@ -2184,6 +2338,7 @@ async function start(isAutoResume = false) {
   renderMath($('quiz'));
 
   $('quizContainer').classList.remove('hide');
+  applyViewMode();
   startTimer(draft && draft.secondsElapsed ? draft.secondsElapsed : 0);
   updateProgress();
   saveDraft();
@@ -2339,9 +2494,12 @@ async function submitQuiz(ev, isAutoSubmit = false) {
     // Render KaTeX for review boxes
     renderMath($('quiz'));
 
-    // Disable all inputs & remove submit button
+    // Disable all inputs & remove submit/nav buttons, show all questions for review
+    isQuizSubmitted = true;
+    applyViewMode();
     document.querySelectorAll('#quiz input').forEach(i => i.disabled = true);
-    $('quiz').querySelector('button').remove();
+    const sBtn = $('quizSubmitBtn') || $('quiz').querySelector('button[type="submit"], button.btn-primary');
+    if (sBtn) sBtn.remove();
 
     // Feedback logic based on percentage
     const pct = (r.score / r.total) * 10;
@@ -2390,6 +2548,9 @@ async function submitQuiz(ev, isAutoSubmit = false) {
         <a href="#card-q-1" class="btn btn-primary" style="text-decoration:none; display:inline-flex; width:auto; padding: 13px 26px;">
           📖 Xem Lời Giải Chi Tiết
         </a>
+        <button type="button" onclick="exportResultPDF()" class="btn" style="width:auto; padding: 13px 24px; background:#0f766e; color:#ffffff;">
+          📄 Tải PDF Kết Quả
+        </button>
         <button onclick="backToCatalog()" class="btn btn-secondary" style="width:auto; padding: 13px 26px;">
           🔄 Chọn Làm Bài Thi Khác
         </button>
@@ -2411,6 +2572,28 @@ async function submitQuiz(ev, isAutoSubmit = false) {
 }
 
 const toggleAdmin = () => $('adminBox').classList.toggle('hide');
+
+async function exportResultPDF() {
+  const pwd = prompt('Nhập mật khẩu tải PDF do Thầy Trịnh cung cấp:');
+  if (pwd === null) return;
+  try {
+    await api('/api/verify-pdf-pass', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ password: pwd.trim() })
+    });
+  } catch (e) {
+    alert('✘ ' + e.message);
+    return;
+  }
+
+  const prevTitle = document.title;
+  const examName = (currentExamData && currentExamData.title) ? currentExamData.title : 'Ket-qua-bai-thi';
+  const studentName = (who && who.name) ? `${who.name}-${who.cls || ''}` : '';
+  document.title = studentName ? `${examName} - ${studentName}` : examName;
+  window.print();
+  setTimeout(() => { document.title = prevTitle; }, 1000);
+}
 const H = () => ({ 'x-admin': $('pass').value });
 
 async function upload() {
