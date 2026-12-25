@@ -1138,6 +1138,11 @@ input:focus {
   color: #78350f;
   line-height: 1.55;
 }
+.why-content {
+  white-space: pre-line;
+  line-height: 1.75;
+  margin-top: 6px;
+}
 
 /* Result Modal / Card */
 .result-card {
@@ -1554,6 +1559,7 @@ const api = async (url, opt) => {
 };
 
 const esc = s => (s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const formatWhy = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 
 // Load All Exams on startup
 async function initCatalog() {
@@ -1863,7 +1869,7 @@ function renderQuestionHtml(q, total) {
         <div class="q-badge">Câu ${q.n} / ${total}</div>
         ${typeBadge}
       </div>
-      <div class="q-title">${esc(q.q)}</div>
+      <div class="q-title">${formatWhy(q.q)}</div>
       ${q.svg ? `<div class="q-fig-wrap">${q.svg}</div>` : ''}
       ${bodyHtml}
     </div>
@@ -1997,7 +2003,7 @@ async function submitQuiz(ev) {
           <div style="font-weight: 700; margin-bottom: 6px; color: ${item.isCorrect ? '#065f46' : '#991b1b'}">
             ${item.isCorrect ? '✔ Toàn bộ các ý đều chính xác!' : `⚡ Kết quả câu: Đúng ${item.itemResults ? item.itemResults.filter(i => i.isCorrect).length : 0}/${item.itemResults ? item.itemResults.length : 4} ý`}
           </div>
-          ${item.why ? `<div><b>💡 Hướng dẫn giải chi tiết:</b> ${esc(item.why)}</div>` : ''}
+          ${item.why ? `<div class="why-content"><b>💡 Hướng dẫn giải chi tiết:</b>\n${formatWhy(item.why)}</div>` : ''}
         `;
         qCard.appendChild(whyDiv);
 
@@ -2014,7 +2020,7 @@ async function submitQuiz(ev) {
           <div style="font-weight: 700; margin-bottom: 6px; color: ${item.isCorrect ? '#065f46' : '#991b1b'}">
             ${item.isCorrect ? '✔ Đáp số chính xác!' : '✘ Đáp số chưa chính xác!'} (Đáp số của em: <b>${esc(item.userChoice || 'Chưa nhập')}</b> | Đáp số chuẩn: <b>${esc(item.a)}</b>)
           </div>
-          ${item.why ? `<div><b>💡 Hướng dẫn giải chi tiết:</b> ${esc(item.why)}</div>` : ''}
+          ${item.why ? `<div class="why-content"><b>💡 Hướng dẫn giải chi tiết:</b>\n${formatWhy(item.why)}</div>` : ''}
         `;
         qCard.appendChild(whyDiv);
 
@@ -2025,7 +2031,7 @@ async function submitQuiz(ev) {
           <div style="font-weight: 700; margin-bottom: 6px; color: #047857">
             📝 Câu tự luận (Không tính vào điểm trắc nghiệm)
           </div>
-          ${item.why ? `<div><b>💡 Hướng dẫn giải chi tiết:</b> ${esc(item.why)}</div>` : '<div><i>Chưa có hướng dẫn giải chi tiết cho câu này.</i></div>'}
+          ${item.why ? `<div class="why-content"><b>💡 Hướng dẫn giải chi tiết:</b>\n${formatWhy(item.why)}</div>` : '<div><i>Chưa có hướng dẫn giải chi tiết cho câu này.</i></div>'}
         `;
         qCard.appendChild(whyDiv);
 
@@ -2045,7 +2051,7 @@ async function submitQuiz(ev) {
           <div style="font-weight: 700; margin-bottom: 6px; color: ${item.isCorrect ? '#065f46' : '#991b1b'}">
             ${item.isCorrect ? '✔ Làm đúng!' : '✘ Làm chưa đúng!'} (Đáp án của em: <b>${userChoice}</b> | Đáp án chuẩn: <b>${esc(item.a)}</b>)
           </div>
-          ${item.why ? `<div><b>💡 Hướng dẫn giải chi tiết:</b> ${esc(item.why)}</div>` : ''}
+          ${item.why ? `<div class="why-content"><b>💡 Hướng dẫn giải chi tiết:</b>\n${formatWhy(item.why)}</div>` : ''}
         `;
         qCard.appendChild(whyDiv);
       }
