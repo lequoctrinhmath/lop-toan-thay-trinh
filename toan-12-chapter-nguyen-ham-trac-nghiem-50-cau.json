@@ -1,0 +1,660 @@
+{
+ "id": "toan-12-chapter-nguyen-ham-trac-nghiem-50-cau",
+ "grade": 12,
+ "gradeName": "Khối 12",
+ "category": "chapter",
+ "title": "Trắc nghiệm Nguyên hàm – Toán 12",
+ "description": "50 câu trắc nghiệm nhiều lựa chọn (xem lời giải sau khi nộp bài)",
+ "questions": [
+  {
+   "n": 1,
+   "type": "mc",
+   "q": "Các mệnh đề sau, mệnh đề nào sai?",
+   "opts": [
+    "$\\displaystyle\\int f'(x)dx=f(x)+C$, với $f(x)$ có đạo hàm trên $\\mathbb{R}$.",
+    "$\\displaystyle\\int kf(x)dx=k\\int f(x)dx$, với $k$ là hằng số bất kì và $f(x)$ có đạo hàm trên $\\mathbb{R}$.",
+    "$\\displaystyle\\int [f(x)+g(x)]dx=\\int f(x)dx+\\int g(x)dx$, với $f(x)$ và $g(x)$ có đạo hàm trên $\\mathbb{R}$.",
+    "$\\displaystyle\\int [f(x)-g(x)]dx=\\int f(x)dx-\\int g(x)dx$, với $f(x)$ và $g(x)$ có đạo hàm trên $\\mathbb{R}$."
+   ],
+   "a": "B",
+   "why": "Tính chất $\\displaystyle\\int kf(x)dx=k\\int f(x)dx$ chỉ đúng khi $k\\neq 0$. Với $k=0$, vế trái bằng $C$ còn vế phải bằng $0$."
+  },
+  {
+   "n": 2,
+   "type": "mc",
+   "q": "Các mệnh đề sau, mệnh đề nào sai?",
+   "opts": [
+    "$\\displaystyle\\int kf(t)dt=k\\int f(t)dt$, với $k$ là hằng số khác $0$ và $f(t)$ có đạo hàm trên $\\mathbb{R}$.",
+    "$\\displaystyle\\int [f(u)+g(u)]du=\\int f(u)du+\\int g(u)du$, với $f(u)$ và $g(u)$ có đạo hàm trên $\\mathbb{R}$.",
+    "$\\displaystyle\\int [f(x+1)-g(x+1)]d(x+1)=\\int f(x+1)d(x+1)-\\int g(x+1)d(x+1)$, với $f(x+1)$ và $g(x+1)$ có đạo hàm trên $\\mathbb{R}$.",
+    "$\\displaystyle\\int f(x).g(x)dx=\\int f(x)dx.\\int g(x)dx$, với $f(x)$ và $g(x)$ có đạo hàm trên $\\mathbb{R}$."
+   ],
+   "a": "D",
+   "why": "Nguyên hàm không có tính chất tách tích: nguyên hàm của một tích nói chung khác tích các nguyên hàm."
+  },
+  {
+   "n": 3,
+   "type": "mc",
+   "q": "Cho hàm số $F(x)$ là một nguyên hàm của hàm số $f(x)$ với $f(x)$ có đạo hàm trên $\\mathbb{R}$. Các mệnh đề sau, mệnh đề nào sai?",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=F(x)+C$.",
+    "$\\left(\\displaystyle\\int f(x)dx\\right)'=f(x)$.",
+    "$\\left(\\displaystyle\\int f(x)dx\\right)'=f'(x)$.",
+    "$\\left(\\displaystyle\\int f(x)dx\\right)'=F'(x)$."
+   ],
+   "a": "C",
+   "why": "Ta có $\\left(\\displaystyle\\int f(x)dx\\right)'=(F(x)+C)'=F'(x)=f(x)$, không phải $f'(x)$."
+  },
+  {
+   "n": 4,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=2x+6$ là",
+   "opts": [
+    "$x^2+C$.",
+    "$x^2+6x+C$.",
+    "$2x^2+C$.",
+    "$2x^2+6x+C$."
+   ],
+   "a": "B",
+   "why": "$\\displaystyle\\int (2x+6)dx=x^2+6x+C$."
+  },
+  {
+   "n": 5,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=2x+4$ là",
+   "opts": [
+    "$2x^2+4x+C$.",
+    "$x^2+4x+C$.",
+    "$x^2+C$.",
+    "$2x^2+C$."
+   ],
+   "a": "B",
+   "why": "$\\displaystyle\\int (2x+4)dx=x^2+4x+C$."
+  },
+  {
+   "n": 6,
+   "type": "mc",
+   "q": "$\\displaystyle\\int x^2dx$ bằng",
+   "opts": [
+    "$2x+C$.",
+    "$\\dfrac{1}{3}x^3+C$.",
+    "$x^3+C$.",
+    "$3x^3+C$."
+   ],
+   "a": "B",
+   "why": "Áp dụng $\\displaystyle\\int x^n dx=\\dfrac{x^{n+1}}{n+1}+C$ với $n=2$."
+  },
+  {
+   "n": 7,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=3x^2+1$ là",
+   "opts": [
+    "$x^3+C$.",
+    "$\\dfrac{x^3}{3}+x+C$.",
+    "$6x+C$.",
+    "$x^3+x+C$."
+   ],
+   "a": "D",
+   "why": "$\\displaystyle\\int (3x^2+1)dx=x^3+x+C$."
+  },
+  {
+   "n": 8,
+   "type": "mc",
+   "q": "Cho hàm số $f(x)=x^2+4$. Mệnh đề nào sau đây đúng?",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=2x+C$.",
+    "$\\displaystyle\\int f(x)dx=x^2+4x+C$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}+4x+C$.",
+    "$\\displaystyle\\int f(x)dx=x^3+4x+C$."
+   ],
+   "a": "C",
+   "why": "$\\displaystyle\\int (x^2+4)dx=\\dfrac{x^3}{3}+4x+C$."
+  },
+  {
+   "n": 9,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=x^2-2$ là",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=2x+C$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}-2x+C$.",
+    "$\\displaystyle\\int f(x)dx=x^2-2x+C$.",
+    "$\\displaystyle\\int f(x)dx=x^3-2x+C$."
+   ],
+   "a": "B",
+   "why": "$\\displaystyle\\int (x^2-2)dx=\\dfrac{x^3}{3}-2x+C$."
+  },
+  {
+   "n": 10,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=x^3+x$ là",
+   "opts": [
+    "$\\dfrac{1}{4}x^4+\\dfrac{1}{2}x^2+C$.",
+    "$3x^2+1+C$.",
+    "$x^3+x+C$.",
+    "$x^4+x^2+C$."
+   ],
+   "a": "A",
+   "why": "$\\displaystyle\\int (x^3+x)dx=\\dfrac{x^4}{4}+\\dfrac{x^2}{2}+C$."
+  },
+  {
+   "n": 11,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=4x^3-2026$ là",
+   "opts": [
+    "$x^4-2026x+C$.",
+    "$4x^3-2026x+C$.",
+    "$12x^3+C$.",
+    "$x^4+C$."
+   ],
+   "a": "A",
+   "why": "$\\displaystyle\\int (4x^3-2026)dx=x^4-2026x+C$."
+  },
+  {
+   "n": 12,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=x^4+x^2$ là",
+   "opts": [
+    "$\\dfrac{1}{5}x^5+\\dfrac{1}{3}x^3+C$.",
+    "$x^4+x^2+C$.",
+    "$x^5+x^3+C$.",
+    "$4x^3+2x+C$."
+   ],
+   "a": "A",
+   "why": "$\\displaystyle\\int (x^4+x^2)dx=\\dfrac{x^5}{5}+\\dfrac{x^3}{3}+C$."
+  },
+  {
+   "n": 13,
+   "type": "mc",
+   "q": "Cho hàm số $f(x)=3x^2+2x$. Trong các hàm số dưới đây, hàm số nào là một nguyên hàm của $f(x)$ trên $\\mathbb{R}$?",
+   "opts": [
+    "$F_1(x)=x^3+x^2-4$.",
+    "$F_2(x)=\\dfrac{x^3}{3}+\\dfrac{x^2}{2}$.",
+    "$F_3(x)=x^3-x^2+1$.",
+    "$F_4(x)=3x^3+x^2$."
+   ],
+   "a": "A",
+   "why": "$F_1'(x)=3x^2+2x=f(x)$."
+  },
+  {
+   "n": 14,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=\\dfrac{1}{3}x^3-2x^2+x-2027$ là",
+   "opts": [
+    "$\\dfrac{1}{12}x^4-\\dfrac{2}{3}x^3+\\dfrac{x^2}{2}+C$.",
+    "$\\dfrac{1}{9}x^4-\\dfrac{2}{3}x^3+\\dfrac{x^2}{2}-2027x+C$.",
+    "$\\dfrac{1}{12}x^4-\\dfrac{2}{3}x^3+\\dfrac{x^2}{2}-2027x+C$.",
+    "$\\dfrac{1}{9}x^4+\\dfrac{2}{3}x^3-\\dfrac{x^2}{2}-2027x+C$."
+   ],
+   "a": "C",
+   "why": "Lấy nguyên hàm từng số hạng: $\\dfrac{1}{3}\\cdot\\dfrac{x^4}{4}-2\\cdot\\dfrac{x^3}{3}+\\dfrac{x^2}{2}-2027x+C$."
+  },
+  {
+   "n": 15,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=5x^4-8x^3-6x$ là",
+   "opts": [
+    "$F(x)=x^5-2x^4-3x^2+C$.",
+    "$F(x)=x^5-x^4-x^2+C$.",
+    "$F(x)=x^5-4x^4-2x^2+C$.",
+    "$F(x)=x^5+2x^4-3x^2+C$."
+   ],
+   "a": "A",
+   "why": "$\\displaystyle\\int (5x^4-8x^3-6x)dx=x^5-2x^4-3x^2+C$."
+  },
+  {
+   "n": 16,
+   "type": "mc",
+   "q": "Cho hàm số $f(x)=x-\\dfrac{1}{\\sqrt{x}}$. Trong các hàm số dưới đây, hàm số nào là một nguyên hàm của $f(x)$ trên $(0;+\\infty)$?",
+   "opts": [
+    "$F_1(x)=\\dfrac{x^2}{2}+\\sqrt{x}$.",
+    "$F_2(x)=\\dfrac{x^2}{2}-\\sqrt{x}$.",
+    "$F_3(x)=\\dfrac{x^2}{2}+2\\sqrt{x}$.",
+    "$F_4(x)=\\dfrac{x^2}{2}-2\\sqrt{x}$."
+   ],
+   "a": "D",
+   "why": "Vì $\\displaystyle\\int \\dfrac{1}{\\sqrt{x}}dx=2\\sqrt{x}+C$ nên một nguyên hàm là $\\dfrac{x^2}{2}-2\\sqrt{x}$."
+  },
+  {
+   "n": 17,
+   "type": "mc",
+   "q": "Cho hàm số $f(x)=3+\\dfrac{1}{x}$. Trong các hàm số dưới đây, hàm số nào là một nguyên hàm của $f(x)$ trên $(0;+\\infty)$?",
+   "opts": [
+    "$F_1(x)=3x-\\dfrac{1}{x^2}$.",
+    "$F_2(x)=3x+\\ln x$.",
+    "$F_3(x)=3x+\\dfrac{1}{x^2}$.",
+    "$F_4(x)=3x-\\ln x$."
+   ],
+   "a": "B",
+   "why": "$F_2'(x)=3+\\dfrac{1}{x}=f(x)$."
+  },
+  {
+   "n": 18,
+   "type": "mc",
+   "q": "Tìm $\\displaystyle\\int \\left(x^2+\\dfrac{3}{x}-2\\sqrt{x}\\right)dx$.",
+   "opts": [
+    "$\\dfrac{x^3}{3}+3\\ln|x|+\\dfrac{4}{3}\\sqrt{x^3}+C$.",
+    "$\\dfrac{x^3}{3}+3\\ln|x|-\\dfrac{4}{3}\\sqrt{x^3}+C$.",
+    "$\\dfrac{x^3}{3}+3\\ln x-\\dfrac{4}{3}\\sqrt{x^3}$.",
+    "$\\dfrac{x^3}{3}-3\\ln|x|-\\dfrac{4}{3}\\sqrt{x^3}+C$."
+   ],
+   "a": "B",
+   "why": "Ta có $\\displaystyle\\int 2\\sqrt{x}\\,dx=\\dfrac{4}{3}\\sqrt{x^3}+C$, nên kết quả là $\\dfrac{x^3}{3}+3\\ln|x|-\\dfrac{4}{3}\\sqrt{x^3}+C$."
+  },
+  {
+   "n": 19,
+   "type": "mc",
+   "q": "Họ nguyên hàm của hàm số $f(x)=3\\sqrt{x}+x^{2027}$ là",
+   "opts": [
+    "$3\\sqrt{x}+\\dfrac{x^{2028}}{2028}+C$.",
+    "$2x\\sqrt{x}+\\dfrac{x^{2028}}{2028}+C$.",
+    "$2x\\sqrt{x}+\\dfrac{x^{2027}}{2027}+C$.",
+    "$2x\\sqrt{x}+\\dfrac{x^{2028}}{2027}+C$."
+   ],
+   "a": "B",
+   "why": "$\\displaystyle\\int 3\\sqrt{x}\\,dx=2x\\sqrt{x}+C$ và $\\displaystyle\\int x^{2027}dx=\\dfrac{x^{2028}}{2028}+C$."
+  },
+  {
+   "n": 20,
+   "type": "mc",
+   "q": "Biết $F(x)=x^3+\\dfrac{1}{x}+1$ là một nguyên hàm của hàm số $f(x)$ trên miền $(0;+\\infty)$. Khẳng định nào sau đây là đúng?",
+   "opts": [
+    "$f(x)=\\dfrac{1}{4}x^4+\\ln x$.",
+    "$f(x)=3x^2-\\dfrac{1}{x^2}$.",
+    "$f(x)=3x^2+\\dfrac{1}{x^2}$.",
+    "$f(x)=\\dfrac{1}{4}x^4+\\ln x+x+C$."
+   ],
+   "a": "B",
+   "why": "$f(x)=F'(x)=3x^2-\\dfrac{1}{x^2}$."
+  },
+  {
+   "n": 21,
+   "type": "mc",
+   "q": "Biết $\\displaystyle\\int \\left(\\dfrac{1}{2x}+x^5\\right)dx=a\\ln|x|+bx^6+C$ với $a,b\\in\\mathbb{Q}$, $C\\in\\mathbb{R}$. Tính $a^2+b$.",
+   "opts": [
+    "$\\dfrac{5}{12}$.",
+    "$9$.",
+    "$\\dfrac{7}{13}$.",
+    "$\\dfrac{7}{6}$."
+   ],
+   "a": "A",
+   "why": "Ta có $a=\\dfrac{1}{2}$, $b=\\dfrac{1}{6}$ nên $a^2+b=\\dfrac{1}{4}+\\dfrac{1}{6}=\\dfrac{5}{12}$."
+  },
+  {
+   "n": 22,
+   "type": "mc",
+   "q": "Hàm số nào trong các hàm số sau đây không là nguyên hàm của hàm số $y=x^{2026}$?",
+   "opts": [
+    "$\\dfrac{x^{2027}}{2027}+2028$.",
+    "$\\dfrac{x^{2027}}{2027}$.",
+    "$y=2027x^{2026}$.",
+    "$\\dfrac{x^{2027}}{2027}-2026$."
+   ],
+   "a": "C",
+   "why": "Các nguyên hàm có dạng $\\dfrac{x^{2027}}{2027}+C$. Hàm số $2027x^{2026}$ không có dạng này."
+  },
+  {
+   "n": 23,
+   "type": "mc",
+   "q": "Họ nguyên hàm của hàm số $f(x)=(x+1)(x+2)$ là",
+   "opts": [
+    "$2x+3+C$.",
+    "$\\dfrac{x^3}{3}-\\dfrac{2}{3}x^2+2x+C$.",
+    "$\\dfrac{x^3}{3}+\\dfrac{2}{3}x^2+2x+C$.",
+    "$\\dfrac{x^3}{3}+\\dfrac{3}{2}x^2+2x+C$."
+   ],
+   "a": "D",
+   "why": "$f(x)=x^2+3x+2$ nên nguyên hàm là $\\dfrac{x^3}{3}+\\dfrac{3}{2}x^2+2x+C$."
+  },
+  {
+   "n": 24,
+   "type": "mc",
+   "q": "Tìm nguyên hàm $F(x)$ của hàm số $f(x)=(x+1)(x+2)(x+3)$.",
+   "opts": [
+    "$F(x)=\\dfrac{x^4}{4}-6x^3+\\dfrac{11}{2}x^2-6x+C$.",
+    "$F(x)=x^4+6x^3+11x^2+6x+C$.",
+    "$F(x)=\\dfrac{x^4}{4}+2x^3+\\dfrac{11}{2}x^2+6x+C$.",
+    "$F(x)=x^3+6x^2+11x^2+6x+C$."
+   ],
+   "a": "C",
+   "why": "$f(x)=x^3+6x^2+11x+6$, lấy nguyên hàm từng số hạng được $\\dfrac{x^4}{4}+2x^3+\\dfrac{11}{2}x^2+6x+C$."
+  },
+  {
+   "n": 25,
+   "type": "mc",
+   "q": "Họ các nguyên hàm của hàm số $y=x(x+1)^5$ là",
+   "opts": [
+    "$\\dfrac{(x+1)^7}{7}+\\dfrac{(x+1)^6}{6}+C$.",
+    "$6(x+1)^5+5(x+1)^4+C$.",
+    "$6(x+1)^5-5(x+1)^4+C$.",
+    "$\\dfrac{(x+1)^7}{7}-\\dfrac{(x+1)^6}{6}+C$."
+   ],
+   "a": "D",
+   "why": "Viết $x(x+1)^5=(x+1)^6-(x+1)^5$, lấy nguyên hàm được $\\dfrac{(x+1)^7}{7}-\\dfrac{(x+1)^6}{6}+C$."
+  },
+  {
+   "n": 26,
+   "type": "mc",
+   "q": "Tìm nguyên hàm của hàm số $f(x)=(5x+3)^5$.",
+   "opts": [
+    "$(5x+3)^6+C$.",
+    "$(5x+3)^4+C$.",
+    "$\\dfrac{(5x+3)^6}{30}+C$.",
+    "$\\dfrac{(5x+3)^4}{30}+C$."
+   ],
+   "a": "C",
+   "why": "$\\displaystyle\\int (5x+3)^5dx=\\dfrac{1}{5}\\cdot\\dfrac{(5x+3)^6}{6}+C=\\dfrac{(5x+3)^6}{30}+C$."
+  },
+  {
+   "n": 27,
+   "type": "mc",
+   "q": "Tìm nguyên hàm của hàm số $f(x)=x^2+\\dfrac{2}{x^2}$.",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}+\\dfrac{1}{x}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}-\\dfrac{2}{x}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}-\\dfrac{1}{x}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}+\\dfrac{2}{x}+C$."
+   ],
+   "a": "B",
+   "why": "Vì $\\displaystyle\\int \\dfrac{2}{x^2}dx=-\\dfrac{2}{x}+C$ nên $\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}-\\dfrac{2}{x}+C$."
+  },
+  {
+   "n": 28,
+   "type": "mc",
+   "q": "Trên khoảng $(0;+\\infty)$, cho hàm số $f(x)=x^{\\frac{3}{2}}$. Mệnh đề nào sau đây đúng?",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=\\dfrac{3}{2}x^{\\frac{1}{2}}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\displaystyle\\int \\sqrt[3]{x^2}dx$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{2}{5}x^{\\frac{5}{2}}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{2}{3}x^{\\frac{1}{2}}+C$."
+   ],
+   "a": "C",
+   "why": "$\\displaystyle\\int x^{\\frac{3}{2}}dx=\\dfrac{2}{5}x^{\\frac{5}{2}}+C$."
+  },
+  {
+   "n": 29,
+   "type": "mc",
+   "q": "Tìm nguyên hàm của hàm số $f(x)=x^{\\sqrt{2026}}$.",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=\\dfrac{1}{\\sqrt{2026}-1}x^{\\sqrt{2026}-1}+C$.",
+    "$\\displaystyle\\int f(x)dx=x^{\\sqrt{2026}+1}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\sqrt{2026}x^{\\sqrt{2026}-1}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{1}{\\sqrt{2026}+1}x^{\\sqrt{2026}+1}+C$."
+   ],
+   "a": "D",
+   "why": "Áp dụng $\\displaystyle\\int x^{\\alpha}dx=\\dfrac{x^{\\alpha+1}}{\\alpha+1}+C$ với $\\alpha=\\sqrt{2026}$."
+  },
+  {
+   "n": 30,
+   "type": "mc",
+   "q": "Cho hàm số $f(x)=\\dfrac{x^4+2}{x^2}$. Mệnh đề nào sau đây đúng?",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}-\\dfrac{1}{x}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}+\\dfrac{2}{x}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\displaystyle\\int \\left(x^2-\\dfrac{2}{x^2}\\right)dx$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}-\\dfrac{2}{x}+C$."
+   ],
+   "a": "D",
+   "why": "$f(x)=x^2+\\dfrac{2}{x^2}$ nên $\\displaystyle\\int f(x)dx=\\dfrac{x^3}{3}-\\dfrac{2}{x}+C$."
+  },
+  {
+   "n": 31,
+   "type": "mc",
+   "q": "Tìm họ nguyên hàm của hàm số $f(x)=\\dfrac{5+2x^4}{x^2}$.",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=\\dfrac{2x^3}{3}+\\dfrac{5}{x}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{2x^3}{3}-\\dfrac{5}{x}+C$.",
+    "$\\displaystyle\\int f(x)dx=\\dfrac{2x^3}{3}+5\\ln x^2+C$.",
+    "$\\displaystyle\\int f(x)dx=2x^3-\\dfrac{5}{x}+C$."
+   ],
+   "a": "B",
+   "why": "$f(x)=\\dfrac{5}{x^2}+2x^2$ nên $\\displaystyle\\int f(x)dx=\\dfrac{2x^3}{3}-\\dfrac{5}{x}+C$."
+  },
+  {
+   "n": 32,
+   "type": "mc",
+   "q": "Tính $\\displaystyle\\int \\sqrt{x\\sqrt{x\\sqrt{x}}}\\,dx$.",
+   "opts": [
+    "$\\dfrac{4}{15}x\\sqrt[8]{x^7}+C$.",
+    "$\\dfrac{8}{15}x\\sqrt[8]{x^7}+C$.",
+    "$\\dfrac{8}{15}x\\sqrt[8]{x}+C$.",
+    "$\\dfrac{4}{15}x\\sqrt[8]{x}+C$."
+   ],
+   "a": "B",
+   "why": "Biểu thức dưới dấu nguyên hàm bằng $x^{\\frac{7}{8}}$, nên kết quả là $\\dfrac{8}{15}x^{\\frac{15}{8}}+C=\\dfrac{8}{15}x\\sqrt[8]{x^7}+C$."
+  },
+  {
+   "n": 33,
+   "type": "mc",
+   "q": "Tính $\\displaystyle\\int \\dfrac{\\sqrt{x}-2\\sqrt[3]{x^2}+1}{\\sqrt[4]{x}}dx$.",
+   "opts": [
+    "$x\\sqrt[4]{x}-2x\\sqrt[12]{x^5}+\\sqrt[4]{x^3}+C$.",
+    "$\\dfrac{4}{5}x\\sqrt[4]{x}-\\dfrac{24}{17}x\\sqrt[12]{x^5}+\\dfrac{4}{3}\\sqrt[4]{x^3}+C$.",
+    "$x\\sqrt[4]{x}-\\dfrac{24}{17}x\\sqrt[12]{x^5}+\\sqrt[4]{x^3}+C$.",
+    "$\\dfrac{4}{5}x\\sqrt[4]{x}-2x\\sqrt[12]{x^5}+\\dfrac{4}{3}\\sqrt[4]{x^3}+C$."
+   ],
+   "a": "B",
+   "why": "Tách thành $x^{\\frac{1}{4}}-2x^{\\frac{5}{12}}+x^{-\\frac{1}{4}}$. Lấy nguyên hàm từng số hạng được $\\dfrac{4}{5}x\\sqrt[4]{x}-\\dfrac{24}{17}x\\sqrt[12]{x^5}+\\dfrac{4}{3}\\sqrt[4]{x^3}+C$."
+  },
+  {
+   "n": 34,
+   "type": "mc",
+   "q": "Khẳng định nào dưới đây sai?",
+   "opts": [
+    "$\\displaystyle\\int \\sin x\\,dx=-\\cos x+C$.",
+    "$\\displaystyle\\int \\cos x\\,dx=-\\sin x+C$.",
+    "$\\displaystyle\\int \\cos x\\,dx=\\sin x+C$.",
+    "$\\displaystyle\\int \\dfrac{1}{\\cos^2x}dx=\\tan x+C$."
+   ],
+   "a": "B",
+   "why": "Đúng phải là $\\displaystyle\\int \\cos x\\,dx=\\sin x+C$."
+  },
+  {
+   "n": 35,
+   "type": "mc",
+   "q": "Cho $\\displaystyle\\int f(x)dx=-\\cos x+C$. Khẳng định nào dưới đây đúng?",
+   "opts": [
+    "$f(x)=-\\sin x$.",
+    "$f(x)=-\\cos x$.",
+    "$f(x)=\\sin x$.",
+    "$f(x)=\\cos x$."
+   ],
+   "a": "C",
+   "why": "$f(x)=(-\\cos x+C)'=\\sin x$."
+  },
+  {
+   "n": 36,
+   "type": "mc",
+   "q": "Hàm số $F(x)=\\cot x$ là một nguyên hàm của hàm số nào dưới đây trên khoảng $\\left(0;\\dfrac{\\pi}{2}\\right)$?",
+   "opts": [
+    "$f_2(x)=\\dfrac{1}{\\sin^2x}$.",
+    "$f_1(x)=-\\dfrac{1}{\\cos^2x}$.",
+    "$f_4(x)=\\dfrac{1}{\\cos^2x}$.",
+    "$f_3(x)=-\\dfrac{1}{\\sin^2x}$."
+   ],
+   "a": "D",
+   "why": "$(\\cot x)'=-\\dfrac{1}{\\sin^2x}$."
+  },
+  {
+   "n": 37,
+   "type": "mc",
+   "q": "Cho hàm số $f(x)=1+\\sin x$. Khẳng định nào dưới đây đúng?",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=x-\\cos x+C$.",
+    "$\\displaystyle\\int f(x)dx=x+\\sin x+C$.",
+    "$\\displaystyle\\int f(x)dx=x+\\cos x+C$.",
+    "$\\displaystyle\\int f(x)dx=\\cos x+C$."
+   ],
+   "a": "A",
+   "why": "$\\displaystyle\\int (1+\\sin x)dx=x-\\cos x+C$."
+  },
+  {
+   "n": 38,
+   "type": "mc",
+   "q": "Cho hàm số $f(x)=1-\\dfrac{1}{\\cos^2x}$. Khẳng định nào dưới đây đúng?",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=x+\\tan x+C$.",
+    "$\\displaystyle\\int f(x)dx=x+\\cot x+C$.",
+    "$\\displaystyle\\int f(x)dx=x-\\tan x+C$.",
+    "$\\displaystyle\\int f(x)dx=x-\\cot x+C$."
+   ],
+   "a": "C",
+   "why": "$\\displaystyle\\int \\left(1-\\dfrac{1}{\\cos^2x}\\right)dx=x-\\tan x+C$."
+  },
+  {
+   "n": 39,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=3\\cos x-4\\sin x$ là",
+   "opts": [
+    "$3\\sin x-4\\cos x+C$.",
+    "$-3\\sin x+4\\cos x+C$.",
+    "$3\\sin x+4\\cos x+C$.",
+    "$-3\\sin x-4\\cos x+C$."
+   ],
+   "a": "C",
+   "why": "$\\displaystyle\\int (3\\cos x-4\\sin x)dx=3\\sin x+4\\cos x+C$."
+  },
+  {
+   "n": 40,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=2\\sin x+\\dfrac{3}{\\sin^2x}$ là",
+   "opts": [
+    "$-2\\cos x-3\\cot x+C$.",
+    "$2\\cos x-3\\tan x+C$.",
+    "$-2\\cos x+3\\cot x+C$.",
+    "$2\\cos x-3\\cot x+C$."
+   ],
+   "a": "A",
+   "why": "$\\displaystyle\\int 2\\sin x\\,dx=-2\\cos x+C$ và $\\displaystyle\\int \\dfrac{3}{\\sin^2x}dx=-3\\cot x+C$."
+  },
+  {
+   "n": 41,
+   "type": "mc",
+   "q": "Họ nguyên hàm của hàm số $f(x)=\\cos x+6x$ là",
+   "opts": [
+    "$\\sin x+3x^2+C$.",
+    "$-\\sin x+3x^2+C$.",
+    "$\\sin x+6x^2+C$.",
+    "$-\\sin x+C$."
+   ],
+   "a": "A",
+   "why": "$\\displaystyle\\int (\\cos x+6x)dx=\\sin x+3x^2+C$."
+  },
+  {
+   "n": 42,
+   "type": "mc",
+   "q": "Tìm nguyên hàm của hàm số $f(x)=2\\sin x+3x$.",
+   "opts": [
+    "$\\displaystyle\\int (2\\sin x+3x)dx=-2\\cos x+\\dfrac{3}{2}x^2+C$.",
+    "$\\displaystyle\\int (2\\sin x+3x)dx=2\\cos x+3x^2+C$.",
+    "$\\displaystyle\\int (2\\sin x+3x)dx=\\sin^2x+\\dfrac{3}{2}x+C$.",
+    "$\\displaystyle\\int (2\\sin x+3x)dx=\\sin 2x+\\dfrac{3}{2}x^2+C$."
+   ],
+   "a": "A",
+   "why": "$\\displaystyle\\int 2\\sin x\\,dx=-2\\cos x+C$ và $\\displaystyle\\int 3x\\,dx=\\dfrac{3}{2}x^2+C$."
+  },
+  {
+   "n": 43,
+   "type": "mc",
+   "q": "Tính $\\displaystyle\\int (x-\\sin x)dx$.",
+   "opts": [
+    "$\\dfrac{x^2}{2}+\\sin x+C$.",
+    "$\\dfrac{x^2}{2}-\\cos x+C$.",
+    "$\\dfrac{x^2}{2}-\\sin x+C$.",
+    "$\\dfrac{x^2}{2}+\\cos x+C$."
+   ],
+   "a": "D",
+   "why": "$\\displaystyle\\int (x-\\sin x)dx=\\dfrac{x^2}{2}+\\cos x+C$."
+  },
+  {
+   "n": 44,
+   "type": "mc",
+   "q": "Họ nguyên hàm của hàm số $f(x)=3x^2+\\sin x$ là",
+   "opts": [
+    "$x^3+\\cos x+C$.",
+    "$6x+\\cos x+C$.",
+    "$x^3-\\cos x+C$.",
+    "$6x-\\cos x+C$."
+   ],
+   "a": "C",
+   "why": "$\\displaystyle\\int (3x^2+\\sin x)dx=x^3-\\cos x+C$."
+  },
+  {
+   "n": 45,
+   "type": "mc",
+   "q": "Họ nguyên hàm của hàm số $f(x)=\\dfrac{1}{x}+\\sin x$ là",
+   "opts": [
+    "$\\ln x-\\cos x+C$.",
+    "$-\\dfrac{1}{x^2}-\\cos x+C$.",
+    "$\\ln|x|+\\cos x+C$.",
+    "$\\ln|x|-\\cos x+C$."
+   ],
+   "a": "D",
+   "why": "$\\displaystyle\\int \\dfrac{1}{x}dx=\\ln|x|+C$ và $\\displaystyle\\int \\sin x\\,dx=-\\cos x+C$."
+  },
+  {
+   "n": 46,
+   "type": "mc",
+   "q": "Cho hàm số $f(x)=\\dfrac{1}{x}+\\dfrac{1}{\\cos^2x}$. Chọn khẳng định đúng.",
+   "opts": [
+    "$\\displaystyle\\int f(x)dx=\\ln|x|+\\tan x+C$.",
+    "$\\displaystyle\\int f(x)dx=\\ln x+\\tan x+C$.",
+    "$\\displaystyle\\int f(x)dx=\\ln x+\\tan|x|+C$.",
+    "$\\displaystyle\\int f(x)dx=\\ln|x|+\\tan x$."
+   ],
+   "a": "A",
+   "why": "$\\displaystyle\\int f(x)dx=\\ln|x|+\\tan x+C$."
+  },
+  {
+   "n": 47,
+   "type": "mc",
+   "q": "Cho hàm số $f(x)=\\cos\\dfrac{x}{2}\\sin\\dfrac{x}{2}$. Khẳng định nào dưới đây đúng?",
+   "opts": [
+    "$\\displaystyle\\int \\cos\\dfrac{x}{2}\\sin\\dfrac{x}{2}\\,dx=\\dfrac{1}{2}\\sin x+C$.",
+    "$\\displaystyle\\int \\cos\\dfrac{x}{2}\\sin\\dfrac{x}{2}\\,dx=\\dfrac{1}{2}\\cos x+C$.",
+    "$\\displaystyle\\int \\cos\\dfrac{x}{2}\\sin\\dfrac{x}{2}\\,dx=-\\dfrac{1}{2}\\sin x+C$.",
+    "$\\displaystyle\\int \\cos\\dfrac{x}{2}\\sin\\dfrac{x}{2}\\,dx=-\\dfrac{1}{2}\\cos x+C$."
+   ],
+   "a": "D",
+   "why": "$f(x)=\\dfrac{1}{2}\\sin x$ nên $\\displaystyle\\int f(x)dx=-\\dfrac{1}{2}\\cos x+C$."
+  },
+  {
+   "n": 48,
+   "type": "mc",
+   "q": "Tìm nguyên hàm $F(x)$ của hàm số $f(x)=\\cos^2\\dfrac{x}{2}$.",
+   "opts": [
+    "$F(x)=2\\cos\\dfrac{x}{2}+C$.",
+    "$F(x)=\\dfrac{1}{2}(x+\\sin x)+C$.",
+    "$F(x)=2\\sin\\dfrac{x}{2}+C$.",
+    "$F(x)=\\dfrac{1}{2}(x-\\sin x)+C$."
+   ],
+   "a": "B",
+   "why": "$f(x)=\\dfrac{1+\\cos x}{2}$ nên $F(x)=\\dfrac{1}{2}(x+\\sin x)+C$."
+  },
+  {
+   "n": 49,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=2\\cos^2\\dfrac{x}{2}$ là",
+   "opts": [
+    "$4\\cos\\dfrac{x}{2}+C$.",
+    "$x+\\sin x+C$.",
+    "$2\\sin^2\\dfrac{x}{2}+C$.",
+    "$\\dfrac{2}{3}\\cos^3\\dfrac{x}{2}+C$."
+   ],
+   "a": "B",
+   "why": "$f(x)=1+\\cos x$ nên nguyên hàm là $x+\\sin x+C$."
+  },
+  {
+   "n": 50,
+   "type": "mc",
+   "q": "Nguyên hàm của hàm số $f(x)=\\tan^2x+\\cot^2x$ là",
+   "opts": [
+    "$2\\tan x+2\\cot x+C$.",
+    "$\\dfrac{1}{3}\\tan^3x+\\dfrac{1}{3}\\cot^3x+C$.",
+    "$\\tan x+\\cot x-2x+C$.",
+    "$\\tan x-\\cot x-2x+C$."
+   ],
+   "a": "D",
+   "why": "$f(x)=\\left(\\dfrac{1}{\\cos^2x}-1\\right)+\\left(\\dfrac{1}{\\sin^2x}-1\\right)$ nên nguyên hàm là $\\tan x-\\cot x-2x+C$."
+  }
+ ]
+}
