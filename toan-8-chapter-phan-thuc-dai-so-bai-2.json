@@ -1,0 +1,275 @@
+{
+ "id": "toan-8-chapter-phan-thuc-dai-so-bai-2",
+ "grade": 8,
+ "gradeName": "Khối 8",
+ "category": "chapter",
+ "title": "Toán 8 – Chương 2: Phân thức đại số – Bài 2: Phép cộng, phép trừ phân thức đại số",
+ "description": "12 câu trắc nghiệm nhiều lựa chọn, 2 câu Đúng/Sai (8 ý), 3 câu Trả lời ngắn và 4 câu Tự luận (xem lời giải chi tiết sau khi nộp bài)",
+ "questions": [
+  {
+   "n": 1,
+   "type": "mc",
+   "q": "Với $B \\ne 0$, kết quả của phép cộng $\\dfrac{A}{B} + \\dfrac{C}{B}$ là",
+   "opts": [
+    "$\\dfrac{A \\cdot C}{B}$.",
+    "$\\dfrac{A+C}{B^2}$.",
+    "$\\dfrac{A+C}{B}$.",
+    "$\\dfrac{A+C}{2B}$."
+   ],
+   "a": "C",
+   "why": "Cộng hai phân thức cùng mẫu thì cộng các tử và giữ nguyên mẫu."
+  },
+  {
+   "n": 2,
+   "type": "mc",
+   "q": "Chọn khẳng định đúng:",
+   "opts": [
+    "$\\dfrac{A}{B} - \\dfrac{C}{D} = \\dfrac{A}{B} + \\dfrac{-C}{D}$.",
+    "$\\dfrac{A}{B} - \\dfrac{C}{D} = \\dfrac{AD}{BC}$.",
+    "$\\dfrac{A}{B} - \\dfrac{C}{D} = \\dfrac{A-C}{BD}$.",
+    "$\\dfrac{A}{B} - \\dfrac{C}{D} = \\dfrac{A-C}{B-D}$."
+   ],
+   "a": "A",
+   "why": "Trừ một phân thức là cộng với phân thức đối của nó."
+  },
+  {
+   "n": 3,
+   "type": "mc",
+   "q": "Phân thức đối của phân thức $\\dfrac{3}{x+1}$ là",
+   "opts": [
+    "$\\dfrac{x+1}{3}$.",
+    "$\\dfrac{-3}{-x-1}$.",
+    "$\\dfrac{-3}{x-1}$.",
+    "$\\dfrac{-3}{x+1}$."
+   ],
+   "a": "D",
+   "why": "Phân thức đối của $\\dfrac{A}{B}$ là $\\dfrac{-A}{B}$, nên phân thức đối cần tìm là $\\dfrac{-3}{x+1}$."
+  },
+  {
+   "n": 4,
+   "type": "mc",
+   "q": "Thực hiện phép tính: $\\dfrac{x^3}{x^2+1} + \\dfrac{x}{x^2+1}$.",
+   "opts": [
+    "$\\dfrac{x}{2}$.",
+    "$x$.",
+    "$2x$.",
+    "$-x$."
+   ],
+   "a": "B",
+   "why": "$\\dfrac{x^3+x}{x^2+1} = \\dfrac{x(x^2+1)}{x^2+1} = x$."
+  },
+  {
+   "n": 5,
+   "type": "mc",
+   "q": "Phân thức $\\dfrac{x-1}{x+1}$ là kết quả của phép tính nào dưới đây?",
+   "opts": [
+    "$\\dfrac{x}{x+1} - \\dfrac{2}{x+1}$.",
+    "$\\dfrac{2x}{x+1} - \\dfrac{2}{x+1}$.",
+    "$\\dfrac{x}{x+1} + \\dfrac{1}{x-1}$.",
+    "$\\dfrac{x}{x+1} + \\dfrac{1}{-x-1}$."
+   ],
+   "a": "D",
+   "why": "$\\dfrac{x}{x+1} + \\dfrac{1}{-x-1} = \\dfrac{x}{x+1} - \\dfrac{1}{x+1} = \\dfrac{x-1}{x+1}$."
+  },
+  {
+   "n": 6,
+   "type": "mc",
+   "q": "Giá trị của biểu thức $M = \\dfrac{1}{3+x} + \\dfrac{1}{3-x}$ tại $x = 0{,}5$ là",
+   "opts": [
+    "$\\dfrac{24}{35}$.",
+    "$\\dfrac{22}{35}$.",
+    "$\\dfrac{22}{37}$.",
+    "$\\dfrac{24}{37}$."
+   ],
+   "a": "A",
+   "why": "$M = \\dfrac{1}{3{,}5} + \\dfrac{1}{2{,}5} = \\dfrac{2}{7} + \\dfrac{2}{5} = \\dfrac{24}{35}$."
+  },
+  {
+   "n": 7,
+   "type": "mc",
+   "q": "Kết quả của phép trừ $\\dfrac{2b}{a^2+ab} - \\dfrac{2a}{b^2+ab}$ là",
+   "opts": [
+    "$\\dfrac{2(a+b)}{ab}$.",
+    "$\\dfrac{2(a^2+b^2)}{ab}$.",
+    "$\\dfrac{2(b-a)}{ab}$.",
+    "$\\dfrac{2(a-b)}{ab}$."
+   ],
+   "a": "C",
+   "why": "$\\dfrac{2b}{a(a+b)} - \\dfrac{2a}{b(a+b)} = \\dfrac{2(b^2-a^2)}{ab(a+b)} = \\dfrac{2(b-a)}{ab}$."
+  },
+  {
+   "n": 8,
+   "type": "mc",
+   "q": "Phép tính $\\dfrac{2}{x+3} - \\dfrac{3}{x^2-9}$ có kết quả là",
+   "opts": [
+    "$\\dfrac{2x-3}{x^2-9}$.",
+    "$\\dfrac{2x-9}{x^2-9}$.",
+    "$\\dfrac{2x-9}{x-9}$.",
+    "$\\dfrac{x-6}{x^2-9}$."
+   ],
+   "a": "B",
+   "why": "$\\dfrac{2(x-3) - 3}{x^2-9} = \\dfrac{2x-9}{x^2-9}$."
+  },
+  {
+   "n": 9,
+   "type": "mc",
+   "q": "Thực hiện phép tính: $\\dfrac{1}{x+1} + \\dfrac{1}{1-x} + \\dfrac{2x^2}{x^2-1}$.",
+   "opts": [
+    "$\\dfrac{2x^2}{x^2-1}$.",
+    "$\\dfrac{2x^2+2}{(x-1)(x+1)}$.",
+    "$2$.",
+    "$\\dfrac{x^2+2x}{(x-1)(x+1)}$."
+   ],
+   "a": "C",
+   "why": "$\\dfrac{(x-1) - (x+1) + 2x^2}{x^2-1} = \\dfrac{2(x^2-1)}{x^2-1} = 2$."
+  },
+  {
+   "n": 10,
+   "type": "mc",
+   "q": "Chọn câu đúng?",
+   "opts": [
+    "$\\dfrac{x}{x-y} + \\dfrac{y}{x+y} + \\dfrac{2y^2}{x^2-y^2} = \\dfrac{x+y}{x-y}$.",
+    "$\\dfrac{x+8}{x-1} - \\dfrac{2x-1}{x-1} - \\dfrac{6x+2}{x-1} = 7$.",
+    "$\\dfrac{2x+5}{3} + \\dfrac{x+2}{3} = \\dfrac{x+1}{3}$.",
+    "$\\dfrac{3x-4}{4x^2y^5} + \\dfrac{9x+4}{4x^2y^5} = \\dfrac{3}{xy^4}$."
+   ],
+   "a": "A",
+   "why": "Quy đồng được $\\dfrac{x(x+y) + y(x-y) + 2y^2}{x^2-y^2} = \\dfrac{(x+y)^2}{x^2-y^2} = \\dfrac{x+y}{x-y}$. Các đẳng thức còn lại sai: kết quả đúng lần lượt là $-7$, $\\dfrac{3x+7}{3}$ và $\\dfrac{3}{xy^5}$."
+  },
+  {
+   "n": 11,
+   "type": "mc",
+   "q": "Chọn câu sai?",
+   "opts": [
+    "$\\dfrac{xy}{x^2-y^2} - \\dfrac{x^2}{y^2-x^2} = \\dfrac{x}{x-y}$.",
+    "$\\dfrac{11x+13}{3x-3} + \\dfrac{15x+17}{4-4x} = \\dfrac{-1}{12}$.",
+    "$\\dfrac{xy}{x^2-y^2} - \\dfrac{x^2}{y^2-x^2} = \\dfrac{-x}{-x+y}$.",
+    "$\\dfrac{11x+13}{3x-3} + \\dfrac{15x+17}{4-4x} = \\dfrac{-x-1}{12(x-1)}$."
+   ],
+   "a": "D",
+   "why": "Ta có $\\dfrac{11x+13}{3(x-1)} - \\dfrac{15x+17}{4(x-1)} = \\dfrac{1-x}{12(x-1)} = -\\dfrac{1}{12}$, nên đẳng thức có vế phải $\\dfrac{-x-1}{12(x-1)}$ là sai."
+  },
+  {
+   "n": 12,
+   "type": "mc",
+   "q": "Thu gọn biểu thức $M = \\dfrac{4x^2-3x+5}{x^3-1} - \\dfrac{1-2x}{x^2+x+1} - \\dfrac{6}{x-1}$ ta được?",
+   "opts": [
+    "$\\dfrac{-12}{x^3-1}$.",
+    "$\\dfrac{-12x}{x^3-1}$.",
+    "$\\dfrac{-12}{x-1}$.",
+    "$\\dfrac{-12x}{x^2+x+1}$."
+   ],
+   "a": "B",
+   "why": "Tử sau khi quy đồng là $4x^2-3x+5 - (1-2x)(x-1) - 6(x^2+x+1) = -12x$. Vậy $M = \\dfrac{-12x}{x^3-1}$."
+  },
+  {
+   "n": 13,
+   "type": "tf",
+   "q": "Cho biểu thức: $P = \\dfrac{2x-6}{x^3-3x^2-x+3} + \\dfrac{2x^2}{1-x^2} - \\dfrac{6}{x-3}$ ($x \\ne 3$; $x \\ne 1$; $x \\ne -1$). Khi đó:",
+   "items": [
+    {
+     "id": "a",
+     "text": "Phân thức $\\dfrac{2x-6}{x^3-3x^2-x+3}$ sau khi rút gọn sẽ bằng $\\dfrac{2}{x^2-1}$.",
+     "a": "Đ",
+     "why": "Mẫu bằng $(x-3)(x^2-1)$, tử bằng $2(x-3)$."
+    },
+    {
+     "id": "b",
+     "text": "$P$ có thể viết dưới dạng $P = a + \\dfrac{b}{x-3}$ trong đó $a = -2$; $b = -6$.",
+     "a": "Đ",
+     "why": "$P = \\dfrac{2-2x^2}{x^2-1} - \\dfrac{6}{x-3} = -2 - \\dfrac{6}{x-3}$."
+    },
+    {
+     "id": "c",
+     "text": "Để $P$ có giá trị là số nguyên, $x \\in \\{0; 2; 4; 5; 6; 9\\}$.",
+     "a": "S",
+     "why": "Với $x$ nguyên, $x-3$ là ước của $6$ và $x \\ne \\pm 1$, nên $x \\in \\{-3; 0; 2; 4; 5; 6; 9\\}$. Tập đã cho thiếu $-3$."
+    },
+    {
+     "id": "d",
+     "text": "$P + 2 = \\dfrac{6}{x-3}$.",
+     "a": "S",
+     "why": "$P + 2 = -\\dfrac{6}{x-3}$."
+    }
+   ],
+   "why": "Phân tích mẫu thành nhân tử, rút gọn rồi quy đồng."
+  },
+  {
+   "n": 14,
+   "type": "tf",
+   "q": "Một tàu chở hàng đi từ cảng A đến cảng B cách nhau $900$ km với vận tốc không đổi là $x$ km/h. Khi đi được $\\dfrac{1}{3}$ quãng đường thì một động cơ của tàu bị hỏng nên tàu chỉ còn chạy với vận tốc $12$ km/h trong suốt $3$ giờ tàu sửa chữa động cơ. Để về cảng B không muộn hơn dự định, tàu phải tăng vận tốc thêm $5$ km/h. Khi đó:",
+   "items": [
+    {
+     "id": "a",
+     "text": "Thời gian tàu đi $\\dfrac{1}{3}$ quãng đường đầu tiên là $\\dfrac{900}{3x}$ (giờ).",
+     "a": "Đ",
+     "why": "Quãng đường $300$ km, thời gian $\\dfrac{300}{x} = \\dfrac{900}{3x}$."
+    },
+    {
+     "id": "b",
+     "text": "Tàu phải tăng vận tốc thêm $5$ km/h từ đầu để về đúng giờ.",
+     "a": "S",
+     "why": "Tàu chỉ tăng vận tốc sau khi sửa xong động cơ."
+    },
+    {
+     "id": "c",
+     "text": "Thời gian thực tế tàu đi là $\\dfrac{3x^2+879x+1500}{x(x+5)}$ (giờ).",
+     "a": "Đ",
+     "why": "Quãng đường còn lại là $900-300-36 = 564$ km. Thời gian là $\\dfrac{300}{x} + 3 + \\dfrac{564}{x+5} = \\dfrac{3x^2+879x+1500}{x(x+5)}$."
+    },
+    {
+     "id": "d",
+     "text": "Cho $x = 40$, thời gian thực tế tàu đi là hơn $23$ giờ.",
+     "a": "Đ",
+     "why": "$\\dfrac{300}{40} + 3 + \\dfrac{564}{45} \\approx 23{,}03$ giờ."
+    }
+   ],
+   "why": "Chia hành trình thành ba chặng và dùng công thức thời gian bằng quãng đường chia vận tốc."
+  },
+  {
+   "n": 15,
+   "type": "sa",
+   "q": "Kết quả của phép tính $\\dfrac{-3xy+4}{x+2} + \\dfrac{2x+3xy}{x+2}$ là bao nhiêu?",
+   "a": "2",
+   "why": "$\\dfrac{2x+4}{x+2} = \\dfrac{2(x+2)}{x+2} = 2$ (với $x \\ne -2$)."
+  },
+  {
+   "n": 16,
+   "type": "essay",
+   "q": "Phần III - Câu 2 (0,5 điểm): Kết quả của phép tính $\\dfrac{a}{a+1} + \\dfrac{a}{1-a} + \\dfrac{2a^2}{a^2-1}$ ($a \\ne \\pm 1$) là gì?",
+   "why": "$\\dfrac{a(a-1) - a(a+1) + 2a^2}{a^2-1} = \\dfrac{2a(a-1)}{(a-1)(a+1)} = \\dfrac{2a}{a+1}$."
+  },
+  {
+   "n": 17,
+   "type": "sa",
+   "q": "Giá trị của biểu thức $A = \\dfrac{5}{2x} + \\dfrac{2x-3}{2x-1} + \\dfrac{4x^2+3}{8x^2-4x}$ với $x = \\dfrac{1}{4}$ là?",
+   "a": "8,5",
+   "why": "Thay $x = \\dfrac{1}{4}$: $A = 10 + 5 - 6{,}5 = 8{,}5$."
+  },
+  {
+   "n": 18,
+   "type": "sa",
+   "q": "Rút gọn biểu thức $A = \\dfrac{ab}{(b-c)(c-a)} + \\dfrac{bc}{(c-a)(a-b)} + \\dfrac{ac}{(a-b)(b-c)}$ ta được giá trị là?",
+   "a": "-1",
+   "why": "Mẫu chung là $(a-b)(b-c)(c-a)$. Tử là $ab(a-b) + bc(b-c) + ac(c-a) = -(a-b)(b-c)(c-a)$. Vậy $A = -1$."
+  },
+  {
+   "n": 19,
+   "type": "essay",
+   "q": "Phần IV - Câu 1 (1,0 điểm): Tính:\na) $\\dfrac{1}{ab} + \\dfrac{1}{ac} + \\dfrac{1}{bc}$\nb) $\\dfrac{b-a}{ab} + \\dfrac{c-b}{bc} - \\dfrac{c-a}{ac}$",
+   "why": "Điều kiện: $a, b, c$ khác $0$.\na) Quy đồng với mẫu chung $abc$ được $\\dfrac{a+b+c}{abc}$.\nb) Biểu thức bằng $\\left(\\dfrac{1}{a} - \\dfrac{1}{b}\\right) + \\left(\\dfrac{1}{b} - \\dfrac{1}{c}\\right) - \\left(\\dfrac{1}{a} - \\dfrac{1}{c}\\right) = 0$."
+  },
+  {
+   "n": 20,
+   "type": "essay",
+   "q": "Phần IV - Câu 2 (1,0 điểm): Một đội máy xúc trên công trường nhận nhiệm vụ xúc $17\\,400$ m³ đất. Giai đoạn đầu, đội làm việc với năng suất trung bình $x$ m³/ngày và đào được $7\\,500$ m³. Giai đoạn sau, năng suất của đội tăng $25$ m³/ngày.\na) Viết phân thức theo $x$ biểu diễn thời gian để đội đó hoàn thành công việc.\nb) Tính thời gian để đội đó hoàn thành công việc khi năng suất trung bình là $250$ m³/ngày.",
+   "why": "a) Thời gian là $\\dfrac{7500}{x} + \\dfrac{9900}{x+25} = \\dfrac{17400x+187500}{x(x+25)}$ (ngày).\nb) Với $x = 250$: $\\dfrac{7500}{250} + \\dfrac{9900}{275} = 30 + 36 = 66$ (ngày)."
+  },
+  {
+   "n": 21,
+   "type": "essay",
+   "q": "Phần IV - Câu 3 (1,0 điểm): Cho biểu thức $T = \\dfrac{x^3}{x^2-4} - \\dfrac{x}{x-2} - \\dfrac{2}{x+2}$.\na) Viết điều kiện xác định của biểu thức $T$.\nb) Tìm giá trị của $x$ để $T = 0$.\nc) Tìm các giá trị nguyên của $x$ để $T$ nhận giá trị dương.",
+   "why": "a) Điều kiện: $x \\ne 2$ và $x \\ne -2$.\nb) Tử sau khi quy đồng là $x^3-x^2-4x+4 = (x-1)(x^2-4)$, nên $T = x-1$. Vậy $T = 0$ khi $x = 1$.\nc) $T > 0$ khi $x > 1$. Kết hợp điều kiện, $x$ là số nguyên lớn hơn $1$ và khác $2$, tức là $x \\ge 3$."
+  }
+ ]
+}
