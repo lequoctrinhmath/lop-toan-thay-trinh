@@ -1,0 +1,342 @@
+{
+ "id": "toan-12-chuong-tich-phan-de-1",
+ "grade": 12,
+ "gradeName": "Khối 12",
+ "category": "chapter",
+ "title": "Toán 12 Trắc nghiệm Tích phân - Đề 1",
+ "description": "12 câu trắc nghiệm nhiều lựa chọn, 4 câu Đúng/Sai (16 ý) và 6 câu Trả lời ngắn (xem lời giải chi tiết sau khi nộp bài)",
+ "questions": [
+  {
+   "n": 1,
+   "type": "mc",
+   "q": "Cho hàm số $y = f(x)$ liên tục trên $[a;b]$. Các mệnh đề sau, mệnh đề nào sai?",
+   "opts": [
+    "$\\int\\limits_{a}^{a} 2027f(x)\\,\\mathrm{d}x = 0$.",
+    "$\\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x = -\\int\\limits_{b}^{a} f(x)\\,\\mathrm{d}x$.",
+    "$\\int\\limits_{a}^{b} \\dfrac{1}{2026}f(x)\\,\\mathrm{d}x = \\dfrac{1}{2026}\\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}(x)$.",
+    "$\\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x = \\int\\limits_{b}^{a} f(x)\\,\\mathrm{d}x$."
+   ],
+   "a": "D",
+   "why": "Đổi cận thì tích phân đổi dấu: $\\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x = -\\int\\limits_{b}^{a} f(x)\\,\\mathrm{d}x$. Vậy mệnh đề D sai."
+  },
+  {
+   "n": 2,
+   "type": "mc",
+   "q": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và $a, b, c \\in \\mathbb{R}$ thỏa mãn $a < b < c$. Các mệnh đề sau đây, mệnh đề nào đúng?",
+   "opts": [
+    "$\\int\\limits_{a}^{c} f(x)\\,\\mathrm{d}x = \\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x \\cdot \\int\\limits_{b}^{c} f(x)\\,\\mathrm{d}x$.",
+    "$\\int\\limits_{a}^{c} f(x)\\,\\mathrm{d}x = \\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x + \\int\\limits_{b}^{c} f(x)\\,\\mathrm{d}x$.",
+    "$\\int\\limits_{a}^{c} f(x)\\,\\mathrm{d}x = \\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x - \\int\\limits_{b}^{c} f(x)\\,\\mathrm{d}x$.",
+    "$\\int\\limits_{a}^{c} f(x)\\,\\mathrm{d}x = \\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x + \\int\\limits_{c}^{b} f(x)\\,\\mathrm{d}x$."
+   ],
+   "a": "B",
+   "why": "Theo tính chất chèn cận: $\\int\\limits_{a}^{c} f(x)\\,\\mathrm{d}x = \\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x + \\int\\limits_{b}^{c} f(x)\\,\\mathrm{d}x$."
+  },
+  {
+   "n": 3,
+   "type": "mc",
+   "q": "Cho $f(x)$, $g(x)$ là hai hàm số liên tục trên $\\mathbb{R}$. Các mệnh đề sau đây, mệnh đề nào sai?",
+   "opts": [
+    "$\\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x = \\int\\limits_{a}^{b} f(y)\\,\\mathrm{d}y$.",
+    "$\\int\\limits_{a}^{b} \\big(f(x)+g(x)\\big)\\mathrm{d}x = \\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x + \\int\\limits_{a}^{b} g(x)\\,\\mathrm{d}x$.",
+    "$\\int\\limits_{a}^{b} kf(x)\\,\\mathrm{d}x = k\\int\\limits_{a}^{b} f(t)\\,\\mathrm{d}t$.",
+    "$\\int\\limits_{a}^{b} \\big(f(x)g(x)\\big)\\mathrm{d}x = \\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x\\int\\limits_{a}^{b} g(x)\\,\\mathrm{d}x$."
+   ],
+   "a": "D",
+   "why": "Không có tính chất tích phân của một tích bằng tích các tích phân. Các mệnh đề A, B, C đều là tính chất đúng."
+  },
+  {
+   "n": 4,
+   "type": "mc",
+   "q": "Các mệnh đề sau đây, mệnh đề nào sai?",
+   "opts": [
+    "$\\int\\limits_{-2027}^{2027} \\mathrm{d}x = 4054$.",
+    "$\\int\\limits_{2026}^{2026} \\mathrm{d}x = 4052$.",
+    "Cho hàm số $f(x)$ liên tục trên đoạn $[a;b]$. Khi đó $\\dfrac{1}{b-a}\\int\\limits_{a}^{b} f(x)\\,\\mathrm{d}x$ được gọi là giá trị trung bình của hàm số $f(x)$ trên đoạn $[a;b]$.",
+    "Nếu hàm số $f(x)$ có đạo hàm $f'(x)$ và $f'(x)$ liên tục trên đoạn $[a;b]$ thì $f(b) - f(a) = \\int\\limits_{a}^{b} f'(x)\\,\\mathrm{d}x$."
+   ],
+   "a": "B",
+   "why": "Tích phân có hai cận bằng nhau thì bằng $0$, nên $\\int\\limits_{2026}^{2026} \\mathrm{d}x = 0 \\ne 4052$."
+  },
+  {
+   "n": 5,
+   "type": "mc",
+   "q": "Cho hàm $f(x)$ là hàm liên tục trên đoạn $[a;b]$ với $a < b$ và $F(x)$ là một nguyên hàm của hàm $f(x)$ trên $[a;b]$. Cho các mệnh đề sau đây, mệnh đề nào đúng?",
+   "opts": [
+    "$\\int\\limits_{a}^{b} kf(x)\\,\\mathrm{d}x = k\\big[F(b) - F(a)\\big]$.",
+    "$\\int\\limits_{b}^{a} f(x)\\,\\mathrm{d}x = F(b) - F(a)$.",
+    "Diện tích $S$ của hình phẳng giới hạn bởi đường thẳng $x = a$; $x = b$; đồ thị của hàm số $y = f(x)$ và trục hoành được tính theo công thức $S = F(b) - F(a)$.",
+    "$\\int\\limits_{a}^{b} f(2x+3)\\,\\mathrm{d}x = F(2x+3)\\Big|_a^b$."
+   ],
+   "a": "A",
+   "why": "A đúng vì $\\int\\limits_{a}^{b} kf(x)\\,\\mathrm{d}x = k\\big[F(b)-F(a)\\big]$. B sai vì $\\int\\limits_{b}^{a} f(x)\\,\\mathrm{d}x = F(a) - F(b)$. C sai vì $S = \\int\\limits_{a}^{b} |f(x)|\\,\\mathrm{d}x$. D sai vì nguyên hàm của $f(2x+3)$ là $\\dfrac{1}{2}F(2x+3)$."
+  },
+  {
+   "n": 6,
+   "type": "mc",
+   "q": "Nếu $\\int\\limits_{0}^{3} f(x)\\,\\mathrm{d}x = 3$ thì $\\int\\limits_{0}^{3} 4f(x)\\,\\mathrm{d}x$ bằng",
+   "opts": [
+    "$3$.",
+    "$12$.",
+    "$36$.",
+    "$4$."
+   ],
+   "a": "B",
+   "why": "$\\int\\limits_{0}^{3} 4f(x)\\,\\mathrm{d}x = 4 \\cdot 3 = 12$."
+  },
+  {
+   "n": 7,
+   "type": "mc",
+   "q": "Cho $\\int\\limits_{0}^{2} f(x)\\,\\mathrm{d}x = \\dfrac{1}{2025}$. Tính $I = \\int\\limits_{0}^{2} 2025f(x)\\,\\mathrm{d}x$.",
+   "opts": [
+    "$I = 2$.",
+    "$I = \\dfrac{1}{2025}$.",
+    "$I = 1$.",
+    "$I = 2025$."
+   ],
+   "a": "C",
+   "why": "$I = 2025 \\cdot \\dfrac{1}{2025} = 1$."
+  },
+  {
+   "n": 8,
+   "type": "mc",
+   "q": "Nếu $\\int\\limits_{0}^{5} f(x)\\,\\mathrm{d}x = 5$ thì $\\int\\limits_{5}^{0} 5f(x)\\,\\mathrm{d}x$ bằng",
+   "opts": [
+    "$1$.",
+    "$-1$.",
+    "$25$.",
+    "$-25$."
+   ],
+   "a": "D",
+   "why": "$\\int\\limits_{5}^{0} 5f(x)\\,\\mathrm{d}x = -5\\int\\limits_{0}^{5} f(x)\\,\\mathrm{d}x = -25$."
+  },
+  {
+   "n": 9,
+   "type": "mc",
+   "q": "Nếu $\\int\\limits_{1}^{4} f(x)\\,\\mathrm{d}x= 5$ và $\\int\\limits_{1}^{4} g(x)\\,\\mathrm{d}x= -4$ thì $\\int\\limits_{1}^{4} \\big[f(x) - g(x)\\big]\\mathrm{d}x$ bằng",
+   "opts": [
+    "$-1$.",
+    "$-9$.",
+    "$1$.",
+    "$9$."
+   ],
+   "a": "D",
+   "why": "$\\int\\limits_{1}^{4} \\big[f(x) - g(x)\\big]\\mathrm{d}x = 5 - (-4) = 9$."
+  },
+  {
+   "n": 10,
+   "type": "mc",
+   "q": "Nếu $\\int\\limits_{1}^{4} f(x)\\,\\mathrm{d}x= 3$ và $\\int\\limits_{1}^{4} g(x)\\,\\mathrm{d}x= -2$ thì $\\int\\limits_{1}^{4} \\big[f(x) - g(x)\\big]\\mathrm{d}x$ bằng",
+   "opts": [
+    "$-1$.",
+    "$-5$.",
+    "$5$.",
+    "$1$."
+   ],
+   "a": "C",
+   "why": "$\\int\\limits_{1}^{4} \\big[f(x) - g(x)\\big]\\mathrm{d}x = 3 - (-2) = 5$."
+  },
+  {
+   "n": 11,
+   "type": "mc",
+   "q": "Cho $\\int\\limits_{0}^{1} f(x)\\,\\mathrm{d}x= 2$ và $\\int\\limits_{0}^{1} g(x)\\,\\mathrm{d}x= 5$, khi đó $\\int\\limits_{0}^{1} \\big[f(x) - 2g(x)\\big]\\mathrm{d}x$ bằng",
+   "opts": [
+    "$-8$.",
+    "$1$.",
+    "$-3$.",
+    "$12$."
+   ],
+   "a": "A",
+   "why": "$\\int\\limits_{0}^{1} \\big[f(x) - 2g(x)\\big]\\mathrm{d}x = 2 - 2 \\cdot 5 = -8$."
+  },
+  {
+   "n": 12,
+   "type": "mc",
+   "q": "Giả sử $\\int\\limits_{0}^{9} f(x)\\,\\mathrm{d}x= 7$ và $\\int\\limits_{9}^{0} g(x)\\,\\mathrm{d}x= 1$. Khi đó $I = \\int\\limits_{0}^{9} \\big[2f(x) + 3g(x)\\big]\\mathrm{d}x$ bằng",
+   "opts": [
+    "$I = 11$.",
+    "$I = 17$.",
+    "$I = 23$.",
+    "$I = 8$."
+   ],
+   "a": "A",
+   "why": "Đổi cận được $\\int\\limits_{0}^{9} g(x)\\,\\mathrm{d}x = -1$. Do đó $I = 2 \\cdot 7 + 3 \\cdot (-1) = 11$."
+  },
+  {
+   "n": 13,
+   "type": "tf",
+   "q": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và thoả mãn $\\int\\limits_{1}^{3} f(x)\\,\\mathrm{d}x = 2$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\int\\limits_{1}^{3} 3f(x)\\,\\mathrm{d}x = 6$.",
+     "a": "Đ",
+     "why": "Tích phân bằng $3 \\cdot 2 = 6$."
+    },
+    {
+     "id": "b",
+     "text": "Nếu $\\int\\limits_{2}^{3} f(x)\\,\\mathrm{d}x = -1$ thì $\\int\\limits_{1}^{2} f(x)\\,\\mathrm{d}x = 1$.",
+     "a": "S",
+     "why": "$\\int\\limits_{1}^{2} f(x)\\,\\mathrm{d}x = 2 - (-1) = 3$."
+    },
+    {
+     "id": "c",
+     "text": "Nếu $F(x)$ là một nguyên hàm của $f(x)$ trên đoạn $[1;3]$ thoả mãn $F(1) = 3$ thì $F(3) = 1$.",
+     "a": "S",
+     "why": "Ta có $F(3) - F(1) = 2$ nên $F(3) = 5$."
+    },
+    {
+     "id": "d",
+     "text": "$\\int\\limits_{1}^{3} \\dfrac{xf(x) + x^2 - 1}{x}\\,\\mathrm{d}x = a + b\\ln 3$ $(a \\in \\mathbb{R}, b \\in \\mathbb{R})$. Ta có $a + b = 5$.",
+     "a": "Đ",
+     "why": "Tích phân bằng $\\int\\limits_{1}^{3} \\left(f(x) + x - \\dfrac{1}{x}\\right)\\mathrm{d}x = 2 + 4 - \\ln 3 = 6 - \\ln 3$. Suy ra $a = 6$, $b = -1$, $a + b = 5$."
+    }
+   ],
+   "why": "Dùng tính chất của tích phân và công thức $F(b) - F(a)$."
+  },
+  {
+   "n": 14,
+   "type": "tf",
+   "q": "Cho hàm số $f(x) = \\dfrac{x}{2} + \\cos x$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Hàm số $f(x)$ có tập xác định là đoạn $[-1;1]$.",
+     "a": "S",
+     "why": "Tập xác định là $\\mathbb{R}$."
+    },
+    {
+     "id": "b",
+     "text": "$\\int f(x)\\,\\mathrm{d}x = x^2 + \\sin x$.",
+     "a": "S",
+     "why": "$\\int f(x)\\,\\mathrm{d}x = \\dfrac{x^2}{4} + \\sin x + C$."
+    },
+    {
+     "id": "c",
+     "text": "$\\int\\limits_{0}^{2} f(x)\\,\\mathrm{d}x = 1 + \\sin 2$.",
+     "a": "Đ",
+     "why": "Tích phân bằng $\\left(\\dfrac{x^2}{4} + \\sin x\\right)\\Big|_0^2 = 1 + \\sin 2$."
+    },
+    {
+     "id": "d",
+     "text": "Nếu hàm số $F(x)$ là một nguyên hàm của hàm số $f(x)$ và thoả mãn $F(0) = 1$ thì $F(1) = \\dfrac{1}{4}$.",
+     "a": "S",
+     "why": "$F(x) = \\dfrac{x^2}{4} + \\sin x + 1$ nên $F(1) = \\dfrac{5}{4} + \\sin 1$."
+    }
+   ],
+   "why": "Nguyên hàm của $f(x)$ là $\\dfrac{x^2}{4} + \\sin x + C$."
+  },
+  {
+   "n": 15,
+   "type": "tf",
+   "q": "Cho hàm số $f(x) = \\dfrac{x^2 + 5x - 7}{x}$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\int f(x) \\cdot \\mathrm{d}x = \\dfrac{x^2}{2} + 5x - 7\\ln x + C$.",
+     "a": "S",
+     "why": "Phải là $\\dfrac{x^2}{2} + 5x - 7\\ln|x| + C$, vì $f(x)$ xác định cả khi $x < 0$."
+    },
+    {
+     "id": "b",
+     "text": "Hàm số $f(x)$ là một nguyên hàm của hàm số $g(x) = \\dfrac{x^2 + 7}{x^2}$.",
+     "a": "Đ",
+     "why": "$f(x) = x + 5 - \\dfrac{7}{x}$ nên $f'(x) = 1 + \\dfrac{7}{x^2} = g(x)$."
+    },
+    {
+     "id": "c",
+     "text": "$\\int\\limits_{-2}^{-1} f(x) \\cdot \\mathrm{d}x = \\dfrac{m}{n} + m\\ln n$, với $m, n \\in \\mathbb{N}^*$, $\\dfrac{m}{n}$ là phân số tối giản. Tổng $m + 2025n = 4057$.",
+     "a": "Đ",
+     "why": "Tích phân bằng $\\left(\\dfrac{x^2}{2} + 5x - 7\\ln|x|\\right)\\Big|_{-2}^{-1} = \\dfrac{7}{2} + 7\\ln 2$. Suy ra $m = 7$, $n = 2$ và $m + 2025n = 4057$."
+    },
+    {
+     "id": "d",
+     "text": "Gọi $G(x)$ là nguyên hàm của hàm số $f(x)$ thỏa mãn $G(1) = 4$ và $G(3) + G(-9) = 20$. Khi đó $G(-6) = a\\ln 2 + b\\ln 3 + c$, với $a, b, c$ là các số hữu tỉ. Tổng $a + b + c = \\dfrac{2}{3}$.",
+     "a": "S",
+     "why": "$G(x) = \\dfrac{x^2}{2} + 5x - 7\\ln|x| + C$, hằng số trên mỗi khoảng khác nhau. Khi $x > 0$: $G(1) = 4$ nên $C_1 = -\\dfrac{3}{2}$, suy ra $G(3) = 18 - 7\\ln 3$. Khi $x < 0$: $G(-9) = -\\dfrac{9}{2} - 14\\ln 3 + C_2$, nên $C_2 = \\dfrac{13}{2} + 21\\ln 3$. Do đó $G(-6) = -7\\ln 2 + 14\\ln 3 - \\dfrac{11}{2}$ và $a + b + c = \\dfrac{3}{2}$."
+    }
+   ],
+   "why": "Tách $f(x) = x + 5 - \\dfrac{7}{x}$, tập xác định $x \\ne 0$."
+  },
+  {
+   "n": 16,
+   "type": "tf",
+   "q": "Xét hàm số $f(x) = \\dfrac{x^2 + 2}{x}$ trên khoảng $(0; +\\infty)$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$f(x) = x + \\dfrac{2}{x}$.",
+     "a": "Đ",
+     "why": "Chia từng hạng tử của tử cho $x$."
+    },
+    {
+     "id": "b",
+     "text": "$\\int f(x)\\,\\mathrm{d}x = \\dfrac{x^2}{2} + 2\\ln x + C$.",
+     "a": "Đ",
+     "why": "Vì $x > 0$ nên $\\ln|x| = \\ln x$."
+    },
+    {
+     "id": "c",
+     "text": "Gọi $F(x)$ là một nguyên hàm của $f(x)$ trên khoảng $(0; +\\infty)$ thỏa mãn $F(1) = \\dfrac{3}{2}$. Khi đó $F(4) = 9 + 4\\ln 2$.",
+     "a": "Đ",
+     "why": "$F(1) = \\dfrac{1}{2} + C = \\dfrac{3}{2}$ nên $C = 1$. Suy ra $F(4) = 8 + 2\\ln 4 + 1 = 9 + 4\\ln 2$."
+    },
+    {
+     "id": "d",
+     "text": "Nếu $\\int\\limits_{1}^{4} kf(x)\\,\\mathrm{d}x = 5$ thì $k \\in (1;2)$.",
+     "a": "S",
+     "why": "$\\int\\limits_{1}^{4} f(x)\\,\\mathrm{d}x = \\dfrac{15}{2} + 4\\ln 2$ nên $k = \\dfrac{5}{\\dfrac{15}{2} + 4\\ln 2} \\approx 0{,}487$, không thuộc $(1;2)$."
+    }
+   ],
+   "why": "Tách $f(x) = x + \\dfrac{2}{x}$ rồi tìm nguyên hàm."
+  },
+  {
+   "n": 17,
+   "type": "sa",
+   "q": "Một ô tô đang chạy với vận tốc là $12$ (m/s) thì người lái đạp phanh; từ thời điểm đó ô tô chuyển động chậm dần đều với vận tốc $v(t) = -6t + 12$ (m/s), trong đó $t$ là khoảng thời gian tính bằng giây kể từ lúc đạp phanh. Hỏi từ lúc đạp phanh đến lúc ô tô dừng hẳn, ô tô còn di chuyển được bao nhiêu mét?",
+   "a": "12",
+   "unit": "m",
+   "why": "Ô tô dừng khi $-6t + 12 = 0$, tức $t = 2$. Quãng đường: $s = \\int\\limits_{0}^{2} (-6t+12)\\,\\mathrm{d}t = 12$ (m)."
+  },
+  {
+   "n": 18,
+   "type": "sa",
+   "q": "Một ô tô đang chạy với vận tốc $10$ m/s thì người lái đạp phanh; từ thời điểm đó, ô tô chuyển động chậm dần đều với vận tốc $v(t) = -5t + 10$ (m/s), trong đó $t$ là khoảng thời gian tính bằng giây, kể từ lúc bắt đầu đạp phanh. Hỏi từ lúc đạp phanh đến khi dừng hẳn, ô tô còn di chuyển bao nhiêu mét?",
+   "a": "10",
+   "unit": "m",
+   "why": "Ô tô dừng khi $-5t + 10 = 0$, tức $t = 2$. Quãng đường: $s = \\int\\limits_{0}^{2} (-5t+10)\\,\\mathrm{d}t = 10$ (m)."
+  },
+  {
+   "n": 19,
+   "type": "sa",
+   "q": "Một chất điểm $A$ xuất phát từ $O$, chuyển động thẳng với vận tốc biến thiên theo thời gian bởi quy luật $v(t) = \\dfrac{1}{100}t^2 + \\dfrac{13}{30}t$ (m/s), trong đó $t$ (giây) là khoảng thời gian tính từ lúc $A$ bắt đầu chuyển động. Từ trạng thái nghỉ, một chất điểm $B$ cũng xuất phát từ $O$, chuyển động thẳng cùng hướng với $A$ nhưng chậm hơn $10$ giây so với $A$ và có gia tốc bằng $a$ (m/s$^2$) ($a$ là hằng số). Sau khi $B$ xuất phát được $15$ giây thì đuổi kịp $A$. Vận tốc của $B$ tại thời điểm đuổi kịp $A$ bằng bao nhiêu mét/giây?",
+   "a": "25",
+   "unit": "m/s",
+   "why": "Khi gặp nhau, $A$ đã đi $25$ giây: $s_A = \\int\\limits_{0}^{25} \\left(\\dfrac{t^2}{100} + \\dfrac{13t}{30}\\right)\\mathrm{d}t = \\dfrac{375}{2}$ (m). Vận tốc của $B$ là $at$, nên $s_B = \\int\\limits_{0}^{15} at\\,\\mathrm{d}t = \\dfrac{225a}{2}$. Từ $s_A = s_B$ được $a = \\dfrac{5}{3}$. Vậy $v_B = \\dfrac{5}{3} \\cdot 15 = 25$ (m/s)."
+  },
+  {
+   "n": 20,
+   "type": "sa",
+   "q": "Một ô tô chuyển động nhanh dần đều với vận tốc $v(t) = 7t$ (m/s). Đi được $5$ (s) người lái xe phát hiện chướng ngại vật và phanh gấp, ô tô tiếp tục chuyển động chậm dần đều với gia tốc $a = -35$ (m/s$^2$). Tính quãng đường (đơn vị mét) của ô tô đi được từ lúc bắt đầu chuyển bánh cho đến khi dừng hẳn?",
+   "a": "105",
+   "unit": "m",
+   "why": "Trong $5$ giây đầu: $s_1 = \\int\\limits_{0}^{5} 7t\\,\\mathrm{d}t = 87{,}5$ (m). Lúc phanh, vận tốc là $35$ m/s nên $v(t) = 35 - 35t$, xe dừng khi $t = 1$. Khi phanh: $s_2 = \\int\\limits_{0}^{1} (35-35t)\\,\\mathrm{d}t = 17{,}5$ (m). Tổng quãng đường: $87{,}5 + 17{,}5 = 105$ (m)."
+  },
+  {
+   "n": 21,
+   "type": "sa",
+   "q": "Một chiếc ca nô đang chuyển động trên sông với vận tốc $v(t) = 4t + 3$ (m/s), với $t$ là thời gian tính bằng giây. Quãng đường chiếc ca nô đi được trong khoảng từ $3$ đến $5$ giây là bao nhiêu mét?",
+   "a": "38",
+   "unit": "m",
+   "why": "$s = \\int\\limits_{3}^{5} (4t+3)\\,\\mathrm{d}t = (2t^2 + 3t)\\Big|_3^5 = 65 - 27 = 38$ (m)."
+  },
+  {
+   "n": 22,
+   "type": "sa",
+   "q": "Một người đang lái xe chiếc ca nô với vận tốc $24$ (m/s) thì người lái phát hiện phía trước có chướng ngại vật nên cần giảm tốc độ của ca nô. Sau khi giảm tốc độ, ca nô chuyển động chậm dần đều với vận tốc $v(t) = -8t + 24$ (m/s), trong đó $t$ là thời gian tính bằng giây kế từ lúc giảm tốc độ. Hỏi từ lúc giảm tốc độ đến khi ca nô dừng hẳn, ca nô di chuyển quãng đường bao nhiêu mét?",
+   "a": "36",
+   "unit": "m",
+   "why": "Ca nô dừng khi $-8t + 24 = 0$, tức $t = 3$. Quãng đường: $s = \\int\\limits_{0}^{3} (-8t+24)\\,\\mathrm{d}t = 36$ (m)."
+  }
+ ]
+}
