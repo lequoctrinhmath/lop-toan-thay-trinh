@@ -1,0 +1,338 @@
+{
+ "id": "toan-7-chuong-ti-le-thuc-01",
+ "grade": 7,
+ "gradeName": "Khối 7",
+ "category": "chapter",
+ "title": "Đề trắc nghiệm Toán 7 – Chuyên đề Tỉ lệ thức",
+ "description": "12 câu trắc nghiệm nhiều lựa chọn, 4 câu Đúng/Sai (16 ý) và 6 câu Trả lời ngắn (xem lời giải chi tiết sau khi nộp bài)",
+ "questions": [
+  {
+   "n": 1,
+   "type": "mc",
+   "q": "Tỉ lệ thức là",
+   "opts": [
+    "tích của hai tỉ số.",
+    "đẳng thức của hai tỉ số.",
+    "tổng của hai tỉ số.",
+    "hiệu của hai tỉ số."
+   ],
+   "a": "B",
+   "why": "Theo định nghĩa, tỉ lệ thức là đẳng thức của hai tỉ số $\\dfrac{a}{b} = \\dfrac{c}{d}$."
+  },
+  {
+   "n": 2,
+   "type": "mc",
+   "q": "Trong tỉ lệ thức $3 : 5 = 9 : 15$, các ngoại tỉ là",
+   "opts": [
+    "$3$ và $5$.",
+    "$5$ và $9$.",
+    "$3$ và $15$.",
+    "$9$ và $15$."
+   ],
+   "a": "C",
+   "why": "Trong tỉ lệ thức $a : b = c : d$, các ngoại tỉ là $a$ và $d$. Vậy ngoại tỉ là $3$ và $15$, còn $5$ và $9$ là trung tỉ."
+  },
+  {
+   "n": 3,
+   "type": "mc",
+   "q": "Cặp tỉ số nào sau đây lập thành một tỉ lệ thức?",
+   "opts": [
+    "$\\dfrac{2}{3}$ và $\\dfrac{10}{15}$.",
+    "$\\dfrac{3}{4}$ và $\\dfrac{12}{15}$.",
+    "$\\dfrac{5}{7}$ và $\\dfrac{7}{9}$.",
+    "$\\dfrac{1}{2}$ và $\\dfrac{3}{5}$."
+   ],
+   "a": "A",
+   "why": "Ta có $\\dfrac{10}{15} = \\dfrac{2}{3}$ nên $\\dfrac{2}{3} = \\dfrac{10}{15}$. Các cặp còn lại là hai tỉ số không bằng nhau."
+  },
+  {
+   "n": 4,
+   "type": "mc",
+   "q": "Nếu $\\dfrac{a}{b} = \\dfrac{c}{d}$ (với $b, d \\ne 0$) thì",
+   "opts": [
+    "$ab = cd$.",
+    "$ac = bd$.",
+    "$a + d = b + c$.",
+    "$ad = bc$."
+   ],
+   "a": "D",
+   "why": "Tính chất cơ bản của tỉ lệ thức: tích các ngoại tỉ bằng tích các trung tỉ, tức là $ad = bc$."
+  },
+  {
+   "n": 5,
+   "type": "mc",
+   "q": "Tìm $x$, biết $\\dfrac{x}{6} = \\dfrac{5}{3}$.",
+   "opts": [
+    "$x = 8$.",
+    "$x = 12$.",
+    "$x = 10$.",
+    "$x = \\dfrac{18}{5}$."
+   ],
+   "a": "C",
+   "why": "Ta có $3x = 6 \\cdot 5 = 30$, suy ra $x = 10$."
+  },
+  {
+   "n": 6,
+   "type": "mc",
+   "q": "Tìm $x$, biết $1{,}2 : x = 3 : 5$.",
+   "opts": [
+    "$x = 2$.",
+    "$x = 0{,}72$.",
+    "$x = 1{,}8$.",
+    "$x = 3$."
+   ],
+   "a": "A",
+   "why": "Ta có $3x = 1{,}2 \\cdot 5 = 6$, suy ra $x = 2$."
+  },
+  {
+   "n": 7,
+   "type": "mc",
+   "q": "Từ đẳng thức $4 \\cdot 9 = 6 \\cdot 6$, ta lập được tỉ lệ thức nào sau đây?",
+   "opts": [
+    "$\\dfrac{4}{9} = \\dfrac{6}{6}$.",
+    "$\\dfrac{4}{6} = \\dfrac{9}{6}$.",
+    "$\\dfrac{6}{4} = \\dfrac{6}{9}$.",
+    "$\\dfrac{4}{6} = \\dfrac{6}{9}$."
+   ],
+   "a": "D",
+   "why": "Với $\\dfrac{4}{6} = \\dfrac{6}{9}$, tích ngoại tỉ là $4 \\cdot 9$, tích trung tỉ là $6 \\cdot 6$, đúng với đẳng thức đã cho."
+  },
+  {
+   "n": 8,
+   "type": "mc",
+   "q": "Tìm tất cả các số $x$ thỏa mãn $\\dfrac{x}{-4} = \\dfrac{-9}{x}$.",
+   "opts": [
+    "$x = 6$.",
+    "$x = 6$ hoặc $x = -6$.",
+    "$x = -6$.",
+    "$x = 36$."
+   ],
+   "a": "B",
+   "why": "Điều kiện $x \\ne 0$. Ta có $x^2 = (-4) \\cdot (-9) = 36$, suy ra $x = 6$ hoặc $x = -6$."
+  },
+  {
+   "n": 9,
+   "type": "mc",
+   "q": "Cho $\\dfrac{x}{3} = \\dfrac{y}{5}$ và $x + y = 32$. Giá trị của $x$ và $y$ là",
+   "opts": [
+    "$x = 12; y = 20$.",
+    "$x = 20; y = 12$.",
+    "$x = 15; y = 17$.",
+    "$x = 9; y = 23$."
+   ],
+   "a": "A",
+   "why": "Theo tính chất dãy tỉ số bằng nhau: $\\dfrac{x}{3} = \\dfrac{y}{5} = \\dfrac{x+y}{3+5} = \\dfrac{32}{8} = 4$. Suy ra $x = 12$ và $y = 20$."
+  },
+  {
+   "n": 10,
+   "type": "mc",
+   "q": "Cho $\\dfrac{x}{7} = \\dfrac{y}{4}$ và $x - y = 12$. Giá trị của $x$ và $y$ là",
+   "opts": [
+    "$x = 16; y = 28$.",
+    "$x = 21; y = 9$.",
+    "$x = 14; y = 2$.",
+    "$x = 28; y = 16$."
+   ],
+   "a": "D",
+   "why": "Ta có $\\dfrac{x}{7} = \\dfrac{y}{4} = \\dfrac{x-y}{7-4} = \\dfrac{12}{3} = 4$. Suy ra $x = 28$ và $y = 16$."
+  },
+  {
+   "n": 11,
+   "type": "mc",
+   "q": "Tìm $x$, biết $\\dfrac{x-1}{4} = \\dfrac{9}{6}$.",
+   "opts": [
+    "$x = 5$.",
+    "$x = 7$.",
+    "$x = 6$.",
+    "$x = 13$."
+   ],
+   "a": "B",
+   "why": "Ta có $6(x-1) = 4 \\cdot 9 = 36$, suy ra $x - 1 = 6$, do đó $x = 7$."
+  },
+  {
+   "n": 12,
+   "type": "mc",
+   "q": "Một hình chữ nhật có tỉ số giữa chiều rộng và chiều dài là $\\dfrac{2}{3}$, chiều dài bằng $18$ m. Diện tích hình chữ nhật đó là",
+   "opts": [
+    "$12$ m².",
+    "$486$ m².",
+    "$216$ m².",
+    "$60$ m²."
+   ],
+   "a": "C",
+   "why": "Gọi chiều rộng là $x$ (m). Ta có $\\dfrac{x}{18} = \\dfrac{2}{3}$ nên $x = 12$. Diện tích là $12 \\cdot 18 = 216$ (m²)."
+  },
+  {
+   "n": 13,
+   "type": "tf",
+   "q": "Cho tỉ lệ thức $\\dfrac{x}{4} = \\dfrac{15}{20}$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Các ngoại tỉ của tỉ lệ thức là $x$ và $20$.",
+     "a": "Đ",
+     "why": "Viết dưới dạng $x : 4 = 15 : 20$ thì ngoại tỉ là $x$ và $20$."
+    },
+    {
+     "id": "b",
+     "text": "Ta có $20x = 4 \\cdot 15$.",
+     "a": "Đ",
+     "why": "Tích ngoại tỉ bằng tích trung tỉ."
+    },
+    {
+     "id": "c",
+     "text": "Giá trị của $x$ là $5$.",
+     "a": "S",
+     "why": "Từ $20x = 60$ suy ra $x = 3$."
+    },
+    {
+     "id": "d",
+     "text": "Từ tỉ lệ thức đã cho suy ra $\\dfrac{x}{15} = \\dfrac{4}{20}$.",
+     "a": "Đ",
+     "why": "Đổi chỗ hai trung tỉ ta được tỉ lệ thức mới."
+    }
+   ],
+   "why": "Dùng tính chất $\\dfrac{a}{b} = \\dfrac{c}{d}$ thì $ad = bc$."
+  },
+  {
+   "n": 14,
+   "type": "tf",
+   "q": "Cho đẳng thức $6 \\cdot 14 = 4 \\cdot 21$. Xét tính đúng, sai của các tỉ lệ thức sau.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\dfrac{6}{4} = \\dfrac{21}{14}$.",
+     "a": "Đ",
+     "why": "Ta có $6 \\cdot 14 = 4 \\cdot 21 = 84$."
+    },
+    {
+     "id": "b",
+     "text": "$\\dfrac{6}{21} = \\dfrac{14}{4}$.",
+     "a": "S",
+     "why": "Ta có $6 \\cdot 4 = 24$ còn $21 \\cdot 14 = 294$."
+    },
+    {
+     "id": "c",
+     "text": "$\\dfrac{6}{14} = \\dfrac{4}{21}$.",
+     "a": "S",
+     "why": "Ta có $6 \\cdot 21 = 126$ còn $14 \\cdot 4 = 56$."
+    },
+    {
+     "id": "d",
+     "text": "$\\dfrac{4}{6} = \\dfrac{14}{21}$.",
+     "a": "Đ",
+     "why": "Ta có $4 \\cdot 21 = 6 \\cdot 14 = 84$."
+    }
+   ],
+   "why": "Tỉ lệ thức đúng khi tích ngoại tỉ bằng tích trung tỉ."
+  },
+  {
+   "n": 15,
+   "type": "tf",
+   "q": "Cho $\\dfrac{x}{2} = \\dfrac{y}{5}$ và $x + y = 21$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "$\\dfrac{x}{2} = \\dfrac{y}{5} = \\dfrac{x+y}{3}$.",
+     "a": "S",
+     "why": "Mẫu đúng phải là $2 + 5 = 7$."
+    },
+    {
+     "id": "b",
+     "text": "Giá trị chung của hai tỉ số $\\dfrac{x}{2}$ và $\\dfrac{y}{5}$ bằng $3$.",
+     "a": "Đ",
+     "why": "Ta có $\\dfrac{x+y}{7} = \\dfrac{21}{7} = 3$."
+    },
+    {
+     "id": "c",
+     "text": "$x = 15$.",
+     "a": "S",
+     "why": "Ta có $x = 2 \\cdot 3 = 6$."
+    },
+    {
+     "id": "d",
+     "text": "$y - x = 9$.",
+     "a": "Đ",
+     "why": "Ta có $y = 15$, $x = 6$ nên $y - x = 9$."
+    }
+   ],
+   "why": "Áp dụng $\\dfrac{x}{2} = \\dfrac{y}{5} = \\dfrac{x+y}{2+5}$."
+  },
+  {
+   "n": 16,
+   "type": "tf",
+   "q": "Ba lớp 7A, 7B, 7C trồng được tất cả $120$ cây. Số cây của ba lớp lần lượt tỉ lệ với $3; 4; 5$. Gọi số cây của ba lớp lần lượt là $a, b, c$.",
+   "items": [
+    {
+     "id": "a",
+     "text": "Ta có $\\dfrac{a}{3} = \\dfrac{b}{4} = \\dfrac{c}{5}$.",
+     "a": "Đ",
+     "why": "Đây là cách viết $a, b, c$ tỉ lệ với $3; 4; 5$."
+    },
+    {
+     "id": "b",
+     "text": "Lớp 7A trồng được $30$ cây.",
+     "a": "Đ",
+     "why": "Ta có $a = 3 \\cdot 10 = 30$."
+    },
+    {
+     "id": "c",
+     "text": "Lớp 7B trồng được $50$ cây.",
+     "a": "S",
+     "why": "Ta có $b = 4 \\cdot 10 = 40$."
+    },
+    {
+     "id": "d",
+     "text": "Lớp 7C trồng nhiều hơn lớp 7A là $10$ cây.",
+     "a": "S",
+     "why": "Ta có $c = 50$ nên $c - a = 50 - 30 = 20$ cây."
+    }
+   ],
+   "why": "Ta có $\\dfrac{a}{3} = \\dfrac{b}{4} = \\dfrac{c}{5} = \\dfrac{a+b+c}{12} = \\dfrac{120}{12} = 10$."
+  },
+  {
+   "n": 17,
+   "type": "sa",
+   "q": "Tìm $x$, biết $\\dfrac{x}{8} = \\dfrac{9}{12}$.",
+   "a": "6",
+   "why": "Ta có $12x = 8 \\cdot 9 = 72$, suy ra $x = 6$."
+  },
+  {
+   "n": 18,
+   "type": "sa",
+   "q": "Tìm $x$, biết $2{,}5 : 7{,}5 = x : 9$.",
+   "a": "3",
+   "why": "Ta có $7{,}5x = 2{,}5 \\cdot 9 = 22{,}5$, suy ra $x = 3$."
+  },
+  {
+   "n": 19,
+   "type": "sa",
+   "q": "Tìm $x$, biết $\\dfrac{2x+1}{5} = \\dfrac{9}{3}$.",
+   "a": "7",
+   "why": "Ta có $\\dfrac{9}{3} = 3$ nên $2x + 1 = 15$. Suy ra $2x = 14$, do đó $x = 7$."
+  },
+  {
+   "n": 20,
+   "type": "sa",
+   "q": "Cho $\\dfrac{x}{3} = \\dfrac{y}{4}$ và $2x + y = 30$. Tính giá trị của $y$.",
+   "a": "12",
+   "why": "Ta có $\\dfrac{x}{3} = \\dfrac{y}{4} = \\dfrac{2x}{6} = \\dfrac{2x+y}{6+4} = \\dfrac{30}{10} = 3$. Suy ra $y = 4 \\cdot 3 = 12$."
+  },
+  {
+   "n": 21,
+   "type": "sa",
+   "q": "Số học sinh nam và số học sinh nữ của một lớp tỉ lệ với $5$ và $6$. Biết số học sinh nữ nhiều hơn số học sinh nam là $4$ em. Hỏi lớp đó có tất cả bao nhiêu học sinh?",
+   "a": "44",
+   "why": "Gọi số học sinh nam, nữ là $a, b$. Ta có $\\dfrac{a}{5} = \\dfrac{b}{6} = \\dfrac{b-a}{6-5} = 4$. Suy ra $a = 20$, $b = 24$. Lớp có $20 + 24 = 44$ học sinh.",
+   "unit": "học sinh"
+  },
+  {
+   "n": 22,
+   "type": "sa",
+   "q": "Một mảnh vườn hình chữ nhật có chiều dài và chiều rộng tỉ lệ với $5$ và $3$, chu vi bằng $64$ m. Tính diện tích mảnh vườn.",
+   "a": "240",
+   "why": "Gọi chiều dài, chiều rộng là $a, b$ (m). Nửa chu vi là $a + b = 32$. Ta có $\\dfrac{a}{5} = \\dfrac{b}{3} = \\dfrac{a+b}{8} = 4$. Suy ra $a = 20$, $b = 12$. Diện tích là $20 \\cdot 12 = 240$ (m²).",
+   "unit": "m²"
+  }
+ ]
+}
